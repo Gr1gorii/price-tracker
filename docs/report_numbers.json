@@ -1,0 +1,761 @@
+{
+ "data": {
+  "observations": 247604,
+  "urls": 2620,
+  "slots": 126,
+  "first": "2026-10-02",
+  "last": "2026-12-01",
+  "products_configured": 2205,
+  "by_shop": {
+   "euronics": {
+    "obs": 81771,
+    "urls": 706
+   },
+   "lookfantastic": {
+    "obs": 32739,
+    "urls": 298
+   },
+   "notino": {
+    "obs": 39424,
+    "urls": 699
+   },
+   "tigota": {
+    "obs": 37829,
+    "urls": 349
+   },
+   "toyscenter": {
+    "obs": 33712,
+    "urls": 357
+   },
+   "unieuro": {
+    "obs": 22129,
+    "urls": 211
+   }
+  }
+ },
+ "runs": {
+  "euronics": {
+   "expected": 121,
+   "collected": 119
+  },
+  "lookfantastic": {
+   "expected": 121,
+   "collected": 119
+  },
+  "notino": {
+   "expected": 121,
+   "collected": 117
+  },
+  "tigota": {
+   "expected": 121,
+   "collected": 119
+  },
+  "toyscenter": {
+   "expected": 121,
+   "collected": 100
+  },
+  "unieuro": {
+   "expected": 109,
+   "collected": 107
+  }
+ },
+ "runs_total": {
+  "expected": 714,
+  "collected": 681
+ },
+ "episodes": {
+  "all_in_window": 1101,
+  "eligible": 882,
+  "insufficient_history": 219
+ },
+ "claims": {
+  "lookfantastic": {
+   "labels": 206,
+   "products": 180,
+   "claim_median": 30.0,
+   "real_median": 0.0,
+   "above_pct": 80.6,
+   "zero_pct": 53.4,
+   "truthful_pct": 19.4,
+   "bump_pct": 73.8,
+   "claim_ci": [
+    30.0,
+    30.0
+   ],
+   "real_ci": [
+    0.0,
+    6.4
+   ],
+   "above_ci": [
+    74.6,
+    85.8
+   ],
+   "zero_ci": [
+    46.8,
+    59.5
+   ],
+   "sign_test": {
+    "products_claim_above_real": 144,
+    "products_claim_below_real": 3,
+    "p": 7.643758385631098e-31
+   },
+   "gap_median": 26.7,
+   "own_low30_shown": 0,
+   "own_low30_below_ref_pct": null,
+   "list_price_based_pct": 100.0
+  },
+  "toyscenter": {
+   "labels": 175,
+   "products": 162,
+   "claim_median": 25.0,
+   "real_median": 0.0,
+   "above_pct": 98.9,
+   "zero_pct": 65.7,
+   "truthful_pct": 1.1,
+   "bump_pct": 97.7,
+   "claim_ci": [
+    25.0,
+    25.0
+   ],
+   "real_ci": [
+    0.0,
+    0.0
+   ],
+   "above_ci": [
+    97.1,
+    100.0
+   ],
+   "zero_ci": [
+    58.6,
+    72.7
+   ],
+   "sign_test": {
+    "products_claim_above_real": 160,
+    "products_claim_below_real": 0,
+    "p": 3.08514291050914e-36
+   },
+   "gap_median": 25.0,
+   "own_low30_shown": 165,
+   "own_low30_below_ref_pct": 100.0,
+   "list_price_based_pct": 100.0
+  },
+  "notino": {
+   "labels": 341,
+   "products": 191,
+   "claim_median": 20.0,
+   "real_median": 0.0,
+   "above_pct": 96.2,
+   "zero_pct": 55.1,
+   "truthful_pct": 3.8,
+   "bump_pct": 54.0,
+   "claim_ci": [
+    20.0,
+    20.0
+   ],
+   "real_ci": [
+    -0.4,
+    1.6
+   ],
+   "above_ci": [
+    94.0,
+    98.2
+   ],
+   "zero_ci": [
+    48.6,
+    61.4
+   ],
+   "sign_test": {
+    "products_claim_above_real": 183,
+    "products_claim_below_real": 1,
+    "p": 1.292511232698692e-40
+   },
+   "gap_median": 20.5,
+   "own_low30_shown": 340,
+   "own_low30_below_ref_pct": 64.1,
+   "list_price_based_pct": 0.0
+  },
+  "tigota": {
+   "labels": 155,
+   "products": 146,
+   "claim_median": 30.0,
+   "real_median": 30.0,
+   "above_pct": 7.7,
+   "zero_pct": 4.5,
+   "truthful_pct": 92.3,
+   "bump_pct": 7.7,
+   "claim_ci": [
+    30.0,
+    30.0
+   ],
+   "real_ci": [
+    30.0,
+    30.0
+   ],
+   "above_ci": [
+    4.0,
+    11.9
+   ],
+   "zero_ci": [
+    1.9,
+    7.9
+   ],
+   "sign_test": {
+    "products_claim_above_real": 12,
+    "products_claim_below_real": 1,
+    "p": 0.005545667315244055
+   },
+   "gap_median": 0.0,
+   "own_low30_shown": 155,
+   "own_low30_below_ref_pct": 0.0,
+   "list_price_based_pct": 0.0
+  },
+  "unieuro": {
+   "labels": 5,
+   "products": 5,
+   "claim_median": 10.0,
+   "real_median": 10.0,
+   "above_pct": 20.0,
+   "zero_pct": 20.0,
+   "truthful_pct": 100.0,
+   "bump_pct": 60.0,
+   "own_low30_shown": 0,
+   "own_low30_below_ref_pct": null,
+   "list_price_based_pct": 0.0
+  },
+  "all": {
+   "labels": 882,
+   "products": 684,
+   "claim_median": 25.0,
+   "real_median": 2.0,
+   "above_pct": 77.1,
+   "zero_pct": 47.7,
+   "truthful_pct": 23.0,
+   "bump_pct": 59.2,
+   "claim_ci": [
+    20.0,
+    25.0
+   ],
+   "real_ci": [
+    0.0,
+    4.6
+   ],
+   "above_ci": [
+    74.1,
+    80.0
+   ],
+   "zero_ci": [
+    44.2,
+    51.2
+   ],
+   "sign_test": {
+    "products_claim_above_real": 500,
+    "products_claim_below_real": 7,
+    "p": 7.690825823572288e-106
+   },
+   "gap_median": 21.6,
+   "own_low30_shown": 660,
+   "own_low30_below_ref_pct": 58.0,
+   "list_price_based_pct": 43.2
+  }
+ },
+ "claims_by_category": {
+  "beauty": {
+   "labels": 702,
+   "products": 517,
+   "claim_median": 23.0,
+   "real_median": 4.8,
+   "above_pct": 72.1,
+   "zero_pct": 43.4,
+   "truthful_pct": 27.9,
+   "bump_pct": 49.6
+  },
+  "toys": {
+   "labels": 180,
+   "products": 167,
+   "claim_median": 25.0,
+   "real_median": 0.0,
+   "above_pct": 96.7,
+   "zero_pct": 64.4,
+   "truthful_pct": 3.9,
+   "bump_pct": 96.7
+  }
+ },
+ "sensitivity": [
+  {
+   "variant": "baseline: tolerance 1%, 25 history days, in-stock prices",
+   "labels": 882,
+   "products": 684,
+   "claim_median": 25.0,
+   "real_median": 2.0,
+   "above_pct": 77.1,
+   "zero_pct": 47.7,
+   "truthful_pct": 23.0,
+   "bump_pct": 59.2,
+   "above_lookfantastic": 80.6,
+   "above_toyscenter": 98.9,
+   "above_notino": 96.2,
+   "above_tigota": 7.7
+  },
+  {
+   "variant": "reference tolerance 0.5%",
+   "labels": 882,
+   "products": 684,
+   "claim_median": 25.0,
+   "real_median": 2.0,
+   "above_pct": 77.1,
+   "zero_pct": 47.7,
+   "truthful_pct": 23.0,
+   "bump_pct": 59.2,
+   "above_lookfantastic": 80.6,
+   "above_toyscenter": 98.9,
+   "above_notino": 96.2,
+   "above_tigota": 7.7
+  },
+  {
+   "variant": "reference tolerance 2%",
+   "labels": 882,
+   "products": 684,
+   "claim_median": 25.0,
+   "real_median": 2.0,
+   "above_pct": 76.9,
+   "zero_pct": 47.7,
+   "truthful_pct": 23.0,
+   "bump_pct": 59.2,
+   "above_lookfantastic": 80.1,
+   "above_toyscenter": 98.9,
+   "above_notino": 96.2,
+   "above_tigota": 7.7
+  },
+  {
+   "variant": "reference tolerance 5%",
+   "labels": 882,
+   "products": 684,
+   "claim_median": 25.0,
+   "real_median": 2.0,
+   "above_pct": 76.8,
+   "zero_pct": 47.7,
+   "truthful_pct": 23.0,
+   "bump_pct": 59.2,
+   "above_lookfantastic": 79.6,
+   "above_toyscenter": 98.9,
+   "above_notino": 96.2,
+   "above_tigota": 7.7
+  },
+  {
+   "variant": "at least 20 history days",
+   "labels": 984,
+   "products": 749,
+   "claim_median": 24.0,
+   "real_median": 2.7,
+   "above_pct": 76.6,
+   "zero_pct": 47.5,
+   "truthful_pct": 23.5,
+   "bump_pct": 57.4,
+   "above_lookfantastic": 82.8,
+   "above_toyscenter": 98.9,
+   "above_notino": 90.7,
+   "above_tigota": 7.6
+  },
+  {
+   "variant": "at least 28 history days",
+   "labels": 836,
+   "products": 647,
+   "claim_median": 24.5,
+   "real_median": 1.7,
+   "above_pct": 75.8,
+   "zero_pct": 48.3,
+   "truthful_pct": 24.3,
+   "bump_pct": 58.1,
+   "above_lookfantastic": 78.3,
+   "above_toyscenter": 98.8,
+   "above_notino": 96.0,
+   "above_tigota": 7.7
+  },
+  {
+   "variant": "out-of-stock prices count too",
+   "labels": 885,
+   "products": 687,
+   "claim_median": 25.0,
+   "real_median": 1.7,
+   "above_pct": 77.5,
+   "zero_pct": 48.5,
+   "truthful_pct": 22.6,
+   "bump_pct": 62.7,
+   "above_lookfantastic": 81.2,
+   "above_toyscenter": 100.0,
+   "above_notino": 96.2,
+   "above_tigota": 7.7
+  },
+  {
+   "variant": "only labels with a crossed-out previous price (no list-price %)",
+   "labels": 501,
+   "products": 342,
+   "claim_median": 20.0,
+   "real_median": 5.0,
+   "above_pct": 68.1,
+   "zero_pct": 39.1,
+   "truthful_pct": 32.1,
+   "bump_pct": 39.7,
+   "above_lookfantastic": null,
+   "above_toyscenter": null,
+   "above_notino": 96.2,
+   "above_tigota": 7.7
+  }
+ ],
+ "shopper_view": {
+  "black_friday": {
+   "lookfantastic": {
+    "n": 243,
+    "cheaper": 60.5,
+    "cheaper_ci": [
+     54.2,
+     66.4
+    ],
+    "pricier": 3.7,
+    "pricier_ci": [
+     2.0,
+     6.9
+    ],
+    "same": 35.8,
+    "median_cut": 6.7,
+    "median_rise": 7.7,
+    "basket": -8.5
+   },
+   "toyscenter": {
+    "n": 268,
+    "cheaper": 1.5,
+    "cheaper_ci": [
+     0.6,
+     3.8
+    ],
+    "pricier": 85.8,
+    "pricier_ci": [
+     81.1,
+     89.5
+    ],
+    "same": 12.7,
+    "median_cut": 20.0,
+    "median_rise": 25.0,
+    "basket": 15.5
+   },
+   "notino": {
+    "n": 271,
+    "cheaper": 27.3,
+    "cheaper_ci": [
+     22.3,
+     32.9
+    ],
+    "pricier": 39.1,
+    "pricier_ci": [
+     33.5,
+     45.0
+    ],
+    "same": 33.6,
+    "median_cut": 6.1,
+    "median_rise": 9.0,
+    "basket": 2.6
+   },
+   "tigota": {
+    "n": 306,
+    "cheaper": 0.0,
+    "cheaper_ci": [
+     0.0,
+     1.2
+    ],
+    "pricier": 44.4,
+    "pricier_ci": [
+     39.0,
+     50.0
+    ],
+    "same": 55.6,
+    "median_cut": null,
+    "median_rise": 41.4,
+    "basket": 9.5
+   },
+   "unieuro": {
+    "n": 206,
+    "cheaper": 0.0,
+    "cheaper_ci": [
+     0.0,
+     1.8
+    ],
+    "pricier": 16.5,
+    "pricier_ci": [
+     12.1,
+     22.2
+    ],
+    "same": 83.5,
+    "median_cut": null,
+    "median_rise": 19.1,
+    "basket": 4.2
+   },
+   "euronics": {
+    "n": 609,
+    "cheaper": 8.5,
+    "cheaper_ci": [
+     6.6,
+     11.0
+    ],
+    "pricier": 22.5,
+    "pricier_ci": [
+     19.4,
+     26.0
+    ],
+    "same": 69.0,
+    "median_cut": 10.6,
+    "median_rise": 12.2,
+    "basket": 3.0
+   },
+   "all": {
+    "n": 1903,
+    "cheaper": 14.6,
+    "cheaper_ci": [
+     13.0,
+     16.2
+    ],
+    "pricier": 34.3,
+    "pricier_ci": [
+     32.2,
+     36.4
+    ],
+    "same": 51.2,
+    "median_cut": 6.7,
+    "median_rise": 25.0,
+    "basket": 3.0
+   }
+  },
+  "cyber_monday": {
+   "lookfantastic": {
+    "n": 231,
+    "cheaper": 58.0,
+    "cheaper_ci": [
+     51.6,
+     64.2
+    ],
+    "pricier": 3.9,
+    "pricier_ci": [
+     2.1,
+     7.2
+    ],
+    "same": 38.1,
+    "median_cut": 6.7,
+    "median_rise": 7.6,
+    "basket": -7.4
+   },
+   "toyscenter": {
+    "n": 245,
+    "cheaper": 1.2,
+    "cheaper_ci": [
+     0.4,
+     3.5
+    ],
+    "pricier": 86.1,
+    "pricier_ci": [
+     81.2,
+     89.9
+    ],
+    "same": 12.7,
+    "median_cut": 20.0,
+    "median_rise": 25.0,
+    "basket": 16.9
+   },
+   "notino": {
+    "n": 255,
+    "cheaper": 25.1,
+    "cheaper_ci": [
+     20.2,
+     30.8
+    ],
+    "pricier": 45.5,
+    "pricier_ci": [
+     39.5,
+     51.6
+    ],
+    "same": 29.4,
+    "median_cut": 6.0,
+    "median_rise": 10.8,
+    "basket": 3.7
+   },
+   "tigota": {
+    "n": 312,
+    "cheaper": 0.0,
+    "cheaper_ci": [
+     0.0,
+     1.2
+    ],
+    "pricier": 45.5,
+    "pricier_ci": [
+     40.1,
+     51.1
+    ],
+    "same": 54.5,
+    "median_cut": null,
+    "median_rise": 42.4,
+    "basket": 9.7
+   },
+   "unieuro": {
+    "n": 206,
+    "cheaper": 0.0,
+    "cheaper_ci": [
+     0.0,
+     1.8
+    ],
+    "pricier": 16.5,
+    "pricier_ci": [
+     12.1,
+     22.2
+    ],
+    "same": 83.5,
+    "median_cut": null,
+    "median_rise": 19.1,
+    "basket": 4.2
+   },
+   "euronics": {
+    "n": 597,
+    "cheaper": 10.2,
+    "cheaper_ci": [
+     8.0,
+     12.9
+    ],
+    "pricier": 19.8,
+    "pricier_ci": [
+     16.8,
+     23.1
+    ],
+    "same": 70.0,
+    "median_cut": 7.7,
+    "median_rise": 11.1,
+    "basket": 2.3
+   },
+   "all": {
+    "n": 1846,
+    "cheaper": 14.2,
+    "cheaper_ci": [
+     12.7,
+     15.9
+    ],
+    "pricier": 34.1,
+    "pricier_ci": [
+     32.0,
+     36.3
+    ],
+    "same": 51.7,
+    "median_cut": 6.7,
+    "median_rise": 25.0,
+    "basket": 2.5
+   }
+  }
+ },
+ "daily_cheaper": {
+  "euronics": {
+   "2026-11-20": 1.4,
+   "2026-11-21": 2.2,
+   "2026-11-22": 2.1,
+   "2026-11-23": 2.1,
+   "2026-11-24": 6.9,
+   "2026-11-25": 6.5,
+   "2026-11-26": 9.3,
+   "2026-11-27": 8.5,
+   "2026-11-28": 10.1,
+   "2026-11-29": 10.1,
+   "2026-11-30": 10.2,
+   "2026-12-01": 10.1
+  },
+  "lookfantastic": {
+   "2026-11-20": 0.8,
+   "2026-11-21": 2.4,
+   "2026-11-22": 5.7,
+   "2026-11-23": 9.3,
+   "2026-11-24": 15.6,
+   "2026-11-25": 21.8,
+   "2026-11-26": 58.4,
+   "2026-11-27": 60.5,
+   "2026-11-28": 60.3,
+   "2026-11-29": 60.1,
+   "2026-11-30": 58.0,
+   "2026-12-01": 15.8
+  },
+  "notino": {
+   "2026-11-20": 10.2,
+   "2026-11-21": 10.2,
+   "2026-11-22": 10.3,
+   "2026-11-23": 15.5,
+   "2026-11-24": 21.3,
+   "2026-11-25": 23.6,
+   "2026-11-26": 25.7,
+   "2026-11-27": 27.3,
+   "2026-11-28": 27.2,
+   "2026-11-29": 26.8,
+   "2026-11-30": 25.1,
+   "2026-12-01": 26.5
+  },
+  "tigota": {
+   "2026-11-20": 0.0,
+   "2026-11-21": 0.0,
+   "2026-11-22": 0.0,
+   "2026-11-23": 0.0,
+   "2026-11-24": 0.0,
+   "2026-11-25": 0.0,
+   "2026-11-26": 0.0,
+   "2026-11-27": 0.0,
+   "2026-11-28": 0.0,
+   "2026-11-29": 0.0,
+   "2026-11-30": 0.0,
+   "2026-12-01": 36.5
+  },
+  "toyscenter": {
+   "2026-11-20": 3.7,
+   "2026-11-21": 5.1,
+   "2026-11-22": 5.4,
+   "2026-11-23": 1.0,
+   "2026-11-24": 1.4,
+   "2026-11-25": 1.4,
+   "2026-11-26": 1.4,
+   "2026-11-27": 1.5,
+   "2026-11-28": 1.2,
+   "2026-11-29": 1.2,
+   "2026-11-30": 1.2,
+   "2026-12-01": 1.7
+  },
+  "unieuro": {
+   "2026-11-20": 0.0,
+   "2026-11-21": 0.0,
+   "2026-11-22": 0.0,
+   "2026-11-23": 0.0,
+   "2026-11-24": 0.0,
+   "2026-11-25": 0.0,
+   "2026-11-26": 0.0,
+   "2026-11-27": 0.0,
+   "2026-11-28": 0.0,
+   "2026-11-29": 0.0,
+   "2026-11-30": 0.0,
+   "2026-12-01": 0.0
+  }
+ },
+ "shopper_sensitivity": [
+  {
+   "variant": "baseline: month before = 21 Oct to 19 Nov, threshold 1%",
+   "n": 1903,
+   "cheaper": 14.6,
+   "pricier": 34.3
+  },
+  {
+   "variant": "threshold 0.5%",
+   "n": 1903,
+   "cheaper": 14.7,
+   "pricier": 34.5
+  },
+  {
+   "variant": "threshold 2%",
+   "n": 1903,
+   "cheaper": 14.2,
+   "pricier": 33.8
+  },
+  {
+   "variant": "month before = 14 Oct to 13 Nov",
+   "n": 1897,
+   "cheaper": 19.3,
+   "pricier": 33.8
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "price_effect": {
+  "euronics": {
+   "products": 635,
+   "effect_pct": -1.78,
+   "ci": [
+    -2.34,
+    -1.25
+   ],
+   "labelled_products": 0,
+   "unlabelled_products": 635,
+   "labelled_pct": null,
+   "unlabelled_pct": -1.78,
+   "labelled_minus_unlabelled_pts": null,
+   "diff_ci_pts": null
+  },
+  "lookfantastic": {
+   "products": 257,
+   "effect_pct": -8.96,
+   "ci": [
+    -9.92,
+    -7.99
+   ],
+   "labelled_products": 225,
+   "unlabelled_products": 32,
+   "labelled_pct": -9.4,
+   "unlabelled_pct": -5.83,
+   "labelled_minus_unlabelled_pts": -3.86,
+   "diff_ci_pts": [
+    -6.44,
+    -1.39
+   ]
+  },
+  "notino": {
+   "products": 290,
+   "effect_pct": -7.39,
+   "ci": [
+    -8.64,
+    -6.16
+   ],
+   "labelled_products": 214,
+   "unlabelled_products": 76,
+   "labelled_pct": -9.79,
+   "unlabelled_pct": -0.28,
+   "labelled_minus_unlabelled_pts": -10.02,
+   "diff_ci_pts": [
+    -12.92,
+    -7.23
+   ]
+  },
+  "tigota": {
+   "products": 314,
+   "effect_pct": 3.18,
+   "ci": [
+    2.17,
+    4.23
+   ],
+   "labelled_products": 30,
+   "unlabelled_products": 284,
+   "labelled_pct": -7.68,
+   "unlabelled_pct": 4.39,
+   "labelled_minus_unlabelled_pts": -12.29,
+   "diff_ci_pts": [
+    -14.54,
+    -10.15
+   ]
+  },
+  "toyscenter": {
+   "products": 301,
+   "effect_pct": 4.78,
+   "ci": [
+    3.71,
+    5.87
+   ],
+   "labelled_products": 56,
+   "unlabelled_products": 245,
+   "labelled_pct": -9.48,
+   "unlabelled_pct": 8.35,
+   "labelled_minus_unlabelled_pts": -17.98,
+   "diff_ci_pts": [
+    -20.06,
+    -16.0
+   ]
+  },
+  "unieuro": {
+   "products": 208,
+   "effect_pct": 0.55,
+   "ci": [
+    0.05,
+    1.08
+   ],
+   "labelled_products": 8,
+   "unlabelled_products": 200,
+   "labelled_pct": -8.07,
+   "unlabelled_pct": 0.91,
+   "labelled_minus_unlabelled_pts": -9.32,
+   "diff_ci_pts": null
+  }
+ },
+ "classifier_data": {
+  "labels": 882,
+  "positives": 421,
+  "positive_rate": 0.477,
+  "products": 684
+ },
+ "baselines": {
+  "prior_brier": 0.249,
+  "rule": {
+   "definition": "shop shows a 30-day low at or below today's price, or the % is counted from a list price",
+   "accuracy": 0.653,
+   "precision": 0.635,
+   "recall": 0.644
+  }
+ },
+ "cv_group_kfold": {
+  "logistic regression": {
+   "roc_auc": 0.875,
+   "pr_auc": 0.88,
+   "brier": 0.144,
+   "accuracy": 0.794
+  },
+  "gradient boosting": {
+   "roc_auc": 0.91,
+   "pr_auc": 0.902,
+   "brier": 0.123,
+   "accuracy": 0.824
+  }
+ },
+ "leave_one_shop_out": {
+  "lookfantastic": {
+   "logistic regression": {
+    "roc_auc": 0.832,
+    "pr_auc": 0.886,
+    "brier": 0.201,
+    "accuracy": 0.66
+   },
+   "gradient boosting": {
+    "roc_auc": 0.812,
+    "pr_auc": 0.855,
+    "brier": 0.191,
+    "accuracy": 0.777
+   },
+   "positive_rate": 0.534,
+   "n": 206
+  },
+  "toyscenter": {
+   "logistic regression": {
+    "roc_auc": 0.935,
+    "pr_auc": 0.956,
+    "brier": 0.468,
+    "accuracy": 0.377
+   },
+   "gradient boosting": {
+    "roc_auc": 0.898,
+    "pr_auc": 0.935,
+    "brier": 0.192,
+    "accuracy": 0.674
+   },
+   "positive_rate": 0.657,
+   "n": 175
+  },
+  "notino": {
+   "logistic regression": {
+    "roc_auc": 0.634,
+    "pr_auc": 0.685,
+    "brier": 0.445,
+    "accuracy": 0.463
+   },
+   "gradient boosting": {
+    "roc_auc": 0.718,
+    "pr_auc": 0.784,
+    "brier": 0.482,
+    "accuracy": 0.466
+   },
+   "positive_rate": 0.551,
+   "n": 341
+  },
+  "tigota": {
+   "logistic regression": {
+    "roc_auc": 0.165,
+    "pr_auc": 0.047,
+    "brier": 0.155,
+    "accuracy": 0.877
+   },
+   "gradient boosting": {
+    "roc_auc": 0.97,
+    "pr_auc": 0.619,
+    "brier": 0.406,
+    "accuracy": 0.206
+   },
+   "positive_rate": 0.045,
+   "n": 155
+  }
+ },
+ "ablation_roc_auc": {
+  "all features": {
+   "logistic regression": 0.875,
+   "gradient boosting": 0.91
+  },
+  "without start day": {
+   "logistic regression": 0.865,
+   "gradient boosting": 0.888
+  },
+  "without shop": {
+   "logistic regression": 0.855,
+   "gradient boosting": 0.906
+  },
+  "without start day and shop": {
+   "logistic regression": 0.841,
+   "gradient boosting": 0.875
+  }
+ },
+ "permutation_importance_auc_drop": {
+  "list_price_based": 0.0007,
+  "category": 0.0014,
+  "shows_low30": 0.005,
+  "log_price": 0.0162,
+  "low30_to_price": 0.0175,
+  "shop": 0.0362,
+  "low30_to_ref": 0.0657,
+  "claimed": 0.0742,
+  "start_day": 0.0921
+ }
+}
