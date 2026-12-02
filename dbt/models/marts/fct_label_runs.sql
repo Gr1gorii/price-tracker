@@ -27,11 +27,11 @@ runs as (
         max(ts)                                      as last_ts,
         count(*)                                     as readings,
         arg_min(price, ts)                           as start_price,
-        arg_min(prev_price, ts)                      as start_prev_price,
-        arg_min(pct_shown, ts)                       as start_pct_shown,
+        arg_min_null(prev_price, ts)                 as start_prev_price,
+        arg_min_null(pct_shown, ts)                  as start_pct_shown,
         arg_max(price, ts)                           as last_price,
-        arg_max(next_ts, ts)                         as end_ts,       -- first reading without a discount
-        arg_max(next_price, ts)                      as price_after,
+        arg_max_null(next_ts, ts)                    as end_ts,       -- first reading without a discount
+        arg_max_null(next_price, ts)                 as price_after,
         min(ts) = any_value(first_reading_ts)        as left_truncated,
         any_value(last_reading_ts)                   as product_last_ts
     from readings

@@ -39,3 +39,28 @@ models:
         description: Days from the end of the product's previous run to the start of this one; null for the first run seen.
       - name: gap_days
         description: For ended runs, days from the end of the run to the start of the next one (label_returned) or to the product's last reading.
+
+unit_tests:
+  - name: a_label_still_on_at_the_last_reading_is_censored
+    description: >
+      The run of product a is still on at its last reading, so it has not ended; its first reading
+      shows only a percentage, so the run is list-price based even though a later reading shows a
+      crossed-out price. The run of product b ends when the label disappears and the price goes up.
+    model: fct_label_runs
+    given:
+      - input: ref('stg_observations')
+        rows:
+          - {url: a, shop: s, ts: "2026-11-01 07:00:00+00", has_discount: false, price: 12.0, prev_price: null, pct_shown: null}
+          - {url: a, shop: s, ts: "2026-11-01 19:00:00+00", has_discount: true,  price: 10.0, prev_price: null, pct_shown: 20.0}
+          - {url: a, shop: s, ts: "2026-11-02 07:00:00+00", has_discount: true,  price: 10.0, prev_price: 12.5, pct_shown: null}
+          - {url: b, shop: s, ts: "2026-11-01 07:00:00+00", has_discount: false, price: 12.0, prev_price: null, pct_shown: null}
+          - {url: b, shop: s, ts: "2026-11-01 19:00:00+00", has_discount: true,  price: 10.0, prev_price: 12.0, pct_shown: null}
+          - {url: b, shop: s, ts: "2026-11-02 07:00:00+00", has_discount: false, price: 12.5, prev_price: null, pct_shown: null}
+      - input: ref('int_discount_episodes')
+        rows: []
+      - input: ref('int_episode_windows')
+        rows: []
+    expect:
+      rows:
+        - {product_id: 86f7e437, ended: false, duration_days: 0.5, list_price_based: true,  claimed_pct: 20.0, price_change_after_pct: null}
+        - {product_id: e9d71f5e, ended: true,  duration_days: 0.5, list_price_based: false, claimed_pct: 16.7, price_change_after_pct: 25.0}
