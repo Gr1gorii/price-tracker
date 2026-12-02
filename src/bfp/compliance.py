@@ -23,14 +23,14 @@ from __future__ import annotations
 
 import hashlib
 from dataclasses import dataclass
-from datetime import date, timedelta
+from datetime import date
 
 import numpy as np
 import pandas as pd
 
+from bfp import storage
 from bfp.config import ComplianceSettings, Config, Paths
 from bfp.parse.prices import NOT_PURCHASABLE
-from bfp import storage
 
 TZ = "Europe/Rome"
 

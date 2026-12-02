@@ -6,7 +6,6 @@ import csv
 import gzip
 import json
 import re
-from pathlib import Path
 
 import typer
 

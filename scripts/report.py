@@ -5,7 +5,7 @@ Writes docs/figures/*.png and docs/report_numbers.json. Takes a few minutes (the
 """
 import json
 import math
-from datetime import date, timedelta
+from datetime import date
 from pathlib import Path
 
 import matplotlib

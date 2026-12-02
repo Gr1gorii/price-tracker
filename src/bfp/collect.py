@@ -14,14 +14,13 @@ from urllib.parse import urlsplit
 
 import httpx
 
-from bfp import __version__
+from bfp import __version__, storage
 from bfp.config import Config, Paths, Product, Shop
 from bfp.extras import low30_from_api
 from bfp.http import DomainLimiter, Fetcher, FetchResult, make_client
 from bfp.parse import parse_page
 from bfp.robots import RobotsCache
 from bfp.schedule import Slot, shop_done
-from bfp import storage
 
 log = logging.getLogger("bfp.collect")
 CHECKPOINT_EVERY = 100

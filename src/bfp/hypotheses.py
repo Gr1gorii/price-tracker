@@ -10,7 +10,6 @@ Frozen inputs (written once by `bfp hypotheses --freeze`, then committed):
 
 from __future__ import annotations
 
-import re
 from datetime import date
 from pathlib import Path
 

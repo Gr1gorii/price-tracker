@@ -7,9 +7,9 @@ from datetime import datetime
 
 import httpx
 
+from bfp import storage
 from bfp.config import Config, Paths
 from bfp.schedule import expected_slots
-from bfp import storage
 
 FAIL_COLS = ("parse_failed", "needs_js", "not_found", "http_error", "network_error", "blocked", "render_error", "skipped_blocked")
 

@@ -2,10 +2,8 @@
 
 They need the ml dependency group (uv sync --group ml); without it they are skipped.
 """
-import json
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 import pytest
 

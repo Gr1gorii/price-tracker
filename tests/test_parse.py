@@ -1,10 +1,10 @@
 from decimal import Decimal as D
 
+from conftest import fixture_html
+
 from bfp.config import Selectors, Shop
 from bfp.parse import parse_page
 from bfp.parse.display import low30_from_text
-
-from conftest import fixture_html
 
 URL = "https://www.shop.test/p/smartphone-x-128"
 

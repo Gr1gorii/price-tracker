@@ -243,7 +243,7 @@ def check(
     history_url: Optional[str] = typer.Option(None, help="URL for chart (a); default: worst flagged episode"),
 ):
     """Compliance check → reports/compliance.csv, episodes.csv and 3 PNGs."""
-    from bfp import compliance, plots
+    from bfp import compliance
 
     paths, cfg = _setup()
     df = compliance.load_ok_observations(paths)

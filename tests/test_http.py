@@ -2,10 +2,9 @@ import asyncio
 
 import httpx
 import respx
+from conftest import fixture_html
 
 from bfp.http import DomainLimiter, Fetcher, looks_blocked, make_client
-
-from conftest import fixture_html
 
 
 def test_limiter_spacing(clock):

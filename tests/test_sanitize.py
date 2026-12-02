@@ -1,9 +1,9 @@
 from decimal import Decimal as D
 
+from conftest import fixture_html
+
 from bfp.parse import parse_page
 from bfp.sanitize import sanitize_html
-
-from conftest import fixture_html
 
 
 def test_reviews_and_personal_data_removed_product_kept(shop):

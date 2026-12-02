@@ -6,14 +6,13 @@ from datetime import date
 import httpx
 import pyarrow.parquet as pq
 import respx
+from conftest import fixture_html
 
 from bfp.collect import run_collection
 from bfp.config import load_config
 from bfp.http import DomainLimiter
 from bfp.schedule import Slot
 from bfp.storage import connect, load_blocked
-
-from conftest import fixture_html
 
 SLOT = Slot("2026-10-10T08", date(2026, 10, 10), True)
 ROBOTS = "User-agent: *\nDisallow: /private/\n"
