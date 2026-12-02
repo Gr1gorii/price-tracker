@@ -49,3 +49,19 @@ models:
       - name: bump_ts
         description: Reading at which that rise was seen.
 
+  - name: int_label_checks
+    description: Every reading that showed a discount, with the announced and the real discount and the four flags.
+    columns:
+      - name: observation_id
+        data_tests: [unique, not_null]
+      - name: claimed_discount
+        description: Announced discount as a fraction; the shown percentage, else computed from the crossed-out price.
+      - name: reference_price
+        description: Price the shop implies the product cost before; the crossed-out price, else price / (1 - shown %).
+      - name: real_discount
+        description: 1 - price / true_low30. Zero or below means no saving against the 30-day low.
+      - name: verdict
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["ok", "flagged", "insufficient_history"]
