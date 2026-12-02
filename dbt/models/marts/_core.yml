@@ -23,3 +23,36 @@ models:
                 to: ref('dim_shops')
                 field: shop
 
+  - name: fct_daily_prices
+    description: >
+      One row per product and Rome day: lowest price, lowest purchasable price, label shown,
+      and the comparison with the lowest purchasable price of the month before Black Week.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: ["url", "day"]
+    columns:
+      - name: url
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: url
+      - name: period
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["month before", "black week", "other"]
+      - name: low_before
+        description: Lowest purchasable price from 21 October to 19 November.
+      - name: usual_price
+        description: Median daily price from 5 October to 15 November.
+      - name: price_index
+        description: Day price as % of the usual price.
+      - name: vs_month_before
+        description: cheaper, same (within 1%) or more expensive than low_before; null when either price is missing.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["cheaper", "same", "more expensive"]
