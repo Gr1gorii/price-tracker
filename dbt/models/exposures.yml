@@ -1,0 +1,44 @@
+version: 2
+
+exposures:
+  - name: research_report
+    label: Black Friday 2026 research report
+    type: analysis
+    maturity: high
+    url: https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md
+    description: The published numbers; tests/assert_scorecard_matches_report.sql checks the marts against them.
+    owner:
+      name: Gr1gorii
+    depends_on:
+      - ref('fct_black_week_labels')
+      - ref('shop_scorecard')
+      - ref('real_deals_by_day')
+      - ref('black_friday_by_category')
+
+  - name: empty_label_classifier
+    label: Empty discount label classifier
+    type: ml
+    maturity: medium
+    url: https://github.com/Gr1gorii/price-tracker/blob/main/docs/ml-engineering.md
+    description: Trained on the checked labels; the target is no_real_saving.
+    owner:
+      name: Gr1gorii
+    depends_on:
+      - ref('fct_black_week_labels')
+
+  - name: bi_dashboard
+    label: Shop scorecard dashboard
+    type: dashboard
+    maturity: low
+    url: https://github.com/Gr1gorii/price-tracker/blob/main/docs/bi-dashboard.md
+    description: Built from the CSV files in exports/bi (see docs/bi-dashboard.md).
+    owner:
+      name: Gr1gorii
+    depends_on:
+      - ref('bi_shops')
+      - ref('bi_products')
+      - ref('bi_daily_prices')
+      - ref('bi_labels')
+      - ref('bi_shop_scorecard')
+      - ref('bi_daily_shop_kpis')
+      - ref('bi_real_deals_by_day')
