@@ -1,5 +1,5 @@
 # Shortcuts for the common tasks. Every target is a plain uv command; see README.md.
-.PHONY: setup test check report analysis models train serve monitor bench dbt dbt-docs all
+.PHONY: setup test check report analysis models survival train serve monitor bench dbt dbt-docs all
 
 setup:
 	uv sync --group ml --group analysis
@@ -33,6 +33,9 @@ bench:
 	uv run --group ml python -m bfp.ml.bench
 
 all: check report analysis models train test
+
+survival: dbt
+	uv run --group analysis python scripts/survival.py
 
 dbt:
 	uv run --group dbt dbt build --project-dir dbt --profiles-dir dbt
