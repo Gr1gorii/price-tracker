@@ -1,0 +1,27 @@
+name: space
+
+# Deploys the scoring API to a Hugging Face Space. Runs only when the repository has the variable
+# HF_SPACE (for example user/discount-label-scorer) and the secret HF_TOKEN (a write token).
+
+on:
+  workflow_run:
+    workflows: ["ml"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: >-
+      vars.HF_SPACE != '' &&
+      (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: astral-sh/setup-uv@v6
+      - name: Deploy
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: uv run --no-project --with "huggingface_hub>=1.0" python ml/space/deploy.py "${{ vars.HF_SPACE }}"
