@@ -1,0 +1,206 @@
+{
+ "version": "20261202-03c6eef5",
+ "created_at": "2026-12-02T00:00:09+00:00",
+ "git_sha": "412171a",
+ "data": {
+  "path": "exports/label_episodes.csv",
+  "sha256": "03c6eef5e1a14bb5290e17571907f2f4f57b54d46c1c0b2ebeca2a0619a227b3",
+  "rows": 882,
+  "positive_rate": 0.4773,
+  "start_dates": [
+   "2026-10-26",
+   "2026-12-01"
+  ]
+ },
+ "features": {
+  "numeric": [
+   "claimed",
+   "list_price_based",
+   "shows_low30",
+   "low30_to_price",
+   "low30_to_ref",
+   "log_price"
+  ],
+  "categorical": [
+   "shop",
+   "category"
+  ],
+  "known_shops": [
+   "lookfantastic",
+   "notino",
+   "tigota",
+   "toyscenter",
+   "unieuro"
+  ],
+  "known_categories": [
+   "beauty",
+   "toys"
+  ]
+ },
+ "target": "label gives no real saving: real discount <= 0.5% against the lowest in-stock price of the previous 30 days",
+ "threshold": 0.44,
+ "config": {
+  "seed": 0,
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "max_iter": 300,
+  "folds": 5,
+  "time_split": "2026-11-27",
+  "gates": {
+   "cv_roc_auc_min": 0.85,
+   "cv_brier_max": 0.16
+  }
+ },
+ "metrics": {
+  "cv_grouped_by_product": {
+   "roc_auc": 0.8859,
+   "pr_auc": 0.8766,
+   "brier": 0.1388,
+   "f1": 0.7944,
+   "accuracy": 0.8016,
+   "n": 882,
+   "positive_rate": 0.4773
+  },
+  "out_of_time": {
+   "roc_auc": 0.9114,
+   "pr_auc": 0.9146,
+   "brier": 0.1757,
+   "f1": 0.6933,
+   "accuracy": 0.7463,
+   "n": 272,
+   "positive_rate": 0.5147
+  },
+  "out_of_time_split": "2026-11-27"
+ },
+ "quality_gates": {
+  "passed": true,
+  "cv_roc_auc": true,
+  "cv_brier": true
+ },
+ "reference_profile": {
+  "claimed": {
+   "edges": [
+    15.014925373134336,
+    19.999999999999996,
+    20.0,
+    20.000000000000007,
+    25.0,
+    29.944692013526748,
+    30.0,
+    30.902502085070868
+   ],
+   "shares": [
+    0.099773,
+    0.039683,
+    0.150794,
+    0.087302,
+    0.114512,
+    0.10771,
+    0.092971,
+    0.206349,
+    0.100907
+   ]
+  },
+  "list_price_based": {
+   "edges": [
+    0.5
+   ],
+   "shares": [
+    0.568027,
+    0.431973
+   ]
+  },
+  "shows_low30": {
+   "edges": [
+    0.5
+   ],
+   "shares": [
+    0.251701,
+    0.748299
+   ]
+  },
+  "low30_to_price": {
+   "edges": [
+    0.8867340067340067,
+    1.0,
+    1.0289566755083999,
+    1.1409785067873304,
+    1.25,
+    1.3361344537815125,
+    1.4285714285714286
+   ],
+   "shares": [
+    0.300454,
+    0.063492,
+    0.136054,
+    0.099773,
+    0.095238,
+    0.100907,
+    0.043084,
+    0.160998
+   ]
+  },
+  "low30_to_ref": {
+   "edges": [
+    0.6799999999999999,
+    0.75,
+    0.8203977376391169,
+    0.9198391959798995,
+    1.0
+   ],
+   "shares": [
+    0.292517,
+    0.064626,
+    0.142857,
+    0.099773,
+    0.092971,
+    0.307256
+   ]
+  },
+  "log_price": {
+   "edges": [
+    1.6654298854546243,
+    2.250449249818768,
+    2.485819335717308,
+    2.7523860149222616,
+    3.0330262020492773,
+    3.258096538021482,
+    3.665891099194519,
+    4.024922902273753,
+    4.499523941011247
+   ],
+   "shares": [
+    0.100907,
+    0.099773,
+    0.099773,
+    0.098639,
+    0.100907,
+    0.098639,
+    0.100907,
+    0.099773,
+    0.099773,
+    0.100907
+   ]
+  },
+  "shop": {
+   "shares": {
+    "notino": 0.386621,
+    "lookfantastic": 0.23356,
+    "toyscenter": 0.198413,
+    "tigota": 0.175737,
+    "unieuro": 0.005669
+   }
+  },
+  "category": {
+   "shares": {
+    "beauty": 0.795918,
+    "toys": 0.204082
+   }
+  }
+ },
+ "library_versions": {
+  "scikit-learn": "1.9.1",
+  "pandas": "3.0.6",
+  "numpy": "2.5.3"
+ }
+}
