@@ -29,3 +29,23 @@ models:
         description: Time of the first reading of the episode.
         data_tests: [not_null]
 
+  - name: int_episode_windows
+    description: For every episode, the 30 days before its start; the law measures a reduction against the lowest price of that period.
+    columns:
+      - name: episode_id
+        data_tests: [unique, not_null]
+      - name: history_days
+        description: Rome days with at least one successful reading in the window.
+        data_tests:
+          - not_null
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 31
+      - name: true_low30
+        description: Lowest purchasable price in the window. With two readings a day it is an upper bound of the real low.
+      - name: bump_pct
+        description: Largest rise of a price over the lowest price before it, inside the window.
+      - name: bump_ts
+        description: Reading at which that rise was seen.
+
