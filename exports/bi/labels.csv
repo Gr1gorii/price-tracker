@@ -1,0 +1,883 @@
+episode_id,product_id,shop,category,title,start_date,price,reference_price,reference_source,claimed_pct,true_low30,real_pct,reference_above_low30,price_bump,bump_date,low30_shown,no_real_saving
+lookfantastic:152a4baf:20261026T2023,152a4baf,lookfantastic,beauty,Natasha Denona Mini Rose Palette,2026-10-26,20.93,29.9,list price from -N%,30.0,22.43,6.7,true,true,2026-10-12,,false
+lookfantastic:2ff7bbb0:20261026T2010,2ff7bbb0,lookfantastic,beauty,TOM FORD Bitter Peach Eau de Parfum 50ml,2026-10-26,233.45,333.5,list price from -N%,30.0,250.13,6.7,true,true,2026-10-07,,false
+lookfantastic:3e1046be:20261026T2012,3e1046be,lookfantastic,beauty,TOM FORD Jasmin Rouge Eau de Parfum 50ml,2026-10-26,178.71,255.3,list price from -N%,30.0,191.48,6.7,true,true,2026-10-05,,false
+lookfantastic:52483d72:20261026T2009,52483d72,lookfantastic,beauty,Dolce&Gabbana The One For Men Parfum 50ml,2026-10-26,74.87,106.96,list price from -N%,30.0,80.21,6.7,true,true,2026-10-12,,false
+lookfantastic:52bbeaa2:20261026T2007,52bbeaa2,lookfantastic,beauty,Eau de Parfum Spray Lost Cherry Tom Ford - 100ml,2026-10-26,317.98,454.26,list price from -N%,30.0,340.69,6.7,true,true,2026-10-12,,false
+lookfantastic:5f0b9baf:20261026T2006,5f0b9baf,lookfantastic,beauty,K by Dolce&Gabbana Eau de Parfum 50 ml,2026-10-26,63.95,95.45,list price from -N%,33.0,71.59,10.7,true,true,2026-10-12,,false
+lookfantastic:5f84b9ff:20261026T2011,5f84b9ff,lookfantastic,beauty,BOSS Bottled Beyond Eau de Parfum for Him 50ml,2026-10-26,64.4,92.0,list price from -N%,30.0,69.0,6.7,true,true,2026-10-13,,false
+lookfantastic:6374f55b:20261026T2011,6374f55b,lookfantastic,beauty,Dolce&Gabbana Light Blue Eau de Toilette 200ml,2026-10-26,146.51,209.3,list price from -N%,30.0,156.98,6.7,true,true,2026-10-12,,false
+lookfantastic:6a50fb39:20261026T2027,6a50fb39,lookfantastic,beauty,Christophe Robin Pre-Curved Blowdry Hairbrush with Natural Boar-Bristle and Wood - 12 Rows,2026-10-26,49.7,71.0,list price from -N%,30.0,53.25,6.7,true,true,2026-10-02,,false
+lookfantastic:701e4f5a:20261026T2011,701e4f5a,lookfantastic,beauty,Dolce&Gabbana Q Parfum Spray 100ml,2026-10-26,103.5,172.5,list price from -N%,40.0,103.5,0.0,true,true,2026-10-12,,true
+lookfantastic:8420eaa9:20261026T2007,8420eaa9,lookfantastic,beauty,Dolce&Gabbana Light Blue Capri In Love Pour Homme Eau de Parfum 50ml,2026-10-26,63.95,95.45,list price from -N%,33.0,71.59,10.7,true,true,2026-10-12,,false
+lookfantastic:8cb8660a:20261026T2017,8cb8660a,lookfantastic,beauty,AMELIORATE Clarifying Facial Cleanser 200ml,2026-10-26,8.5,17.0,list price from -N%,50.0,11.9,28.6,true,true,2026-10-13,,false
+lookfantastic:abc0d8be:20261026T2016,abc0d8be,lookfantastic,beauty,AMELIORATE Clarifying Facial Cream 100ml,2026-10-26,12.5,25.0,list price from -N%,50.0,17.5,28.6,true,true,2026-10-13,,false
+lookfantastic:bf277492:20261026T2018,bf277492,lookfantastic,beauty,Avène Ultra Fluid Invisible SPF50 50ml,2026-10-26,16.91,24.16,list price from -N%,30.0,18.11,6.6,true,true,2026-10-12,,false
+lookfantastic:bfd1ac91:20261026T2014,bfd1ac91,lookfantastic,beauty,ESPA Optimal Skin Pro-Moisturiser 55ml,2026-10-26,53.2,76.0,list price from -N%,30.0,57.0,6.7,true,true,2026-10-12,,false
+lookfantastic:eecfbc2d:20261026T2018,eecfbc2d,lookfantastic,beauty,ESPA Protect & Brighten Daily Skin Shield SPF 50 50ml,2026-10-26,53.2,76.0,list price from -N%,30.0,64.6,17.6,true,true,2026-10-19,,false
+lookfantastic:3398b1a9:20261027T2012,3398b1a9,lookfantastic,beauty,Valentino Born in Roma Uomo Eau de Toilette for Him 50ml,2026-10-27,64.69,86.25,list price from -N%,25.0,64.69,0.0,true,true,2026-10-12,,true
+lookfantastic:c53300d6:20261027T2008,c53300d6,lookfantastic,beauty,Valentino Vendetta Uomo Eau De Parfum 90ml,2026-10-27,90.16,128.8,list price from -N%,30.0,96.6,6.7,true,true,2026-10-12,,false
+lookfantastic:d2057f8c:20261027T2010,d2057f8c,lookfantastic,beauty,Valentino Born in Roma Uomo Coral Eau de Toilette Uomo 100ml,2026-10-27,78.89,112.7,list price from -N%,30.0,84.53,6.7,true,true,2026-10-12,,false
+lookfantastic:0954d809:20261028T2024,0954d809,lookfantastic,beauty,Max Factor False Lash Effect mascara - Black Brown,2026-10-28,10.45,14.93,list price from -N%,30.0,10.45,0.0,true,true,2026-10-12,,true
+lookfantastic:52a27b0a:20261028T2022,52a27b0a,lookfantastic,beauty,Rimmel Sculpting Highlighter Palette - 002 18.5g,2026-10-28,6.43,9.19,list price from -N%,30.0,6.43,0.0,true,false,,,true
+lookfantastic:92dc43df:20261028T2022,92dc43df,lookfantastic,beauty,"Max Factor False Lash Effect mascara - Raven Black 13,1 ml",2026-10-28,10.45,14.93,list price from -N%,30.0,10.45,0.0,true,true,2026-10-12,,true
+lookfantastic:c38784f5:20261101T2012,c38784f5,lookfantastic,beauty,TOM FORD Tuscan Leather Eau de Parfum Spray 30ml,2026-11-01,139.84,174.8,list price from -N%,20.0,125.06,-11.8,true,true,2026-10-05,,true
+lookfantastic:8a1960ba:20261102T2017,8a1960ba,lookfantastic,beauty,Eucerin Anti-Pigment SPF 30 Crema Giorno 50 ml,2026-11-02,30.59,43.7,list price from -N%,30.0,32.78,6.7,true,true,2026-10-08,,false
+lookfantastic:d43e9e0c:20261102T2022,d43e9e0c,lookfantastic,beauty,Eucerin Dermopure Clinical Triple Action Serum 40ml,2026-11-02,16.91,24.16,list price from -N%,30.0,18.11,6.6,true,true,2026-10-08,,false
+lookfantastic:1f657b55:20261103T2009,1f657b55,lookfantastic,beauty,Dopobarba Stronger with You Intensely Armani- 100ml,2026-11-03,72.45,120.75,list price from -N%,40.0,84.53,14.3,true,true,2026-10-18,,false
+lookfantastic:40c0ca1e:20261103T2019,40c0ca1e,lookfantastic,beauty,Kérastase Chronologiste Restorative Overnight Hair Serum 90ml,2026-11-03,44.92,64.17,list price from -N%,30.0,47.43,5.3,true,true,2026-10-08,,false
+lookfantastic:0e8e0185:20261104T2012,0e8e0185,lookfantastic,beauty,Armani Stronger With You Parfum 50ml,2026-11-04,63.6,90.86,list price from -N%,30.0,63.6,0.0,true,true,2026-10-18,,true
+lookfantastic:6fb0a059:20261104T2014,6fb0a059,lookfantastic,beauty,Biossance Squalane + 5% Niacinamide Brightening Eye Serum 15ml,2026-11-04,35.42,50.6,list price from -N%,30.0,37.95,6.7,true,true,2026-10-19,,false
+lookfantastic:8b864074:20261104T2007,8b864074,lookfantastic,beauty,Armani Acqua Di Gio Profondo Eau de Toilette 50ml,2026-11-04,57.96,82.8,list price from -N%,30.0,57.96,0.0,true,true,2026-10-12,,true
+lookfantastic:b80e3f70:20261104T2012,b80e3f70,lookfantastic,beauty,Emporio Armani Stronger With You Spices Eau de Parfum 100ml,2026-11-04,92.58,132.26,list price from -N%,30.0,92.58,0.0,true,true,2026-10-12,,true
+lookfantastic:d2e5a95f:20261104T2011,d2e5a95f,lookfantastic,beauty,Giorgio Armani Si Passione Red Bloom Eau de Parfum 100ml,2026-11-04,114.31,163.3,list price from -N%,30.0,114.31,0.0,true,true,2026-10-12,,true
+lookfantastic:26570180:20261109T2012,26570180,lookfantastic,beauty,L'Oréal Paris Elvive Glycolic Gloss Siero Senza Risciacquo per Capelli Spenti 150 ml,2026-11-09,9.78,19.56,list price from -N%,50.0,19.54,49.9,false,false,,,false
+lookfantastic:3088c110:20261109T2012,3088c110,lookfantastic,beauty,Garnier Wonder Tint SPF 50 Medium,2026-11-09,8.63,17.26,list price from -N%,50.0,11.55,25.3,true,true,2026-10-26,,false
+lookfantastic:d813e6a8:20261109T2021,d813e6a8,lookfantastic,beauty,Prada Dimensions Refillable Eyeshadow Palette 02 - Profusion,2026-11-09,53.94,77.06,list price from -N%,30.0,61.64,12.5,true,true,2026-11-02,,false
+lookfantastic:f3b540a6:20261109T2020,f3b540a6,lookfantastic,beauty,Prada Dimensions Eyeshadow Palette 04 - Poetry,2026-11-09,44.28,63.26,list price from -N%,30.0,50.6,12.5,true,true,2026-11-02,,false
+lookfantastic:ff9cd194:20261109T2015,ff9cd194,lookfantastic,beauty,"Garnier Pure Active Salicylic 7-Day Clinical Anti-Blemish Serum, Reduces Blemishes 30ml",2026-11-09,10.61,16.08,list price from -N%,34.0,10.78,1.6,true,true,2026-10-26,,false
+lookfantastic:488756d3:20261111T2005,488756d3,lookfantastic,beauty,Burberry Hero Eau de Parfum Uomo e Deodorante Set Regalo Duo 50ml e 75ml,2026-11-11,67.62,96.6,list price from -N%,30.0,96.6,30.0,false,false,,,false
+lookfantastic:6de8b879:20261112T2022,6de8b879,lookfantastic,beauty,Aveda Men Pure-Formance Shampoo 300 ml,2026-11-12,24.61,32.81,list price from -N%,25.0,24.59,-0.1,true,true,2026-10-21,,true
+lookfantastic:abfa5ca5:20261113T2006,abfa5ca5,lookfantastic,beauty,Armani Stronger With You Amber Eau de Parfum 100ml,2026-11-13,86.14,123.06,list price from -N%,30.0,92.29,6.7,true,true,2026-10-18,,false
+lookfantastic:86f05b20:20261114T2014,86f05b20,lookfantastic,beauty,The Ordinary Multi-Peptide + HA Serum 30 ml,2026-11-14,14.63,18.29,list price from -N%,20.0,18.06,19.0,true,false,,,false
+lookfantastic:e3d3ce4b:20261114T2011,e3d3ce4b,lookfantastic,beauty,The Ordinary Siero Multi Peptide per Ciglia e Sopracciglia 5ml,2026-11-14,13.06,16.33,list price from -N%,20.0,16.33,20.0,false,false,,,false
+lookfantastic:01326e59:20261115T2011,01326e59,lookfantastic,beauty,"La Roche Posay Anthelios UVAIR Serum Sunscreen SPF50+ Medium with Hyaluronic Acid, Niacinamide & Vitamin E, For all skin types, 50ml",2026-11-15,21.74,31.06,list price from -N%,30.0,24.84,12.5,true,true,2026-11-09,,false
+lookfantastic:21f33190:20261115T2012,21f33190,lookfantastic,beauty,Elizabeth Arden Eight Hour HydraPlay Moisturizer 45ml and Skin Protectant 50ml,2026-11-15,56.93,75.91,list price from -N%,25.0,56.93,0.0,true,true,2026-11-11,,true
+lookfantastic:25cbf48b:20261115T2014,25cbf48b,lookfantastic,beauty,Eve Lom Crema Idratante 50 ml,2026-11-15,72.45,103.5,list price from -N%,30.0,103.5,30.0,false,false,,,false
+lookfantastic:3bae4d36:20261115T2016,3bae4d36,lookfantastic,beauty,Elizabeth Arden Vitamin C Siero Illuminante alle Ceramidi 60 Capsule,2026-11-15,73.31,97.75,list price from -N%,25.0,78.2,6.3,true,true,2026-10-18,,false
+lookfantastic:5fe84d44:20261115T2020,5fe84d44,lookfantastic,beauty,Elizabeth Arden Eight Hour Cream Trattamento Idratante Mani Intenso 30 ml,2026-11-15,10.35,13.8,list price from -N%,25.0,11.04,6.2,true,true,2026-11-11,,false
+lookfantastic:6235f3f2:20261115T2013,6235f3f2,lookfantastic,beauty,Protezione solare anti-pigmentazione e anti-rughe Bioderma Photoderm SPF50+ 40ml,2026-11-15,18.11,24.15,list price from -N%,25.0,24.15,25.0,false,false,,,false
+lookfantastic:89f21940:20261115T2010,89f21940,lookfantastic,beauty,Mario Badescu Gentle Foaming Cleanser 177ml,2026-11-15,12.88,18.4,list price from -N%,30.0,18.4,30.0,false,false,,,false
+lookfantastic:90f40cbe:20261115T2015,90f40cbe,lookfantastic,beauty,Kiehl's Ultra Body Mega Moisture Crema allo Squalano 250ml,2026-11-15,34.62,49.46,list price from -N%,30.0,34.62,0.0,true,true,2026-11-11,,true
+lookfantastic:9b275b51:20261115T2011,9b275b51,lookfantastic,beauty,Elizabeth Arden Retinol Ceramide Line Erasing Crema Contorno Occhi 15 ml,2026-11-15,47.44,63.25,list price from -N%,25.0,50.6,6.2,true,true,2026-11-11,,false
+lookfantastic:ae7d94f5:20261115T2021,ae7d94f5,lookfantastic,beauty,Joico Blonde Life Brightening Conditioner 1000ml,2026-11-15,48.7,69.57,list price from -N%,30.0,69.58,30.0,false,false,,,false
+lookfantastic:da9f4e5b:20261115T2016,da9f4e5b,lookfantastic,beauty,VICHY Capital Soleil UV Age Daily SPF 50+ crema solare invisibile con niacinamide 40 ml,2026-11-15,18.52,26.46,list price from -N%,30.0,19.84,6.7,true,true,2026-11-09,,false
+lookfantastic:f0d18c82:20261115T2010,f0d18c82,lookfantastic,beauty,Bioderma Cicabio Ultra Repairing Soothing Healing Cream with Hyaluronic Acid SPF50+ 40ml,2026-11-15,10.47,14.96,list price from -N%,30.0,14.95,30.0,false,false,,,false
+lookfantastic:f6cb8e3b:20261115T2022,f6cb8e3b,lookfantastic,beauty,KMS Thermashape Hot Flex Heat Protection and Styling Spray for All Hair Types 200ml,2026-11-15,17.71,25.3,list price from -N%,30.0,20.24,12.5,true,true,2026-11-09,,false
+lookfantastic:2641c5ca:20261116T2023,2641c5ca,lookfantastic,beauty,Giovanni Smooth as Silk Balsamo Idratante 250 ml,2026-11-16,8.08,11.54,list price from -N%,30.0,12.9,37.4,false,false,,,false
+lookfantastic:62692ad6:20261116T2011,62692ad6,lookfantastic,beauty,NARS Radiant Creamy Concealer Brush,2026-11-16,19.78,28.26,list price from -N%,30.0,21.14,6.4,true,true,2026-10-26,,false
+lookfantastic:bde95bfe:20261116T2023,bde95bfe,lookfantastic,beauty,L'Oréal Professionnel Serié Expert Absolut Repair Molecular shampoo 300 ml,2026-11-16,21.74,31.06,list price from -N%,30.0,31.05,30.0,false,false,,,false
+lookfantastic:f49954c9:20261116T2015,f49954c9,lookfantastic,beauty,Kérastase Première Siero Filler Rigenerante Anti-crespo 90 ml,2026-11-16,41.86,59.8,list price from -N%,30.0,47.84,12.5,true,true,2026-11-02,,false
+lookfantastic:ce6d82f9:20261117T2018,ce6d82f9,lookfantastic,beauty,NIOXIN Scalp and Hair Thickening System 1 Shampoo for Natural Hair with Light Thinning 300ml,2026-11-17,22.69,30.25,list price from -N%,25.0,19.65,-15.5,true,true,2026-11-05,,true
+lookfantastic:01ef6627:20261118T2024,01ef6627,lookfantastic,beauty,Lacca Capelli EIMI Mistify Me Strong Wella Professionals 300ml,2026-11-18,17.85,23.8,list price from -N%,25.0,16.66,-7.1,true,true,2026-11-16,,true
+lookfantastic:2fbee1ce:20261118T2018,2fbee1ce,lookfantastic,beauty,bareMinerals Strength & Length Mascara Arricchito con Siero - Nero 8 ml,2026-11-18,19.32,27.6,list price from -N%,30.0,20.7,6.7,true,true,2026-11-16,,false
+lookfantastic:85d4c389:20261118T2021,85d4c389,lookfantastic,beauty,Wella Professionals Care Invigo Scalp Balance shampoo anti-forfora 300 ml,2026-11-18,15.01,20.01,list price from -N%,25.0,14.01,-7.1,true,true,2026-11-16,,true
+lookfantastic:8c961299:20261118T2011,8c961299,lookfantastic,beauty,Bondi Sands SPF 50+ Everyday Body Lotion 150ml,2026-11-18,9.48,12.64,list price from -N%,25.0,9.48,0.0,true,true,2026-11-04,,true
+lookfantastic:98d7c7de:20261118T2021,98d7c7de,lookfantastic,beauty,Wella Professionals Care Ultimate Repair Shampoo and Conditioner Bundle,2026-11-18,47.44,63.25,list price from -N%,25.0,50.6,6.2,true,true,2026-11-16,,false
+lookfantastic:b7145f20:20261118T2023,b7145f20,lookfantastic,beauty,NIOXIN Scalp and Hair Thickening System 2 Conditioner for Natural Hair with Progressed Thinning 1L,2026-11-18,50.72,67.63,list price from -N%,25.0,50.72,0.0,true,true,2026-11-16,,true
+lookfantastic:c4b2c872:20261118T2020,c4b2c872,lookfantastic,beauty,Wella Professionals Ultimate Smooth Shampoo and Conditioner Bundle,2026-11-18,47.44,63.25,list price from -N%,25.0,44.28,-7.1,true,true,2026-11-16,,true
+lookfantastic:5fcda9d6:20261119T2017,5fcda9d6,lookfantastic,beauty,La Roche-Posay Effaclar Duo+ Trattamento Purificante Protettivo con Niacinamide SPF 30 40 ml,2026-11-19,18.11,25.87,list price from -N%,30.0,20.7,12.5,true,true,2026-11-09,,false
+lookfantastic:ddc84971:20261119T2012,ddc84971,lookfantastic,beauty,La Roche-Posay Hyalu B5 Siero Contorno Occhi per Pelle Disidratati con segni di invecchiamento 15 ml,2026-11-19,26.97,38.53,list price from -N%,30.0,30.82,12.5,true,true,2026-11-09,,false
+lookfantastic:e59a3acc:20261119T2014,e59a3acc,lookfantastic,beauty,La Roche-Posay Effaclar Serum and Effaclar Duo Plus,2026-11-19,49.02,70.03,list price from -N%,30.0,56.03,12.5,true,true,2026-11-17,,false
+lookfantastic:3466c364:20261121T2014,3466c364,lookfantastic,beauty,Dr. Barbara Sturm Glow Cream 50ml,2026-11-21,120.75,172.5,list price from -N%,30.0,138.0,12.5,true,true,2026-11-02,,false
+lookfantastic:401a0ffa:20261121T2011,401a0ffa,lookfantastic,beauty,The Ordinary Multi-Antioxidant Radiance Serum 30ml,2026-11-21,13.06,16.33,list price from -N%,20.0,16.33,20.0,false,false,,,false
+lookfantastic:4f1b2a91:20261121T2016,4f1b2a91,lookfantastic,beauty,Fluido Viso Tinted Ultrasun SPF50+ 40ml,2026-11-21,23.35,33.36,list price from -N%,30.0,33.35,30.0,false,false,,,false
+lookfantastic:669fbd18:20261121T2009,669fbd18,lookfantastic,beauty,Ultrasun crema solare colorata viso SPF 50+ 50 ml,2026-11-21,28.98,41.4,list price from -N%,30.0,41.4,30.0,false,false,,,false
+lookfantastic:c90ea5ac:20261121T2017,c90ea5ac,lookfantastic,beauty,INNISFREE Gentle Retinol Salicylic Acne Serum 30ml,2026-11-21,26.57,37.96,list price from -N%,30.0,30.36,12.5,true,true,2026-10-26,,false
+lookfantastic:01326e59:20261122T2011,01326e59,lookfantastic,beauty,"La Roche Posay Anthelios UVAIR Serum Sunscreen SPF50+ Medium with Hyaluronic Acid, Niacinamide & Vitamin E, For all skin types, 50ml",2026-11-22,21.74,31.06,list price from -N%,30.0,21.74,0.0,true,true,2026-11-21,,true
+lookfantastic:0cfefbe1:20261122T2016,0cfefbe1,lookfantastic,beauty,CeraVe Skin Renewing Retinol Serum 30ml,2026-11-22,24.15,34.5,list price from -N%,30.0,24.15,0.0,true,true,2026-11-17,,true
+lookfantastic:5fcda9d6:20261122T2016,5fcda9d6,lookfantastic,beauty,La Roche-Posay Effaclar Duo+ SPF30 with Niacinamide 40ml,2026-11-22,18.11,25.87,list price from -N%,30.0,18.11,0.0,true,true,2026-11-21,,true
+lookfantastic:b6d44b9f:20261122T2015,b6d44b9f,lookfantastic,beauty,Briogeo Curl Charisma Rice Amino and Avocado Hydrating Shampoo 236ml,2026-11-22,19.32,27.6,list price from -N%,30.0,27.6,30.0,false,false,,,false
+lookfantastic:da227d54:20261122T2012,da227d54,lookfantastic,beauty,Biodance Refreshing Sea Kelp Serum 30ml,2026-11-22,16.91,24.16,list price from -N%,30.0,24.15,30.0,false,false,,,false
+lookfantastic:ddc84971:20261122T2012,ddc84971,lookfantastic,beauty,La Roche-Posay Hyalu B5 Siero Contorno Occhi per Pelle Disidratati con segni di invecchiamento 15 ml,2026-11-22,26.97,38.53,list price from -N%,30.0,26.97,0.0,true,true,2026-11-21,,true
+lookfantastic:e59a3acc:20261122T2014,e59a3acc,lookfantastic,beauty,La Roche-Posay Effaclar Serum and Effaclar Duo Plus,2026-11-22,49.02,70.03,list price from -N%,30.0,49.02,0.0,true,true,2026-11-21,,true
+lookfantastic:eeea8e3f:20261122T2011,eeea8e3f,lookfantastic,beauty,CeraVe Small Moisturising Duo,2026-11-22,10.47,14.96,list price from -N%,30.0,10.47,0.0,true,true,2026-11-17,,true
+lookfantastic:fd7b0cb8:20261122T2012,fd7b0cb8,lookfantastic,beauty,Vichy Liftactiv Collagen Specialist crema occhi al collagene 15 ml,2026-11-22,24.15,34.5,list price from -N%,30.0,25.88,6.7,true,true,2026-11-09,,false
+lookfantastic:1beb115a:20261123T2014,1beb115a,lookfantastic,beauty,Tocobo Multi Ceramide Cream 50ml,2026-11-23,16.8,24.0,list price from -N%,30.0,24.0,30.0,false,false,,,false
+lookfantastic:5e5d374a:20261123T2006,5e5d374a,lookfantastic,beauty,Marc Jacobs Daisy Wild Eau de Parfum 30ml,2026-11-23,52.33,74.76,list price from -N%,30.0,74.75,30.0,false,false,,,false
+lookfantastic:902d0731:20261123T2023,902d0731,lookfantastic,beauty,Shampoo Crema Detergente Serie Expert Metal Detox Anti-Metal L'Oréal Professionnel 300 ml,2026-11-23,21.74,31.06,list price from -N%,30.0,21.74,0.0,true,true,2026-11-15,,true
+lookfantastic:ba1643c8:20261123T2019,ba1643c8,lookfantastic,beauty,L'Oréal Professionnel Serié Expert Pro Longer Shampoo 300ml,2026-11-23,15.7,22.43,list price from -N%,30.0,15.7,0.0,true,true,2026-11-15,,true
+lookfantastic:be831d59:20261123T2006,be831d59,lookfantastic,beauty,Hugo Boss BOSS The Scent Magnetic Eau de Parfum for Her 50ml,2026-11-23,61.53,123.06,list price from -N%,50.0,123.05,50.0,false,false,,,false
+lookfantastic:c17ff64b:20261123T2016,c17ff64b,lookfantastic,beauty,"L'Oréal Professionnel Metal Detox Set Shampoo, Maschera e Crema Leave-In",2026-11-23,73.26,104.66,list price from -N%,30.0,73.26,0.0,true,true,2026-11-18,,true
+lookfantastic:f31bfd2a:20261123T2002,f31bfd2a,lookfantastic,beauty,Burberry Her Eau de Parfum 100 ml,2026-11-23,116.73,166.76,list price from -N%,30.0,166.75,30.0,false,false,,,false
+lookfantastic:01ef6627:20261124T2024,01ef6627,lookfantastic,beauty,Lacca Capelli EIMI Mistify Me Strong Wella Professionals 300ml,2026-11-24,16.66,23.8,list price from -N%,30.0,16.66,0.0,true,true,2026-11-16,,true
+lookfantastic:14418223:20261124T0823,14418223,lookfantastic,beauty,"Shu Uemura Ashita Supreme Intense Revitalisation Conditioner for All Hair Types, with Ashitaba Extracts 250ml",2026-11-24,47.9,68.43,list price from -N%,30.0,65.9,27.3,true,false,,,false
+lookfantastic:3f6bea24:20261124T2024,3f6bea24,lookfantastic,beauty,OUAI Thick Shampoo with Pump - Jumbo Size,2026-11-24,32.2,46.0,list price from -N%,30.0,32.2,0.0,true,true,2026-11-09,,true
+lookfantastic:491f58de:20261124T2012,491f58de,lookfantastic,beauty,NIOXIN Night Density Rescue Serum Thickening Serum for Optimised Hair Growth 70ml,2026-11-24,52.89,75.56,list price from -N%,30.0,52.89,0.0,true,true,2026-11-16,,true
+lookfantastic:5b49a84d:20261124T2023,5b49a84d,lookfantastic,beauty,Shampoo Shea Moisture Manuka Honey & Yogurt Hydrate & Repair 384ml,2026-11-24,10.47,14.96,list price from -N%,30.0,15.8,33.7,false,false,,,false
+lookfantastic:61e74d5f:20261124T0824,61e74d5f,lookfantastic,beauty,"Kérastase Blond Absolu Routine Capelli Shampoo, Balsamo e Trattamento per Capelli Schiariti o con Colpi di Sole",2026-11-24,84.12,120.17,list price from -N%,30.0,90.14,6.7,true,true,2026-11-02,,false
+lookfantastic:6de8b879:20261124T2022,6de8b879,lookfantastic,beauty,Aveda Men Pure-Formance Shampoo 300 ml,2026-11-24,22.94,32.77,list price from -N%,30.0,32.78,30.0,false,false,,,false
+lookfantastic:7b409925:20261124T0822,7b409925,lookfantastic,beauty,Kérastase Specifique Potentialiste Siero Capelli 90ml,2026-11-24,41.86,59.8,list price from -N%,30.0,47.84,12.5,true,true,2026-11-02,,false
+lookfantastic:83d524fa:20261124T0815,83d524fa,lookfantastic,beauty,Kérastase Resistance Therepiste Serum Duo 30ml,2026-11-24,83.72,119.6,list price from -N%,30.0,89.7,6.7,true,true,2026-11-02,,false
+lookfantastic:85d4c389:20261124T2021,85d4c389,lookfantastic,beauty,Wella Professionals Care Invigo Scalp Balance shampoo anti-forfora 300 ml,2026-11-24,14.01,20.01,list price from -N%,30.0,14.01,0.0,true,true,2026-11-16,,true
+lookfantastic:9567159c:20261124T0822,9567159c,lookfantastic,beauty,Redken Acidic Bonding Concentrate Balsamo 300ml,2026-11-24,22.54,32.2,list price from -N%,30.0,25.76,12.5,true,true,2026-11-17,,false
+lookfantastic:98d7c7de:20261124T2021,98d7c7de,lookfantastic,beauty,Wella Professionals Care Ultimate Repair Shampoo and Conditioner Bundle,2026-11-24,44.28,63.26,list price from -N%,30.0,47.44,6.7,true,true,2026-11-23,,false
+lookfantastic:9dd26878:20261124T0818,9dd26878,lookfantastic,beauty,Kérastase Chroma Absolu Bain Chroma Respect Shampoo 250ml,2026-11-24,24.55,35.07,list price from -N%,30.0,28.06,12.5,true,true,2026-11-02,,false
+lookfantastic:b7145f20:20261124T2023,b7145f20,lookfantastic,beauty,NIOXIN Scalp and Hair Thickening System 2 Conditioner for Natural Hair with Progressed Thinning 1L,2026-11-24,47.33,67.61,list price from -N%,30.0,50.72,6.7,true,true,2026-11-16,,false
+lookfantastic:c4b2c872:20261124T2020,c4b2c872,lookfantastic,beauty,Wella Professionals Ultimate Smooth Shampoo and Conditioner Bundle,2026-11-24,44.28,63.26,list price from -N%,30.0,44.28,0.0,true,true,2026-11-16,,true
+lookfantastic:ce6d82f9:20261124T2018,ce6d82f9,lookfantastic,beauty,NIOXIN Scalp and Hair Thickening System 1 Shampoo for Natural Hair with Light Thinning 300ml,2026-11-24,21.17,30.24,list price from -N%,30.0,19.65,-7.7,true,true,2026-11-05,,true
+lookfantastic:e355ca20:20261124T0820,e355ca20,lookfantastic,beauty,Kérastase Specifique Bain Vital Shampoo 250 ml Duo,2026-11-24,49.11,70.16,list price from -N%,30.0,52.61,6.7,true,true,2026-11-02,,false
+lookfantastic:4cf5316a:20261125T2010,4cf5316a,lookfantastic,beauty,Christophe Robin Fortifying Scalp Serum with Amaranth Peptides 50ml,2026-11-25,34.5,46.0,list price from -N%,25.0,46.0,25.0,false,false,,,false
+lookfantastic:0a9cf25c:20261126T2013,0a9cf25c,lookfantastic,beauty,Estée Lauder Re-Nutriv Ultimate Diamond Transformative Brilliance Serum Refill 30ml,2026-11-26,185.15,264.5,list price from -N%,30.0,264.5,30.0,false,false,,,false
+lookfantastic:1775735e:20261126T2020,1775735e,lookfantastic,beauty,L'Oréal Paris Telescopic Extensionist Set Mascara,2026-11-26,22.53,32.19,list price from -N%,30.0,32.18,30.0,false,false,,,false
+lookfantastic:17824895:20261126T2020,17824895,lookfantastic,beauty,L'Oreal Paris Telescopic Mascara Duo - Black,2026-11-26,19.31,27.59,list price from -N%,30.0,27.58,30.0,false,false,,,false
+lookfantastic:17da52fe:20261126T2019,17da52fe,lookfantastic,beauty,Goldwell Dualsenses Ultra Volume balsamo volumizzante 200 ml,2026-11-26,13.69,19.56,list price from -N%,30.0,19.55,30.0,false,false,,,false
+lookfantastic:354127ee:20261126T2013,354127ee,lookfantastic,beauty,MAC Detergente per pennelli,2026-11-26,12.08,17.26,list price from -N%,30.0,17.25,30.0,false,false,,,false
+lookfantastic:46affd9e:20261126T2013,46affd9e,lookfantastic,beauty,L'Oréal Paris Hydration Heroes Face and Eye Serum Duo with Hyaluronic Acid and Caffeine,2026-11-26,36.79,73.58,list price from -N%,50.0,36.79,0.0,true,true,2026-11-09,,true
+lookfantastic:5031ed08:20261126T2017,5031ed08,lookfantastic,beauty,Clinique High Impact High-Fi Mascara Volume Intenso - Black 10ml,2026-11-26,22.54,32.2,list price from -N%,30.0,22.54,0.0,true,true,2026-11-12,,true
+lookfantastic:5857fcd2:20261126T2014,5857fcd2,lookfantastic,beauty,Garnier Ambre Solaire Super UV Siero Viso Invisibile SPF 50+ 30 ml,2026-11-26,12.06,17.23,list price from -N%,30.0,17.24,30.0,false,false,,,false
+lookfantastic:5aad2380:20261126T2022,5aad2380,lookfantastic,beauty,Coco & Eve Duo Shampoo e Balsamo Super Idratanti,2026-11-26,37.03,52.9,list price from -N%,30.0,52.9,30.0,false,false,,,false
+lookfantastic:5b6ba3c5:20261126T2012,5b6ba3c5,lookfantastic,beauty,Estée Lauder Revitalising Supreme+ Night Power Bounce Crema Ricarica 75ml,2026-11-26,78.89,112.7,list price from -N%,30.0,112.7,30.0,false,false,,,false
+lookfantastic:65b2c8fe:20261126T2014,65b2c8fe,lookfantastic,beauty,First Aid Beauty Primer Idratante Smoothie al Cocco 50 ml,2026-11-26,21.74,31.06,list price from -N%,30.0,31.05,30.0,false,false,,,false
+lookfantastic:72c3f8df:20261126T2019,72c3f8df,lookfantastic,beauty,ICONIC London Triple Threat Mascara Duo,2026-11-26,35.42,50.6,list price from -N%,30.0,50.6,30.0,false,false,,,false
+lookfantastic:7bb9f7c5:20261126T2013,7bb9f7c5,lookfantastic,beauty,L'Oréal Paris Revitalift Laser Age-Correcting Routine Bundle with Tri-Peptides Serum 30ml & Day Moisturiser 50ml,2026-11-26,49.9,71.29,list price from -N%,30.0,71.28,30.0,false,false,,,false
+lookfantastic:7e35adb9:20261126T2016,7e35adb9,lookfantastic,beauty,"MAC Hyper Real SerumizerTM Skin siero idratante, riequilibrante 30 ml",2026-11-26,48.3,69.0,list price from -N%,30.0,69.0,30.0,false,false,,,false
+lookfantastic:8c961299:20261126T2011,8c961299,lookfantastic,beauty,Bondi Sands SPF 50+ Everyday Body Lotion 150ml,2026-11-26,8.84,12.63,list price from -N%,30.0,9.48,6.8,true,true,2026-11-04,,false
+lookfantastic:9b4155f4:20261126T2008,9b4155f4,lookfantastic,beauty,Estée Lauder Bronze Goddess Eau de Parfum 50ml,2026-11-26,57.96,82.8,list price from -N%,30.0,82.8,30.0,false,false,,,false
+lookfantastic:a50a85e8:20261126T2016,a50a85e8,lookfantastic,beauty,Joonbyrd Daydreamer Siero Corpo Mini 15ml,2026-11-26,14.49,20.7,list price from -N%,30.0,16.56,12.5,true,true,2026-11-03,,false
+lookfantastic:b507b042:20261126T2015,b507b042,lookfantastic,beauty,Crema Occhi Clinique for Men Anti-Age 15ml,2026-11-26,25.76,36.8,list price from -N%,30.0,25.76,0.0,true,true,2026-11-12,,true
+lookfantastic:bccc0c36:20261126T2010,bccc0c36,lookfantastic,beauty,Clinique - Clinique Moisturizing Lotion For Men - 0,2026-11-26,25.76,36.8,list price from -N%,30.0,25.76,0.0,true,true,2026-11-12,,true
+lookfantastic:cc978fdf:20261126T2017,cc978fdf,lookfantastic,beauty,MAC Heroes Set,2026-11-26,49.45,98.9,list price from -N%,50.0,98.9,50.0,false,false,,,false
+lookfantastic:deb44a77:20261126T2018,deb44a77,lookfantastic,beauty,Elemis Pro-Collagen Rose Micro Siero 30 ml,2026-11-26,84.0,120.0,list price from -N%,30.0,120.0,30.0,false,false,,,false
+lookfantastic:dfc54ab3:20261126T2019,dfc54ab3,lookfantastic,beauty,Clinique High Impact High-Fi Full Volume Waterproof Mascara - Intense Black 10ml,2026-11-26,21.74,31.06,list price from -N%,30.0,21.74,0.0,true,true,2026-11-12,,true
+lookfantastic:eed24024:20261126T2014,eed24024,lookfantastic,beauty,Estée Lauder DayWear Crema Antiossidante Multiprotezione Avanzata SPF15 N/C 50 ml,2026-11-26,43.47,62.1,list price from -N%,30.0,63.25,31.3,false,false,,,false
+lookfantastic:f02f849d:20261126T2011,f02f849d,lookfantastic,beauty,Crema Protezione Solare Viso Oil-free Sun Sensitive Lancaster SPF50 50ml,2026-11-26,22.54,32.2,list price from -N%,30.0,32.2,30.0,false,false,,,false
+lookfantastic:ec4f62f9:20261127T2015,ec4f62f9,lookfantastic,beauty,Kérastase Nutritive 8H Magic Night Hair Serum for Dry Hair 30ml,2026-11-27,20.27,27.03,list price from -N%,25.0,22.98,11.8,true,true,2026-11-17,,false
+lookfantastic:00ae1f79:20261201T2002,00ae1f79,lookfantastic,beauty,Issey Miyake L'Eau d'Issey Eau de Toilette 100ml,2026-12-01,104.88,131.1,list price from -N%,20.0,91.77,-14.3,true,true,2026-12-01,,true
+lookfantastic:08505499:20261201T2008,08505499,lookfantastic,beauty,Chloé Rose Naturelle Eau de Parfum Ricaricabile 100 ml,2026-12-01,131.56,164.45,list price from -N%,20.0,115.12,-14.3,true,true,2026-12-01,,true
+lookfantastic:09dd6180:20261201T2003,09dd6180,lookfantastic,beauty,Issey Miyake L'Eau d'Issey Solar Violet Eau de Toilette Spray 50ml,2026-12-01,78.2,97.75,list price from -N%,20.0,68.43,-14.3,true,true,2026-12-01,,true
+lookfantastic:0e8e0185:20261201T2008,0e8e0185,lookfantastic,beauty,Armani Stronger With You Parfum 50ml,2026-12-01,68.2,90.93,list price from -N%,25.0,63.6,-7.2,true,true,2026-12-01,,true
+lookfantastic:0f4fa4cf:20261201T2007,0f4fa4cf,lookfantastic,beauty,Jean PaulGaultier Divine Eau de Parfum Intense 100ml,2026-12-01,140.76,175.95,list price from -N%,20.0,121.56,-15.8,true,true,2026-12-01,,true
+lookfantastic:0fdc3db8:20261201T2005,0fdc3db8,lookfantastic,beauty,Burberry Goddess Parfum Donna 50ml,2026-12-01,100.28,125.35,list price from -N%,20.0,87.75,-14.3,true,true,2026-12-01,,true
+lookfantastic:149467e4:20261201T2008,149467e4,lookfantastic,beauty,Eau de Parfum SI Passione Armani- 100ml,2026-12-01,116.5,155.33,list price from -N%,25.0,108.68,-7.2,true,false,,,true
+lookfantastic:15040162:20261201T2005,15040162,lookfantastic,beauty,Burberry Her London Dream Eau de Parfum 100 ml,2026-12-01,133.4,166.75,list price from -N%,20.0,116.73,-14.3,true,true,2026-12-01,,true
+lookfantastic:15ccb0f1:20261201T2009,15ccb0f1,lookfantastic,beauty,Hugo Boss BOSS The Scent Eau de Parfum for Her 30ml,2026-12-01,62.56,78.2,list price from -N%,20.0,54.74,-14.3,true,true,2026-12-01,,true
+lookfantastic:162e8d05:20261201T2008,162e8d05,lookfantastic,beauty,Jean Paul Gaultier Gaultier Divine Eau de Parfum 100 ml,2026-12-01,127.88,159.85,list price from -N%,20.0,111.9,-14.3,true,true,2026-12-01,,true
+lookfantastic:17529a6f:20261201T2006,17529a6f,lookfantastic,beauty,Eau de Parfum Donna Narciso Rodriguez- 30ml,2026-12-01,66.24,82.8,list price from -N%,20.0,57.96,-14.3,true,true,2026-12-01,,true
+lookfantastic:18072241:20261201T2019,18072241,lookfantastic,beauty,YSL Lash Clash Extreme Volume Mascara - marrone 8 ml,2026-12-01,30.36,37.95,list price from -N%,20.0,26.57,-14.3,true,true,2026-12-01,,true
+lookfantastic:2096f8f7:20261201T2021,2096f8f7,lookfantastic,beauty,Yves Saint Laurent Libre Eau de Parfum 100ml Refill,2026-12-01,121.44,151.8,list price from -N%,20.0,121.44,0.0,true,false,,,true
+lookfantastic:299e5a53:20261201T2006,299e5a53,lookfantastic,beauty,Paco Rabanne Phantom Parfum Refill Bottle 200ml,2026-12-01,117.76,147.2,list price from -N%,20.0,103.04,-14.3,true,true,2026-12-01,,true
+lookfantastic:2f6b9326:20261201T2006,2f6b9326,lookfantastic,beauty,Paco Rabanne Invictus Victory Elixir Parfum Intense 100ml,2026-12-01,104.88,131.1,list price from -N%,20.0,91.77,-14.3,true,true,2026-12-01,,true
+lookfantastic:34fcb366:20261201T2020,34fcb366,lookfantastic,beauty,Yves Saint Laurent Lash Clash Extreme Volume Mascara Travel 3ml Black,2026-12-01,18.4,23.0,list price from -N%,20.0,16.1,-14.3,true,true,2026-12-01,,true
+lookfantastic:36608244:20261201T2002,36608244,lookfantastic,beauty,Miu Miu Fleur De Lait Eau de Parfum 50ml,2026-12-01,95.68,119.6,list price from -N%,20.0,83.72,-14.3,true,true,2026-12-01,,true
+lookfantastic:4736d3fd:20261201T2008,4736d3fd,lookfantastic,beauty,HUGO BOSS Eau de Parfum BOSS Bottled 50 ml,2026-12-01,65.32,81.65,list price from -N%,20.0,53.94,-21.1,true,true,2026-12-01,,true
+lookfantastic:488756d3:20261201T2005,488756d3,lookfantastic,beauty,Burberry Hero Eau de Parfum Uomo e Deodorante Set Regalo Duo 50ml e 75ml,2026-12-01,77.28,96.6,list price from -N%,20.0,67.62,-14.3,true,false,,,true
+lookfantastic:4969a075:20261201T2003,4969a075,lookfantastic,beauty,Marc Jacobs Daisy Love Eau So Sweet Eau de Toilette 30ml,2026-12-01,50.6,63.25,list price from -N%,20.0,44.28,-14.3,true,true,2026-12-01,,true
+lookfantastic:49f9f673:20261201T2009,49f9f673,lookfantastic,beauty,Narciso Rodriguez For Her Eau de Parfum Intense 100ml,2026-12-01,134.32,167.9,list price from -N%,20.0,117.53,-14.3,true,true,2026-12-01,,true
+lookfantastic:4be42faf:20261201T2005,4be42faf,lookfantastic,beauty,Miu Miu L’Eau de Muguet Eau de Parfum 100ml,2026-12-01,133.4,166.75,list price from -N%,20.0,116.73,-14.3,true,true,2026-12-01,,true
+lookfantastic:4ceed77c:20261201T2001,4ceed77c,lookfantastic,beauty,Eau de Toilette Daisy Marc Jacobs 100ml,2026-12-01,83.72,119.6,list price from -N%,30.0,83.72,0.0,true,true,2026-12-01,,true
+lookfantastic:4e232ed5:20261201T2013,4e232ed5,lookfantastic,beauty,MUGLER Angel Perfuming Body Cream 200ml,2026-12-01,61.64,77.05,list price from -N%,20.0,53.94,-14.3,true,false,,,true
+lookfantastic:52483d72:20261201T2005,52483d72,lookfantastic,beauty,Dolce&Gabbana The One For Men Parfum 50ml,2026-12-01,85.56,106.95,list price from -N%,20.0,74.87,-14.3,true,true,2026-12-01,,true
+lookfantastic:52515730:20261201T2006,52515730,lookfantastic,beauty,Burberry Hero Parfum Uomo 150 ml,2026-12-01,161.92,202.4,list price from -N%,20.0,141.68,-14.3,true,true,2026-12-01,,true
+lookfantastic:5dcc9c0a:20261201T2007,5dcc9c0a,lookfantastic,beauty,Jean Paul Gaultier La Belle Rosea Eau de Parfum 50ml,2026-12-01,94.76,118.45,list price from -N%,20.0,82.92,-14.3,true,false,,,true
+lookfantastic:5e5d374a:20261201T2006,5e5d374a,lookfantastic,beauty,Marc Jacobs Daisy Wild Eau de Parfum 30ml,2026-12-01,52.33,74.76,list price from -N%,30.0,52.33,0.0,true,true,2026-12-01,,true
+lookfantastic:5f84b9ff:20261201T2008,5f84b9ff,lookfantastic,beauty,BOSS Bottled Beyond Eau de Parfum Uomo 50ml,2026-12-01,73.6,92.0,list price from -N%,20.0,64.4,-14.3,true,true,2026-12-01,,true
+lookfantastic:60ce4904:20261201T2005,60ce4904,lookfantastic,beauty,Maison Margiela Replica on a Date Eau de Toilette 30 ml,2026-12-01,57.04,71.3,list price from -N%,20.0,49.91,-14.3,true,true,2026-12-01,,true
+lookfantastic:60fa3b2b:20261201T2003,60fa3b2b,lookfantastic,beauty,Issey Miyake Le Sel D'Issey Eau De Toilette 100 ml,2026-12-01,96.6,120.75,list price from -N%,20.0,84.53,-14.3,true,true,2026-12-01,,true
+lookfantastic:68887df4:20261201T2017,68887df4,lookfantastic,beauty,Armani Eyes to Kill Classico Mascara,2026-12-01,31.97,42.63,list price from -N%,25.0,29.79,-7.3,true,false,,,true
+lookfantastic:6a2c32e4:20261201T2001,6a2c32e4,lookfantastic,beauty,Maison Margiela Replica Jazz Club Eau de Toilette - 30ml,2026-12-01,57.04,71.3,list price from -N%,20.0,49.91,-14.3,true,false,,,true
+lookfantastic:6aac4ac0:20261201T2006,6aac4ac0,lookfantastic,beauty,Eau de Toilette L'Eau d'Issey Pour Homme Issey Miyake 200ml,2026-12-01,114.08,142.6,list price from -N%,20.0,99.82,-14.3,true,true,2026-12-01,,true
+lookfantastic:7690d82e:20261201T2002,7690d82e,lookfantastic,beauty,Elie Saab Girl of Now Rose Petal Eau de Parfum 50 ml,2026-12-01,62.56,78.2,list price from -N%,20.0,78.2,20.0,false,false,,,false
+lookfantastic:779f3e10:20261201T2003,779f3e10,lookfantastic,beauty,Jean Paul Gaultier Le Male Elixir Eau de Parfum 75ml,2026-12-01,81.88,102.35,list price from -N%,20.0,71.65,-14.3,true,true,2026-12-01,,true
+lookfantastic:7f160ffd:20261201T2009,7f160ffd,lookfantastic,beauty,Burberry Hero Eau de Parfum for Men Refill 200ml,2026-12-01,138.92,173.65,list price from -N%,20.0,121.56,-14.3,true,true,2026-12-01,,true
+lookfantastic:81586c7c:20261201T2007,81586c7c,lookfantastic,beauty,Chloé Nomade Lumière d'Égypte Eau de Parfum 50ml,2026-12-01,90.16,112.7,list price from -N%,20.0,78.89,-14.3,true,true,2026-12-01,,true
+lookfantastic:851a51f2:20261201T2003,851a51f2,lookfantastic,beauty,Viktor & Rolf Flowerbomb Eau de Parfum - 50ml,2026-12-01,91.08,113.85,list price from -N%,20.0,85.39,-6.7,true,false,,,true
+lookfantastic:852c24c5:20261201T2004,852c24c5,lookfantastic,beauty,Calvin Klein Euphoria Bold Elixir Parfum Intense 30ml,2026-12-01,55.2,69.0,list price from -N%,20.0,48.3,-14.3,true,true,2026-12-01,,true
+lookfantastic:86f05b20:20261201T2014,86f05b20,lookfantastic,beauty,The Ordinary Multi-Peptide + HA Serum 30 ml,2026-12-01,16.46,18.29,list price from -N%,10.0,14.63,-12.5,true,true,2026-12-01,,true
+lookfantastic:8b864074:20261201T2003,8b864074,lookfantastic,beauty,Armani Acqua Di Gio Profondo Eau de Toilette 50ml,2026-12-01,62.1,82.8,list price from -N%,25.0,57.96,-7.1,true,true,2026-11-02,,true
+lookfantastic:95563def:20261201T2005,95563def,lookfantastic,beauty,MUGLER Angel Nova Eau de Parfum Refill Bottle 100ml,2026-12-01,93.84,117.3,list price from -N%,20.0,82.11,-14.3,true,false,,,true
+lookfantastic:96ce7f93:20261201T2002,96ce7f93,lookfantastic,beauty,Dolce&Gabbana Devotion Eau de Parfum Intense 100ml,2026-12-01,137.08,171.35,list price from -N%,20.0,119.95,-14.3,true,true,2026-12-01,,true
+lookfantastic:9a939c2e:20261201T2001,9a939c2e,lookfantastic,beauty,Yves Saint Laurent Black Opium Glitter Eau de Parfum 30ml,2026-12-01,70.84,88.55,list price from -N%,20.0,61.99,-14.3,true,true,2026-12-01,,true
+lookfantastic:9ad8ad9c:20261201T2008,9ad8ad9c,lookfantastic,beauty,Jean Paul Gaultier La Favorite Eau de Parfum 30ml,2026-12-01,69.0,86.25,list price from -N%,20.0,60.38,-14.3,true,true,2026-12-01,,true
+lookfantastic:a784d9a5:20261201T2002,a784d9a5,lookfantastic,beauty,Rabanne Olympéa Elixir Eau de Parfum Intense 80ml,2026-12-01,108.56,135.7,list price from -N%,20.0,94.99,-14.3,true,true,2026-12-01,,true
+lookfantastic:a794aedb:20261201T2003,a794aedb,lookfantastic,beauty,Calvin Klein Beauty Eau de Parfum 100 ml,2026-12-01,88.32,110.4,list price from -N%,20.0,77.28,-14.3,true,true,2026-12-01,,true
+lookfantastic:b80e3f70:20261201T2008,b80e3f70,lookfantastic,beauty,Emporio Armani Stronger With You Spices Eau de Parfum 100ml,2026-12-01,99.25,132.33,list price from -N%,25.0,92.58,-7.2,true,true,2026-12-01,,true
+lookfantastic:b8450a59:20261201T2001,b8450a59,lookfantastic,beauty,Viktor & Rolf Spicebomb Extreme Eau de Parfum - 90ml,2026-12-01,100.28,125.35,list price from -N%,20.0,87.75,-14.3,true,true,2026-12-01,,true
+lookfantastic:bce9ac71:20261201T2021,bce9ac71,lookfantastic,beauty,Aveda Cherry Almond Softening Shampoo & Conditioner Bundle,2026-12-01,48.88,57.51,list price from -N%,15.0,40.25,-21.4,true,true,2026-12-01,,true
+lookfantastic:bdf7d7ea:20261201T2009,bdf7d7ea,lookfantastic,beauty,Yves Saint Laurent Y Eau de Parfum 100ml,2026-12-01,105.8,132.25,list price from -N%,20.0,92.58,-14.3,true,true,2026-12-01,,true
+lookfantastic:c40537c7:20261201T2001,c40537c7,lookfantastic,beauty,Mugler Angel Stellar Eau de Parfum 100ml,2026-12-01,119.6,149.5,list price from -N%,20.0,104.65,-14.3,true,false,,,true
+lookfantastic:c49678bb:20261201T2021,c49678bb,lookfantastic,beauty,YSL Black Opium Pink Glaze Eau De Parfum 30ml,2026-12-01,69.92,87.4,list price from -N%,20.0,61.18,-14.3,true,true,2026-12-01,,true
+lookfantastic:c50629ff:20261201T2021,c50629ff,lookfantastic,beauty,Lancome Hypnose Drama Eyeshadow Palette R19,2026-12-01,40.25,57.5,list price from -N%,30.0,40.25,0.0,true,true,2026-12-01,,true
+lookfantastic:c53300d6:20261201T2004,c53300d6,lookfantastic,beauty,Valentino Vendetta Uomo Eau De Parfum 90ml,2026-12-01,103.04,128.8,list price from -N%,20.0,90.16,-14.3,true,true,2026-12-01,,true
+lookfantastic:c9ae00ff:20261201T2008,c9ae00ff,lookfantastic,beauty,Rabanne Phantom In Red Parfum Elixir Refillable 150ml,2026-12-01,106.72,133.4,list price from -N%,20.0,93.38,-14.3,true,true,2026-12-01,,true
+lookfantastic:cbbca962:20261201T2002,cbbca962,lookfantastic,beauty,Rabanne Million Gold Eau de Parfum Intense 100ml,2026-12-01,96.6,120.75,list price from -N%,20.0,84.53,-14.3,true,true,2026-12-01,,true
+lookfantastic:d24bde34:20261201T2004,d24bde34,lookfantastic,beauty,Calvin Klein Euphoria Magnetic Elixir Parfum Intense 30ml,2026-12-01,55.2,69.0,list price from -N%,20.0,48.3,-14.3,true,true,2026-12-01,,true
+lookfantastic:d7830728:20261201T2008,d7830728,lookfantastic,beauty,Miu Miu Eau Bleue Eau de Parfum 100ml,2026-12-01,133.4,166.75,list price from -N%,20.0,116.73,-14.3,true,true,2026-12-01,,true
+lookfantastic:d79993b1:20261201T2006,d79993b1,lookfantastic,beauty,Hugo Boss The Scent Intense Eau de Parfum Donna 50ml,2026-12-01,103.04,128.8,list price from -N%,20.0,90.16,-14.3,true,true,2026-12-01,,true
+lookfantastic:d813e6a8:20261201T2021,d813e6a8,lookfantastic,beauty,Prada Dimensions Refillable Eyeshadow Palette 02 - Profusion,2026-12-01,61.64,77.05,list price from -N%,20.0,53.94,-14.3,true,true,2026-12-01,,true
+lookfantastic:de6d76bb:20261201T2004,de6d76bb,lookfantastic,beauty,Chloé L’Eau de Parfum Intense for Women 50ml,2026-12-01,96.6,120.75,list price from -N%,20.0,84.53,-14.3,true,true,2026-12-01,,true
+lookfantastic:e59a3acc:20261201T2014,e59a3acc,lookfantastic,beauty,La Roche-Posay Effaclar Serum and Effaclar Duo Plus,2026-12-01,49.02,70.03,list price from -N%,30.0,49.02,0.0,true,true,2026-11-21,,true
+lookfantastic:e97f3686:20261201T2004,e97f3686,lookfantastic,beauty,Prada Les Infusions de Santal Chai Eau De Parfum 100ml,2026-12-01,138.0,172.5,list price from -N%,20.0,120.75,-14.3,true,true,2026-12-01,,true
+lookfantastic:eeea8e3f:20261201T2011,eeea8e3f,lookfantastic,beauty,CeraVe Small Moisturising Duo,2026-12-01,10.47,14.96,list price from -N%,30.0,10.47,0.0,true,true,2026-11-17,,true
+lookfantastic:f209ef43:20261201T2004,f209ef43,lookfantastic,beauty,Eau de Parfum Libre Intense Yves Saint Laurent 90ml,2026-12-01,151.8,189.75,list price from -N%,20.0,132.83,-14.3,true,true,2026-12-01,,true
+lookfantastic:f31bfd2a:20261201T2002,f31bfd2a,lookfantastic,beauty,Burberry Her Eau de Parfum 100 ml,2026-12-01,116.73,166.76,list price from -N%,30.0,116.73,0.0,true,true,2026-12-01,,true
+lookfantastic:f364032c:20261201T2007,f364032c,lookfantastic,beauty,Paco Rabanne Invictus for Him Eau de Toilette 200ml,2026-12-01,118.68,148.35,list price from -N%,20.0,103.85,-14.3,true,true,2026-12-01,,true
+lookfantastic:f3b540a6:20261201T2021,f3b540a6,lookfantastic,beauty,Prada Dimensions Eyeshadow Palette 04 - Poetry,2026-12-01,50.6,63.25,list price from -N%,20.0,44.28,-14.3,true,true,2026-12-01,,true
+lookfantastic:f7596223:20261201T2004,f7596223,lookfantastic,beauty,Maison Margiela Replica Beach Walk Eau de Toilette - 100ml,2026-12-01,116.84,146.05,list price from -N%,20.0,102.24,-14.3,true,true,2026-12-01,,true
+lookfantastic:f95a837b:20261201T2002,f95a837b,lookfantastic,beauty,Eau de Toilette L'Homme L'Eau Prada- 100ml,2026-12-01,87.4,109.25,list price from -N%,20.0,81.94,-6.7,true,false,,,true
+notino:187944a5:20261109T0816,187944a5,notino,beauty,VT Cosmetics PDRN Essence Stick Balm,2026-11-09,20.72,25.9,crossed-out price,20.0,17.9,-15.8,true,true,2026-10-19,25.6,true
+notino:689716c2:20261109T0812,689716c2,notino,beauty,Dermacol F****** High Shine,2026-11-09,4.48,6.4,crossed-out price,30.0,5.28,15.2,true,true,2026-11-02,6.4,false
+notino:798590a5:20261109T0804,798590a5,notino,beauty,Culti Milano White Label Tessuto,2026-11-09,90.4,113.0,crossed-out price,20.0,97.6,7.4,true,false,,113.0,false
+notino:8c938e8b:20261109T0823,8c938e8b,notino,beauty,Roberto Cavalli Just Cavalli Wild Orchard,2026-11-09,17.52,21.9,crossed-out price,20.0,17.28,-1.4,true,false,,21.6,true
+notino:ae0a603c:20261109T0820,ae0a603c,notino,beauty,Eveline Cosmetics Vitamin C 3x Action,2026-11-09,4.88,6.1,crossed-out price,20.0,5.35,8.8,true,true,2026-11-02,6.1,false
+notino:bab04c69:20261109T2028,bab04c69,notino,beauty,IT Cosmetics Your Skin But Better CC+ Natural Matte,2026-11-09,34.16,42.7,crossed-out price,20.0,29.2,-17.0,true,false,,,true
+notino:bbbe30da:20261109T0810,bbbe30da,notino,beauty,Lumene Blur Even Cover,2026-11-09,7.14,11.9,crossed-out price,40.0,9.7,26.4,true,true,2026-11-03,9.7,false
+notino:e1d6ae6f:20261109T0824,e1d6ae6f,notino,beauty,Some By Mi Snail Truecica Miracle Repair Serum,2026-11-09,17.2,21.5,crossed-out price,20.0,17.93,4.1,true,false,,20.0,false
+notino:f45f368f:20261109T0819,f45f368f,notino,beauty,Dermacol 8H Lip Liner Affair,2026-11-09,4.13,5.9,crossed-out price,30.0,4.72,12.5,true,true,2026-11-02,5.9,false
+notino:0f84c725:20261110T2009,0f84c725,notino,beauty,Millefiori Selected Orange Tea,2026-11-10,15.12,18.9,crossed-out price,20.0,14.0,-8.0,true,false,,17.5,true
+notino:5870e6c6:20261110T2029,5870e6c6,notino,beauty,Phytorelax Laboratories Blossom Soul,2026-11-10,7.68,9.6,crossed-out price,20.0,8.72,11.9,true,false,,9.6,false
+notino:7c7f4b06:20261110T2006,7c7f4b06,notino,beauty,Banila Co. clean it zero Pore Clarifying Snoopy Edition,2026-11-10,15.92,19.9,crossed-out price,20.0,15.21,-4.7,true,false,,17.9,true
+notino:b13806cf:20261110T2006,b13806cf,notino,beauty,Al Haramain Détour rouge,2026-11-10,13.95,15.5,crossed-out price,10.0,14.36,2.9,true,false,,15.5,false
+notino:863e2163:20261111T2009,863e2163,notino,beauty,Issey Miyake Lumière d'Issey,2026-11-11,129.6,162.0,crossed-out price,20.0,101.15,-28.1,true,true,2026-11-03,119.0,true
+notino:54cea712:20261112T2018,54cea712,notino,beauty,BaByliss PRO Blades Fade,2026-11-12,30.48,38.1,crossed-out price,20.0,28.4,-7.3,true,false,,34.9,true
+notino:83b6f82c:20261112T0818,83b6f82c,notino,beauty,AA Cosmetics Y Lift Supreme Serum-activator,2026-11-12,8.4,10.5,crossed-out price,20.0,9.94,15.5,true,false,,10.5,false
+notino:041db992:20261113T2020,041db992,notino,beauty,Wet n Wild MegaGlo,2026-11-13,2.96,3.7,crossed-out price,20.0,3.14,5.7,true,true,2026-11-11,3.7,false
+notino:13b391f2:20261113T2021,13b391f2,notino,beauty,NIVEA Rosy Time,2026-11-13,14.84,21.2,crossed-out price,30.0,19.46,23.7,true,false,,21.2,false
+notino:4a854dbc:20261113T0802,4a854dbc,notino,beauty,Benton Aloe BHA,2026-11-13,13.2,16.5,crossed-out price,20.0,15.0,12.0,true,true,2026-10-27,15.0,false
+notino:7970a19e:20261113T2008,7970a19e,notino,beauty,Bourjois Twist Up The Volume,2026-11-13,7.77,11.1,crossed-out price,30.0,8.05,3.5,true,false,,11.1,false
+notino:e930a4c6:20261113T2022,e930a4c6,notino,beauty,L’Oréal Paris Revitalift Vitamina C,2026-11-13,14.14,20.2,crossed-out price,30.0,18.61,24.0,true,false,,20.2,false
+notino:f0312ccf:20261113T2018,f0312ccf,notino,beauty,BaByliss Super-X Metal Series FS991DE,2026-11-13,64.05,91.5,crossed-out price,30.0,64.05,0.0,true,false,,91.5,true
+notino:1b68fe03:20261115T2015,1b68fe03,notino,beauty,French Avenue Liquid Brun,2026-11-15,36.0,45.0,crossed-out price,20.0,36.12,0.3,true,false,,42.0,true
+notino:80826145:20261115T2023,80826145,notino,beauty,Essential Parfums The Musc Extrait,2026-11-15,102.6,114.0,crossed-out price,10.0,90.95,-12.8,true,false,,98.0,true
+notino:a8783d04:20261115T2007,a8783d04,notino,beauty,Mustela Bébé Liniment,2026-11-15,10.32,12.9,crossed-out price,20.0,8.58,-20.3,true,true,2026-11-09,10.1,true
+notino:e7534d74:20261115T2014,e7534d74,notino,beauty,Grande Cosmetics GrandePrimer,2026-11-15,14.32,17.9,crossed-out price,20.0,13.6,-5.3,true,true,2026-10-29,16.0,true
+notino:edaf51d0:20261115T2005,edaf51d0,notino,beauty,LONDONTOWN Kur Illuminating Nail Concealer,2026-11-15,14.0,17.5,crossed-out price,20.0,13.51,-3.6,true,true,2026-11-11,14.7,true
+notino:f5bee2c8:20261115T2017,f5bee2c8,notino,beauty,Lierac Glow Fresh The Plumping Lip Gloss,2026-11-15,11.92,14.9,crossed-out price,20.0,14.02,15.0,true,false,,14.9,false
+notino:003c9cc0:20261116T2005,003c9cc0,notino,beauty,Missha M Perfect Cover,2026-11-16,11.6,14.5,crossed-out price,20.0,12.24,5.2,true,true,2026-11-09,13.5,false
+notino:04745e10:20261116T2027,04745e10,notino,beauty,essence Juicy Bomb Sweet Drop,2026-11-16,3.44,4.3,crossed-out price,20.0,3.6,4.4,true,true,2026-10-19,3.6,false
+notino:071cd576:20261116T2022,071cd576,notino,beauty,Natura Siberica Polar White Birch,2026-11-16,6.4,8.0,crossed-out price,20.0,8.0,20.0,false,false,,8.0,false
+notino:10c67d23:20261116T2025,10c67d23,notino,beauty,Bruno Banani Magnetic Woman,2026-11-16,4.9,7.0,crossed-out price,30.0,5.18,5.4,true,true,2026-11-09,7.0,false
+notino:2d06ab80:20261116T2015,2d06ab80,notino,beauty,Soap & Glory The Fab Pore,2026-11-16,8.41,9.9,crossed-out price,15.1,8.9,5.5,true,true,2026-10-26,8.9,false
+notino:350c6759:20261116T2012,350c6759,notino,beauty,Apis Natural Cosmetics Couperose-Stop,2026-11-16,4.48,6.4,crossed-out price,30.0,6.4,30.0,false,false,,6.4,false
+notino:37ef560f:20261116T2027,37ef560f,notino,beauty,Apis Natural Cosmetics Home TerApis,2026-11-16,3.99,5.7,crossed-out price,30.0,5.7,30.0,false,false,,5.7,false
+notino:47b45c13:20261116T2011,47b45c13,notino,beauty,Revox B77 JUST Glycolic Acid 7%,2026-11-16,6.37,7.5,crossed-out price,15.1,7.1,10.3,true,false,,7.1,false
+notino:5f1e06ad:20261116T2023,5f1e06ad,notino,beauty,Bond No. 9 Park Avenue,2026-11-16,143.1,159.0,crossed-out price,10.0,143.1,0.0,true,false,,151.0,true
+notino:6d87f996:20261116T2022,6d87f996,notino,beauty,Dr. Althea 345 Relief Cream Mask,2026-11-16,2.4,3.0,crossed-out price,20.0,2.5,4.0,true,true,2026-10-19,3.0,false
+notino:76847ede:20261116T2004,76847ede,notino,beauty,Ziaja Jasmine,2026-11-16,2.31,3.3,crossed-out price,30.0,2.97,22.2,true,true,2026-11-09,3.3,false
+notino:7bf4ca52:20261116T2017,7bf4ca52,notino,beauty,NIVEA Derma Skin Clear,2026-11-16,4.41,6.3,crossed-out price,30.0,6.3,30.0,false,false,,6.3,false
+notino:87606f8f:20261116T2004,87606f8f,notino,beauty,Ziaja Sensitive,2026-11-16,3.08,4.4,crossed-out price,30.0,3.74,17.6,true,true,2026-11-02,4.4,false
+notino:a3726804:20261116T2017,a3726804,notino,beauty,Magic studio Blush Stick,2026-11-16,4.24,5.3,crossed-out price,20.0,4.9,13.5,true,false,,4.9,false
+notino:b216d77d:20261116T2016,b216d77d,notino,beauty,Sesderma Repaskin Dry Touch,2026-11-16,24.96,31.2,crossed-out price,20.0,19.95,-25.1,true,false,,28.5,true
+notino:b48a859f:20261116T2026,b48a859f,notino,beauty,Lirene Face Mask Sensi Care Luxury,2026-11-16,0.77,1.1,crossed-out price,30.0,1.1,30.0,false,false,,1.1,false
+notino:b8c741bd:20261116T2018,b8c741bd,notino,beauty,BrushArt Basic Foundation brush,2026-11-16,4.59,5.4,crossed-out price,15.0,4.4,-4.3,true,true,2026-10-19,4.4,true
+notino:bb1577d1:20261116T2025,bb1577d1,notino,beauty,ohora Gel Nail Sticker N Cream Cotton,2026-11-16,8.24,9.7,crossed-out price,15.1,9.2,10.4,true,false,,9.2,false
+notino:c350e6a9:20261116T2011,c350e6a9,notino,beauty,OLEHENRIKSEN Pout Preserve Chillers,2026-11-16,14.8,18.5,crossed-out price,20.0,10.85,-36.4,true,true,2026-10-19,15.5,true
+notino:c387a2f5:20261116T2007,c387a2f5,notino,beauty,Revox B77 JUST Collagen Amino Acids + HA,2026-11-16,5.52,6.5,crossed-out price,15.1,6.5,15.1,false,false,,6.5,false
+notino:ca292856:20261116T2006,ca292856,notino,beauty,breakout + aid SPF 30 Hydrating & Protecting Mask,2026-11-16,2.1,2.8,crossed-out price,25.0,2.8,25.0,false,false,,2.8,false
+notino:cf973bbd:20261116T2005,cf973bbd,notino,beauty,ETUDE 0.2 Therapy Air Mask Pearl,2026-11-16,1.6,2.0,crossed-out price,20.0,1.1,-45.5,true,true,2026-10-19,1.6,true
+notino:d35fc91e:20261116T2011,d35fc91e,notino,beauty,Hamidi Samaa,2026-11-16,18.7,22.0,crossed-out price,15.0,15.4,-21.4,true,true,2026-11-09,20.9,true
+notino:e14d6172:20261116T2026,e14d6172,notino,beauty,Bübchen Care,2026-11-16,3.08,4.4,crossed-out price,30.0,4.4,30.0,false,false,,4.4,false
+notino:e7a01900:20261116T2023,e7a01900,notino,beauty,Bell HYPOallergenic,2026-11-16,5.04,6.3,crossed-out price,20.0,6.3,20.0,false,false,,6.3,false
+notino:e7e47114:20261116T2027,e7e47114,notino,beauty,Revuele Hydra Therapy Intense Moisturising Expert,2026-11-16,1.87,2.5,crossed-out price,25.2,1.75,-6.9,true,true,2026-11-09,2.3,true
+notino:ed0bbfd2:20261116T2005,ed0bbfd2,notino,beauty,Anua K-Pop Demon Hunters Rice 70 + Ceramide,2026-11-16,2.4,3.0,crossed-out price,20.0,1.9,-26.3,true,true,2026-11-03,1.9,true
+notino:f7c2ac8d:20261116T2004,f7c2ac8d,notino,beauty,Ashleigh & Burwood London Fir & Cedarwood,2026-11-16,14.4,18.0,crossed-out price,20.0,14.0,-2.9,true,false,,17.9,true
+notino:fc28328b:20261116T2006,fc28328b,notino,beauty,Ziaja Satin Glow Moisturizing Face Toner,2026-11-16,2.94,4.2,crossed-out price,30.0,3.57,17.6,true,true,2026-11-09,4.2,false
+notino:ff21c4b8:20261116T2009,ff21c4b8,notino,beauty,Korres Black Sugar,2026-11-16,39.92,49.9,crossed-out price,20.0,37.9,-5.3,true,false,,37.9,true
+notino:18419204:20261117T0825,18419204,notino,beauty,Luvia Cosmetics All Eye Want Nude Aura,2026-11-17,17.6,22.0,crossed-out price,20.0,15.6,-12.8,true,true,2026-11-15,19.5,true
+notino:21ee37a5:20261117T0810,21ee37a5,notino,beauty,So Eco Wrist Wash Bands,2026-11-17,3.76,4.7,crossed-out price,20.0,3.44,-9.3,true,false,,4.3,true
+notino:32d7c0de:20261117T0815,32d7c0de,notino,beauty,Nanolash DIY Sealer,2026-11-17,8.72,10.9,crossed-out price,20.0,9.9,11.9,true,false,,9.9,false
+notino:43492bb1:20261117T0806,43492bb1,notino,beauty,GLADE Automatic Spray Sandalwood & Jasmine,2026-11-17,10.0,12.5,crossed-out price,20.0,11.47,12.8,true,false,,12.5,false
+notino:56063c6a:20261117T0829,56063c6a,notino,beauty,SKIN1004 Madagascar Centella Hyalu-Cica Sunsational Kit,2026-11-17,26.88,33.6,crossed-out price,20.0,26.9,0.1,true,false,,26.9,true
+notino:ae9fe3b3:20261117T0803,ae9fe3b3,notino,beauty,Mary&May 6 Peptide Complex,2026-11-17,10.8,13.5,crossed-out price,20.0,11.47,5.8,true,true,2026-10-19,13.5,false
+notino:cb4e8021:20261117T0818,cb4e8021,notino,beauty,Mario Badescu Drying Lotion,2026-11-17,15.12,18.9,crossed-out price,20.0,13.4,-12.8,true,true,2026-11-03,13.4,true
+notino:d16880e9:20261117T0808,d16880e9,notino,beauty,Diva & Nice Cosmetics Professional,2026-11-17,2.97,3.5,crossed-out price,15.1,3.31,10.3,true,false,,3.5,false
+notino:d8594204:20261117T0830,d8594204,notino,beauty,Sergio Tacchini Ozone for Man,2026-11-17,9.52,11.9,crossed-out price,20.0,10.32,7.8,true,false,,11.9,false
+notino:d8c98724:20261117T0821,d8c98724,notino,beauty,Cuba Signature,2026-11-17,5.01,5.9,crossed-out price,15.1,4.67,-7.3,true,false,,5.5,true
+notino:f2f72966:20261117T0817,f2f72966,notino,beauty,Lierac Diopti Wrinkle Correction Cream,2026-11-17,17.52,21.9,crossed-out price,20.0,16.91,-3.6,true,true,2026-11-10,19.9,true
+notino:0d7d2923:20261118T2022,0d7d2923,notino,beauty,Catrice My Core Essentials Magic Shine Eraser Gel,2026-11-18,5.28,6.6,crossed-out price,20.0,5.2,-1.5,true,true,2026-11-02,5.2,true
+notino:13b67bf1:20261118T2020,13b67bf1,notino,beauty,Bielenda Professional Supremelab Barrier Renew,2026-11-18,10.32,12.9,crossed-out price,20.0,10.5,1.7,true,true,2026-11-02,10.5,false
+notino:1b589c30:20261118T2023,1b589c30,notino,beauty,Catrice Prismatic Shift Eyeshadow,2026-11-18,4.32,5.4,crossed-out price,20.0,4.5,4.0,true,true,2026-11-09,4.5,false
+notino:2a79fc35:20261118T2021,2a79fc35,notino,beauty,Avon Today Tomorrow Always Love Quartz,2026-11-18,13.2,16.5,crossed-out price,20.0,14.02,5.8,true,false,,15.5,false
+notino:38da28fc:20261118T2014,38da28fc,notino,beauty,essence Flick it!,2026-11-18,2.64,3.3,crossed-out price,20.0,2.8,5.7,true,false,,3.3,false
+notino:3a233a91:20261118T2012,3a233a91,notino,beauty,MAYBELLINE NEW YORK Primer Jelly,2026-11-18,6.79,9.7,crossed-out price,30.0,7.21,5.8,true,false,,9.4,false
+notino:4444462f:20261118T2029,4444462f,notino,beauty,Guy Laroche Drakkar Bleu,2026-11-18,25.55,36.5,crossed-out price,30.0,23.45,-9.0,true,true,2026-11-16,33.3,true
+notino:49c63245:20261118T2018,49c63245,notino,beauty,Diesel Fuel for Life,2026-11-18,39.55,56.5,crossed-out price,30.0,36.33,-8.9,true,true,2026-10-26,46.5,true
+notino:4acfa91d:20261118T2003,4acfa91d,notino,beauty,Sister's Aroma Sugar Porn,2026-11-18,4.8,6.0,crossed-out price,20.0,4.84,0.8,true,false,,5.3,false
+notino:4caf615f:20261118T2024,4caf615f,notino,beauty,Revolution Dermaplaning Set,2026-11-18,7.99,9.4,crossed-out price,15.0,8.5,6.0,true,true,2026-11-02,8.5,false
+notino:4cbecb71:20261118T2029,4cbecb71,notino,beauty,Lancôme Galatée Confort,2026-11-18,23.12,28.9,crossed-out price,20.0,21.04,-9.9,true,true,2026-11-16,40.7,true
+notino:5a667830:20261118T2015,5a667830,notino,beauty,Yankee Candle Fresh Cut Roses,2026-11-18,25.41,29.9,crossed-out price,15.0,18.0,-41.2,true,true,2026-10-28,18.0,true
+notino:642265c8:20261118T2020,642265c8,notino,beauty,Lattafa Bayaan,2026-11-18,28.47,33.5,crossed-out price,15.0,28.47,0.0,true,true,2026-11-02,29.4,true
+notino:7545e596:20261118T0815,7545e596,notino,beauty,Lalique Le Parfum,2026-11-18,23.92,29.9,crossed-out price,20.0,23.92,0.0,true,true,2026-11-17,29.9,true
+notino:85ffc8c7:20261118T2017,85ffc8c7,notino,beauty,SKIN1004 Madagascar Centella Double Cleansing Duo,2026-11-18,26.0,32.5,crossed-out price,20.0,27.6,5.8,true,false,,32.5,false
+notino:8e11b0d7:20261118T0804,8e11b0d7,notino,beauty,Olival Professional Hydro Cica,2026-11-18,9.6,12.0,crossed-out price,20.0,10.11,5.0,true,true,2026-11-10,11.9,false
+notino:9800a290:20261118T2023,9800a290,notino,beauty,Embryolisse Hydra-Crème Légère,2026-11-18,13.17,15.5,crossed-out price,15.0,13.17,0.0,true,true,2026-11-02,13.4,true
+notino:a6db1014:20261118T2027,a6db1014,notino,beauty,Nasomatto Blamage,2026-11-18,99.2,124.0,crossed-out price,20.0,104.55,5.1,true,false,,114.0,false
+notino:aed86624:20261118T2002,aed86624,notino,beauty,Mustela BIO Stelatopia+,2026-11-18,10.4,13.0,crossed-out price,20.0,10.54,1.3,true,true,2026-11-02,11.9,false
+notino:b910c572:20261118T0802,b910c572,notino,beauty,STR8 Game Body Fragrance,2026-11-18,7.35,10.5,crossed-out price,30.0,8.92,17.6,true,true,2026-11-17,10.5,false
+notino:ba57003c:20261118T2026,ba57003c,notino,beauty,Vichy Liftactiv Collagen Specialist 16 Day,2026-11-18,32.55,46.5,crossed-out price,30.0,32.8,0.8,true,true,2026-11-02,41.0,false
+notino:c3053d36:20261118T2028,c3053d36,notino,beauty,Erborian CC Crème Centella Asiatica,2026-11-18,19.55,23.0,crossed-out price,15.0,19.55,0.0,true,true,2026-11-11,23.0,true
+notino:d42643c2:20261118T2026,d42643c2,notino,beauty,Sister's Aroma Home Fragrance Angry Pistachio,2026-11-18,20.8,26.0,crossed-out price,20.0,21.67,4.0,true,false,,25.5,false
+notino:d76fe0e8:20261118T2005,d76fe0e8,notino,beauty,Gisada Ambassadora,2026-11-18,72.9,81.0,crossed-out price,10.0,72.9,0.0,true,false,,76.9,true
+notino:e894c9ec:20261118T2007,e894c9ec,notino,beauty,essence Juicy Bomb,2026-11-18,3.68,4.6,crossed-out price,20.0,3.92,6.1,true,true,2026-11-02,4.0,false
+notino:ed19899a:20261118T2005,ed19899a,notino,beauty,Collistar Unica Redensifying Draining Anti-Bags Eye Contour,2026-11-18,30.4,38.0,crossed-out price,20.0,30.4,0.0,true,false,,38.0,true
+notino:f6ce46ff:20261118T2025,f6ce46ff,notino,beauty,Neogen Dermalogy Bio-Peel+ Gauze Peeling Wine,2026-11-18,16.91,19.9,crossed-out price,15.0,16.91,0.0,true,false,,18.3,true
+notino:fccee728:20261118T2023,fccee728,notino,beauty,Catrice Glam & Doll Volume Mascara,2026-11-18,3.44,4.3,crossed-out price,20.0,3.68,6.5,true,true,2026-10-26,4.0,false
+notino:167c0561:20261120T0046,167c0561,notino,beauty,Truelife AIR Diffuser D8,2026-11-19,32.9,47.0,crossed-out price,30.0,37.12,11.4,true,false,,47.0,false
+notino:2712d178:20261120T0005,2712d178,notino,beauty,Korres Mediterranean Grape,2026-11-19,4.32,5.4,crossed-out price,20.0,4.1,-5.4,true,true,2026-11-09,4.1,true
+notino:76a8ddec:20261120T0027,76a8ddec,notino,beauty,KISS Voguish Fantasy Magnifique,2026-11-19,8.92,10.5,crossed-out price,15.0,7.35,-21.4,true,true,2026-11-09,10.5,true
+notino:87eab119:20261120T0041,87eab119,notino,beauty,essence Superman,2026-11-19,2.64,3.3,crossed-out price,20.0,1.5,-76.0,true,true,2026-11-16,1.5,true
+notino:92078577:20261119T0824,92078577,notino,beauty,Apivita Beevine Elixir Gift Pouch (with Light Cream),2026-11-19,30.8,44.0,crossed-out price,30.0,28.9,-6.6,true,true,2026-11-02,34.0,true
+notino:a361d13e:20261119T0810,a361d13e,notino,beauty,Ziaja Med Atopic Skin,2026-11-19,3.64,5.2,crossed-out price,30.0,3.99,8.8,true,true,2026-11-09,4.4,false
+notino:cfd520da:20261119T0826,cfd520da,notino,beauty,Victoria's Secret Siren Serenade,2026-11-19,12.4,15.5,crossed-out price,20.0,13.17,5.8,true,true,2026-11-18,15.5,false
+notino:da3e34a3:20261119T0809,da3e34a3,notino,beauty,Natura Siberica Royal Caviar,2026-11-19,11.12,13.9,crossed-out price,20.0,12.4,10.3,true,false,,13.9,false
+notino:e48b657e:20261120T0004,e48b657e,notino,beauty,Vera Wang Rock Princess,2026-11-19,32.4,40.5,crossed-out price,20.0,31.87,-1.7,true,false,,37.5,true
+notino:ec1bd341:20261120T0026,ec1bd341,notino,beauty,Sensai Silky Bronze Self Tanning For Face,2026-11-19,61.11,67.9,crossed-out price,10.0,55.67,-9.8,true,false,,65.5,true
+notino:ed964748:20261120T0046,ed964748,notino,beauty,Helia-D Botanic Concept,2026-11-19,3.84,4.8,crossed-out price,20.0,3.76,-2.1,true,false,,4.7,true
+notino:fdedc794:20261120T0005,fdedc794,notino,beauty,The Library of Fragrance Banana Flambee,2026-11-19,14.0,17.5,crossed-out price,20.0,14.02,0.1,true,true,2026-11-16,15.9,true
+notino:00708cda:20261120T2021,00708cda,notino,beauty,PALSAR7 Massage Roller and Guasha Jade,2026-11-20,41.04,45.6,crossed-out price,10.0,32.85,-24.9,true,false,,36.5,true
+notino:056a345e:20261120T0903,056a345e,notino,beauty,Rilastil Acnestil,2026-11-20,18.32,22.9,crossed-out price,20.0,16.0,-14.5,true,true,2026-10-26,16.0,true
+notino:169bf888:20261120T0842,169bf888,notino,beauty,Silk'n FreshPedi Medium & Coarse,2026-11-20,7.44,9.3,crossed-out price,20.0,7.12,-4.5,true,true,2026-11-15,8.9,true
+notino:1c122d85:20261120T0144,1c122d85,notino,beauty,Oriflame Diamond Cellular Micellar Solution Cleanser,2026-11-20,11.12,13.9,crossed-out price,20.0,11.47,3.1,true,false,,13.5,false
+notino:202a5fd4:20261120T0902,202a5fd4,notino,beauty,Elizabeth Arden Green Tea,2026-11-20,7.92,9.9,crossed-out price,20.0,8.72,9.2,true,false,,9.9,false
+notino:28b13933:20261120T0841,28b13933,notino,beauty,Copenhagen Grooming Blazar,2026-11-20,18.0,22.5,crossed-out price,20.0,17.2,-4.7,true,true,2026-10-29,17.9,true
+notino:29b0b103:20261120T0838,29b0b103,notino,beauty,BEPER C301ABE101,2026-11-20,9.2,11.5,crossed-out price,20.0,9.26,0.6,true,false,,10.9,false
+notino:2d2f9224:20261120T0911,2d2f9224,notino,beauty,Pani Walewska Classic,2026-11-20,8.0,10.0,crossed-out price,20.0,9.4,14.9,true,false,,9.4,false
+notino:337bc1b1:20261120T0651,337bc1b1,notino,beauty,Mustela Bébé Stelatopia,2026-11-20,7.6,9.5,crossed-out price,20.0,7.2,-5.6,true,true,2026-11-08,8.0,true
+notino:38eae9ee:20261120T0642,38eae9ee,notino,beauty,Armani Eau de Nuit,2026-11-20,81.92,102.4,crossed-out price,20.0,71.12,-15.2,true,true,2026-11-09,88.4,true
+notino:38eae9ee:20261120T2019,38eae9ee,notino,beauty,Armani Eau de Nuit,2026-11-20,74.72,93.4,crossed-out price,20.0,71.12,-5.1,true,true,2026-11-09,88.9,true
+notino:3eb56c72:20261120T0843,3eb56c72,notino,beauty,PALSAR7 Galvanic iron,2026-11-20,40.4,50.5,crossed-out price,20.0,38.0,-6.3,true,false,,47.5,true
+notino:472cdcad:20261120T0234,472cdcad,notino,beauty,Dr.Jart+ Cicapair™ Redness Rescue Regimen,2026-11-20,22.42,29.9,crossed-out price,25.0,21.37,-4.9,true,false,,28.5,true
+notino:472cdcad:20261120T2017,472cdcad,notino,beauty,Dr.Jart+ Cicapair™ Redness Rescue Regimen,2026-11-20,23.1,30.8,crossed-out price,25.0,21.37,-8.1,true,false,,28.5,true
+notino:49070c32:20261120T0909,49070c32,notino,beauty,Lancôme Absolue Les Parfums I Flamed a Rose,2026-11-20,165.6,207.0,crossed-out price,20.0,136.8,-21.1,true,true,2026-11-09,171.0,true
+notino:4cbecb71:20261120T2029,4cbecb71,notino,beauty,Lancôme Galatée Confort,2026-11-20,21.84,27.3,crossed-out price,20.0,21.04,-3.8,true,true,2026-11-16,40.7,true
+notino:4cd799f4:20261120T0839,4cd799f4,notino,beauty,MAC Cosmetics MACximal Sleek Satin Lipstick Mini,2026-11-20,10.87,14.5,crossed-out price,25.0,10.5,-3.5,true,false,,14.0,true
+notino:554ce1f8:20261120T0441,554ce1f8,notino,beauty,Gloria Vanderbilt Minuit New a York,2026-11-20,11.25,12.5,crossed-out price,10.0,9.0,-25.0,true,true,2026-11-03,9.0,true
+notino:554ce1f8:20261120T2018,554ce1f8,notino,beauty,Gloria Vanderbilt Minuit New a York,2026-11-20,11.61,12.9,crossed-out price,10.0,9.0,-29.0,true,true,2026-11-03,9.0,true
+notino:591352ba:20261120T0801,591352ba,notino,beauty,Natura Siberica Anti-Ox Wild Blueberry,2026-11-20,6.24,7.8,crossed-out price,20.0,8.0,22.0,false,false,,7.8,false
+notino:5a667830:20261120T2015,5a667830,notino,beauty,Yankee Candle Fresh Cut Roses,2026-11-20,23.2,27.3,crossed-out price,15.0,18.0,-28.9,true,true,2026-10-28,18.0,true
+notino:6eb3a0b6:20261120T0903,6eb3a0b6,notino,beauty,Mercedes-Benz Woman in Red,2026-11-20,50.8,63.5,crossed-out price,20.0,48.72,-4.3,true,false,,59.8,true
+notino:6fcb27b4:20261120T0801,6fcb27b4,notino,beauty,Clinique Mini Kit Healthy Skin Routine Skin Type 2,2026-11-20,11.85,15.8,crossed-out price,25.0,12.37,4.2,true,true,2026-11-15,15.5,false
+notino:73a93404:20261120T0904,73a93404,notino,beauty,Apivita Bee Sun Safe Hydra Melting Ultra-Light Spray SPF30,2026-11-20,13.93,19.9,crossed-out price,30.0,15.12,7.9,true,true,2026-11-02,15.5,false
+notino:75d5ded3:20261120T0904,75d5ded3,notino,beauty,Uriage Hygiène Thermal Micellar Water - Normal to Dry Skin,2026-11-20,11.12,13.9,crossed-out price,20.0,11.47,3.1,true,true,2026-11-03,13.5,false
+notino:7be19688:20261120T0908,7be19688,notino,beauty,Millefiori Milano White Musk,2026-11-20,10.0,12.5,crossed-out price,20.0,9.2,-8.7,true,false,,11.5,true
+notino:80826145:20261120T2022,80826145,notino,beauty,Essential Parfums The Musc Extrait,2026-11-20,105.39,117.1,crossed-out price,10.0,90.95,-15.9,true,true,2026-11-16,98.0,true
+notino:8350836a:20261120T0908,8350836a,notino,beauty,Curapil Face mask,2026-11-20,11.12,13.9,crossed-out price,20.0,11.47,3.1,true,false,,13.5,false
+notino:843ac225:20261120T0842,843ac225,notino,beauty,MAC Cosmetics Eye Shadow Glitter,2026-11-20,17.62,23.5,crossed-out price,25.0,18.75,6.0,true,false,,23.5,false
+notino:8689870a:20261120T0840,8689870a,notino,beauty,Mad Beauty Disney Princess Belle,2026-11-20,3.14,3.7,crossed-out price,15.1,3.06,-2.6,true,true,2026-11-04,3.5,true
+notino:87023ee9:20261120T0910,87023ee9,notino,beauty,EcoTools Face Tools,2026-11-20,8.4,10.5,crossed-out price,20.0,7.92,-6.1,true,false,,9.9,true
+notino:8c276391:20261120T2014,8c276391,notino,beauty,Creed Aventus for Her,2026-11-20,84.0,105.0,crossed-out price,20.0,105.0,20.0,false,false,,105.0,false
+notino:8c49016b:20261120T0838,8c49016b,notino,beauty,RYOR Caviar Care,2026-11-20,15.6,19.5,crossed-out price,20.0,15.21,-2.6,true,true,2026-11-03,15.9,true
+notino:8f2d5fad:20261120T0901,8f2d5fad,notino,beauty,Secret play Orchid Natural Pheromones,2026-11-20,15.6,19.5,crossed-out price,20.0,13.2,-18.2,true,true,2026-11-15,16.1,true
+notino:9ee5af75:20261120T0402,9ee5af75,notino,beauty,Armaf Ombre d'Or,2026-11-20,39.86,46.9,crossed-out price,15.0,34.0,-17.2,true,true,2026-11-16,37.9,true
+notino:a08577c6:20261120T0642,a08577c6,notino,beauty,Cuba Shadow,2026-11-20,4.93,5.8,crossed-out price,15.0,4.42,-11.5,true,true,2026-11-02,5.2,true
+notino:ad093701:20261120T0842,ad093701,notino,beauty,Paese Nanorevit,2026-11-20,5.04,6.3,crossed-out price,20.0,4.8,-5.0,true,false,,5.8,true
+notino:ad440623:20261120T0907,ad440623,notino,beauty,Victoria's Secret Coconut Passion Shimmer,2026-11-20,19.6,24.5,crossed-out price,20.0,18.19,-7.8,true,true,2026-11-16,21.4,true
+notino:b216d77d:20261120T2016,b216d77d,notino,beauty,Sesderma Repaskin Dry Touch,2026-11-20,19.95,28.5,crossed-out price,30.0,19.95,0.0,true,true,2026-11-16,28.5,true
+notino:bbbe30da:20261120T2010,bbbe30da,notino,beauty,Lumene Blur Even Cover,2026-11-20,7.32,12.2,crossed-out price,40.0,7.14,-2.5,true,true,2026-11-03,9.7,true
+notino:c350e6a9:20261120T2011,c350e6a9,notino,beauty,OLEHENRIKSEN Pout Preserve Chillers,2026-11-20,13.3,19.0,crossed-out price,30.0,10.85,-22.6,true,true,2026-11-16,15.5,true
+notino:c8013df5:20261120T0642,c8013df5,notino,beauty,Air Wick Freshmatic Purple Lavender Meadow,2026-11-20,4.16,5.2,crossed-out price,20.0,3.29,-26.4,true,true,2026-11-09,4.2,true
+notino:d3bbe6b9:20261120T0742,d3bbe6b9,notino,beauty,Farmstay Citrus Yuja,2026-11-20,8.92,10.5,crossed-out price,15.0,8.41,-6.1,true,false,,9.9,true
+notino:d7f7788a:20261120T2011,d7f7788a,notino,beauty,Yankee Candle Ocean Air,2026-11-20,3.57,4.2,crossed-out price,15.0,3.68,3.0,true,false,,4.3,false
+notino:de5627cb:20261120T0742,de5627cb,notino,beauty,Animale For Men,2026-11-20,30.51,35.9,crossed-out price,15.0,29.66,-2.9,true,true,2026-10-26,30.5,true
+notino:e0cdf884:20261120T0841,e0cdf884,notino,beauty,Azzaro Chrome,2026-11-20,51.03,72.9,crossed-out price,30.0,48.93,-4.3,true,false,,69.9,true
+notino:eaa4dfc4:20261120T2006,eaa4dfc4,notino,beauty,Yankee Candle Bayside Cedar,2026-11-20,10.45,12.3,crossed-out price,15.0,10.8,3.2,true,false,,11.5,false
+notino:ecaa1438:20261120T0903,ecaa1438,notino,beauty,Mizon Good Bye Blemish Fresh Toner,2026-11-20,15.3,18.0,crossed-out price,15.0,14.36,-6.5,true,true,2026-10-28,14.9,true
+notino:efd6ed8a:20261120T0907,efd6ed8a,notino,beauty,Calvin Klein Defy,2026-11-20,14.62,19.5,crossed-out price,25.0,13.87,-5.4,true,true,2026-11-09,16.9,true
+notino:ffee0e55:20261120T0610,ffee0e55,notino,beauty,Loewe Solo Ella Elixir,2026-11-20,147.2,184.0,crossed-out price,20.0,153.6,4.2,true,false,,178.0,false
+notino:a08577c6:20261121T0819,a08577c6,notino,beauty,Cuba Shadow,2026-11-21,5.01,5.9,crossed-out price,15.1,4.42,-13.3,true,true,2026-11-02,5.2,true
+notino:ae9fe3b3:20261121T0803,ae9fe3b3,notino,beauty,Mary&May 6 Peptide Complex,2026-11-21,11.92,14.9,crossed-out price,20.0,10.8,-10.4,true,true,2026-11-12,13.5,true
+notino:cb4e8021:20261121T0818,cb4e8021,notino,beauty,Mario Badescu Drying Lotion,2026-11-21,16.4,20.5,crossed-out price,20.0,13.4,-22.4,true,true,2026-11-03,13.4,true
+notino:056a345e:20261122T2002,056a345e,notino,beauty,Rilastil Acnestil,2026-11-22,18.8,23.5,crossed-out price,20.0,16.0,-17.5,true,true,2026-10-26,16.0,true
+notino:0ed2dd7e:20261123T2008,0ed2dd7e,notino,beauty,Wilkinson Sword Intuition Dermaglow,2026-11-23,14.92,19.9,crossed-out price,25.0,15.21,1.9,true,true,2026-10-28,17.5,false
+notino:1649a11f:20261123T0802,1649a11f,notino,beauty,IsaDora Brush Powder,2026-11-23,12.72,15.9,crossed-out price,20.0,12.66,-0.5,true,true,2026-10-29,13.5,true
+notino:18419204:20261123T0825,18419204,notino,beauty,Luvia Cosmetics All Eye Want Nude Aura,2026-11-23,19.12,23.9,crossed-out price,20.0,15.6,-22.6,true,true,2026-11-15,19.5,true
+notino:33cadb68:20261123T0822,33cadb68,notino,beauty,Bielenda Golden Ceramides,2026-11-23,6.72,8.4,crossed-out price,20.0,7.3,7.9,true,true,2026-11-16,7.3,false
+notino:41b6377b:20261123T0809,41b6377b,notino,beauty,Crystallove Energy Crystals The Seven Chakra Moons,2026-11-23,18.61,21.9,crossed-out price,15.0,16.91,-10.1,true,false,,19.9,true
+notino:457169f2:20261123T0822,457169f2,notino,beauty,Air Wick Active Fresh Pumpkin & Winter Spice,2026-11-23,6.48,8.1,crossed-out price,20.0,6.48,0.0,true,true,2026-11-16,7.6,true
+notino:54cea712:20261123T0818,54cea712,notino,beauty,BaByliss PRO Blades Fade,2026-11-23,30.8,38.5,crossed-out price,20.0,28.4,-8.5,true,false,,34.9,true
+notino:7bf4ca52:20261123T0817,7bf4ca52,notino,beauty,NIVEA Derma Skin Clear,2026-11-23,4.48,6.4,crossed-out price,30.0,4.41,-1.6,true,false,,6.3,true
+notino:7e1f98fd:20261123T0809,7e1f98fd,notino,beauty,Air Wick Active Fresh Jasmine Bouquet,2026-11-23,8.0,10.0,crossed-out price,20.0,8.0,0.0,true,true,2026-11-16,9.5,true
+notino:7e5c28a6:20261123T0822,7e5c28a6,notino,beauty,Korloff Pour Homme,2026-11-23,75.2,94.0,crossed-out price,20.0,79.9,5.9,true,true,2026-11-20,94.0,false
+notino:8f9a68ec:20261123T0803,8f9a68ec,notino,beauty,Revox B77 Help Anti Dark Spot Serum,2026-11-23,5.52,6.5,crossed-out price,15.1,6.1,9.5,true,false,,6.1,false
+notino:a299f107:20261123T0803,a299f107,notino,beauty,Delia Cosmetics Collagen,2026-11-23,3.68,4.6,crossed-out price,20.0,3.74,1.6,true,true,2026-11-02,4.4,false
+notino:cfd520da:20261123T0826,cfd520da,notino,beauty,Victoria's Secret Siren Serenade,2026-11-23,13.52,16.9,crossed-out price,20.0,12.4,-9.0,true,true,2026-11-18,15.5,true
+notino:d178114f:20261123T0812,d178114f,notino,beauty,FOMO Midnight Riviera,2026-11-23,36.97,43.5,crossed-out price,15.0,36.5,-1.3,true,false,,36.5,true
+notino:d46454de:20261123T0813,d46454de,notino,beauty,essence Spot Squad Holo Pimple Patches,2026-11-23,1.92,2.4,crossed-out price,20.0,2.2,12.7,true,false,,2.2,false
+notino:d5f24c64:20261123T0825,d5f24c64,notino,beauty,VITASTRONG Biotin Complex,2026-11-23,15.92,19.9,crossed-out price,20.0,16.91,5.9,true,true,2026-11-02,17.0,false
+notino:ddcb9b8f:20261123T0816,ddcb9b8f,notino,beauty,Coach Blue,2026-11-23,50.0,62.5,crossed-out price,20.0,48.9,-2.2,true,false,,48.9,true
+notino:ddcb9b8f:20261123T2016,ddcb9b8f,notino,beauty,Coach Blue,2026-11-23,45.04,56.3,crossed-out price,20.0,48.9,7.9,true,false,,48.9,false
+notino:e00258c5:20261123T0809,e00258c5,notino,beauty,Bielenda Skin Academy Solution,2026-11-23,2.72,3.4,crossed-out price,20.0,3.1,12.3,true,false,,3.1,false
+notino:f0312ccf:20261123T0818,f0312ccf,notino,beauty,BaByliss Super-X Metal Series FS991DE,2026-11-23,72.1,103.0,crossed-out price,30.0,64.05,-12.6,true,false,,91.5,true
+notino:f0312ccf:20261123T2018,f0312ccf,notino,beauty,BaByliss Super-X Metal Series FS991DE,2026-11-23,68.18,97.4,crossed-out price,30.0,64.05,-6.4,true,true,2026-11-23,91.5,true
+notino:fd438a6f:20261123T0804,fd438a6f,notino,beauty,Ajmal Viva Viola,2026-11-23,25.07,29.5,crossed-out price,15.0,25.07,0.0,true,false,,26.5,true
+notino:00708cda:20261124T0821,00708cda,notino,beauty,PALSAR7 Massage Roller and Guasha Jade,2026-11-24,32.85,36.5,crossed-out price,10.0,32.85,0.0,true,true,2026-11-20,36.5,true
+notino:041db992:20261124T2020,041db992,notino,beauty,Wet n Wild MegaGlo,2026-11-24,2.8,3.5,crossed-out price,20.0,2.96,5.4,true,true,2026-11-11,3.7,false
+notino:056a345e:20261124T0802,056a345e,notino,beauty,Rilastil Acnestil,2026-11-24,18.32,22.9,crossed-out price,20.0,16.0,-14.5,true,true,2026-10-26,16.0,true
+notino:071cd576:20261124T2022,071cd576,notino,beauty,Natura Siberica Polar White Birch,2026-11-24,6.0,7.5,crossed-out price,20.0,6.4,6.2,true,false,,8.0,false
+notino:0ed2dd7e:20261124T0808,0ed2dd7e,notino,beauty,Wilkinson Sword Intuition Dermaglow,2026-11-24,13.42,17.9,crossed-out price,25.0,14.92,10.1,true,true,2026-10-28,17.5,false
+notino:13b67bf1:20261124T2020,13b67bf1,notino,beauty,Bielenda Professional Supremelab Barrier Renew,2026-11-24,9.6,12.0,crossed-out price,20.0,10.32,7.0,true,true,2026-11-02,10.5,false
+notino:1649a11f:20261124T0802,1649a11f,notino,beauty,IsaDora Brush Powder,2026-11-24,14.0,17.5,crossed-out price,20.0,12.66,-10.6,true,true,2026-10-29,13.5,true
+notino:18419204:20261124T0825,18419204,notino,beauty,Luvia Cosmetics All Eye Want Nude Aura,2026-11-24,17.6,22.0,crossed-out price,20.0,15.6,-12.8,true,true,2026-11-15,19.5,true
+notino:202a5fd4:20261124T2001,202a5fd4,notino,beauty,Elizabeth Arden Green Tea,2026-11-24,7.6,9.5,crossed-out price,20.0,7.92,4.0,true,false,,9.9,false
+notino:2712d178:20261124T0812,2712d178,notino,beauty,Korres Mediterranean Grape,2026-11-24,4.24,5.3,crossed-out price,20.0,4.1,-3.4,true,true,2026-11-09,4.1,true
+notino:2d06ab80:20261124T0815,2d06ab80,notino,beauty,Soap & Glory The Fab Pore,2026-11-24,8.24,9.7,crossed-out price,15.1,8.41,2.0,true,false,,9.8,false
+notino:331240b0:20261124T2007,331240b0,notino,beauty,Wet n Wild Ultimate Brow Kit,2026-11-24,3.36,4.2,crossed-out price,20.0,3.6,6.7,true,false,,4.5,false
+notino:3a233a91:20261124T2012,3a233a91,notino,beauty,MAYBELLINE NEW YORK Primer Jelly,2026-11-24,6.58,9.4,crossed-out price,30.0,6.79,3.1,true,false,,9.4,false
+notino:3a3a96cf:20261124T0805,3a3a96cf,notino,beauty,Bielenda Professional Supremelab Energy Boost,2026-11-24,12.4,15.5,crossed-out price,20.0,11.12,-11.5,true,false,,13.9,true
+notino:4444462f:20261124T2029,4444462f,notino,beauty,Guy Laroche Drakkar Bleu,2026-11-24,23.8,34.0,crossed-out price,30.0,23.45,-1.5,true,true,2026-11-16,33.3,true
+notino:472cdcad:20261124T0817,472cdcad,notino,beauty,Dr.Jart+ Cicapair™ Redness Rescue Regimen,2026-11-24,21.37,28.5,crossed-out price,25.0,21.37,0.0,true,false,,28.5,true
+notino:49c63245:20261124T2018,49c63245,notino,beauty,Diesel Fuel for Life,2026-11-24,38.43,54.9,crossed-out price,30.0,36.33,-5.8,true,true,2026-10-26,46.5,true
+notino:4caf615f:20261124T2024,4caf615f,notino,beauty,Revolution Dermaplaning Set,2026-11-24,7.48,8.8,crossed-out price,15.0,7.99,6.4,true,true,2026-11-02,8.5,false
+notino:4d59c045:20261124T2001,4d59c045,notino,beauty,Olival Professional Microexfoliant,2026-11-24,9.36,11.7,crossed-out price,20.0,10.0,6.4,true,false,,11.6,false
+notino:554ce1f8:20261124T0818,554ce1f8,notino,beauty,Gloria Vanderbilt Minuit New a York,2026-11-24,11.25,12.5,crossed-out price,10.0,9.0,-25.0,true,true,2026-11-20,9.0,true
+notino:56063c6a:20261124T2029,56063c6a,notino,beauty,SKIN1004 Madagascar Centella Hyalu-Cica Sunsational Kit,2026-11-24,25.68,32.1,crossed-out price,20.0,26.88,4.5,true,false,,26.9,false
+notino:591352ba:20261124T2021,591352ba,notino,beauty,Natura Siberica Anti-Ox Wild Blueberry,2026-11-24,5.84,7.3,crossed-out price,20.0,6.24,6.4,true,false,,7.8,false
+notino:5a667830:20261124T2015,5a667830,notino,beauty,Yankee Candle Fresh Cut Roses,2026-11-24,22.01,25.9,crossed-out price,15.0,18.0,-22.3,true,true,2026-10-28,18.0,true
+notino:5b21e97d:20261124T2023,5b21e97d,notino,beauty,Wet n Wild Chameleon Chrome Eyeliner,2026-11-24,3.12,3.9,crossed-out price,20.0,3.2,2.5,true,false,,4.0,false
+notino:73a93404:20261124T2004,73a93404,notino,beauty,Apivita Bee Sun Safe Hydra Melting Ultra-Light Spray SPF30,2026-11-24,13.44,19.2,crossed-out price,30.0,13.93,3.5,true,true,2026-11-02,15.5,false
+notino:75d5ded3:20261124T2004,75d5ded3,notino,beauty,Uriage Hygiène Thermal Micellar Water - Normal to Dry Skin,2026-11-24,10.4,13.0,crossed-out price,20.0,11.12,6.5,true,true,2026-11-03,13.5,false
+notino:80826145:20261124T0822,80826145,notino,beauty,Essential Parfums The Musc Extrait,2026-11-24,102.6,114.0,crossed-out price,10.0,90.95,-12.8,true,true,2026-11-20,107.0,true
+notino:8c938e8b:20261124T2023,8c938e8b,notino,beauty,Roberto Cavalli Just Cavalli Wild Orchard,2026-11-24,17.28,21.6,crossed-out price,20.0,17.28,0.0,true,false,,21.6,true
+notino:8e11b0d7:20261124T2004,8e11b0d7,notino,beauty,Olival Professional Hydro Cica,2026-11-24,9.36,11.7,crossed-out price,20.0,9.52,1.7,true,true,2026-11-10,11.9,false
+notino:8f2d5fad:20261124T0801,8f2d5fad,notino,beauty,Secret play Orchid Natural Pheromones,2026-11-24,15.12,18.9,crossed-out price,20.0,13.2,-14.5,true,true,2026-11-20,16.1,true
+notino:9800a290:20261124T2023,9800a290,notino,beauty,Embryolisse Hydra-Crème Légère,2026-11-24,12.32,14.5,crossed-out price,15.0,13.17,6.5,true,true,2026-11-02,13.4,false
+notino:a299f107:20261124T2003,a299f107,notino,beauty,Delia Cosmetics Collagen,2026-11-24,3.44,4.3,crossed-out price,20.0,3.68,6.5,true,true,2026-11-02,4.4,false
+notino:a361d13e:20261124T2010,a361d13e,notino,beauty,Ziaja Med Atopic Skin,2026-11-24,3.43,4.9,crossed-out price,30.0,3.64,5.8,true,true,2026-11-09,4.4,false
+notino:a3726804:20261124T0817,a3726804,notino,beauty,Magic studio Blush Stick,2026-11-24,3.92,4.9,crossed-out price,20.0,4.24,7.5,true,false,,4.9,false
+notino:a58d8c57:20261124T0808,a58d8c57,notino,beauty,Castelbel Green Sencha,2026-11-24,26.0,32.5,crossed-out price,20.0,25.41,-2.3,true,false,,29.9,true
+notino:ad093701:20261124T2028,ad093701,notino,beauty,Paese Nanorevit,2026-11-24,4.88,6.1,crossed-out price,20.0,4.8,-1.7,true,false,,5.8,true
+notino:ae9fe3b3:20261124T0803,ae9fe3b3,notino,beauty,Mary&May 6 Peptide Complex,2026-11-24,10.8,13.5,crossed-out price,20.0,10.8,0.0,true,true,2026-11-12,13.5,true
+notino:ba57003c:20261124T2026,ba57003c,notino,beauty,Vichy Liftactiv Collagen Specialist 16 Day,2026-11-24,30.94,44.2,crossed-out price,30.0,32.55,4.9,true,true,2026-11-02,41.0,false
+notino:bbbe30da:20261124T0810,bbbe30da,notino,beauty,Lumene Blur Even Cover,2026-11-24,7.14,11.9,crossed-out price,40.0,7.14,0.0,true,true,2026-11-03,9.7,true
+notino:c350e6a9:20261124T0811,c350e6a9,notino,beauty,OLEHENRIKSEN Pout Preserve Chillers,2026-11-24,15.4,22.0,crossed-out price,30.0,10.85,-41.9,true,true,2026-11-20,15.5,true
+notino:c3f556db:20261124T2025,c3f556db,notino,beauty,Korres Yoghurt Sunscreen,2026-11-24,12.32,15.4,crossed-out price,20.0,13.2,6.7,true,false,,15.3,false
+notino:cb4e8021:20261124T0818,cb4e8021,notino,beauty,Mario Badescu Drying Lotion,2026-11-24,15.12,18.9,crossed-out price,20.0,13.4,-12.8,true,true,2026-11-03,13.4,true
+notino:d7f7788a:20261124T2011,d7f7788a,notino,beauty,Yankee Candle Ocean Air,2026-11-24,3.4,4.0,crossed-out price,15.0,3.57,4.8,true,false,,4.2,false
+notino:e00258c5:20261124T2009,e00258c5,notino,beauty,Bielenda Skin Academy Solution,2026-11-24,2.64,3.3,crossed-out price,20.0,2.72,2.9,true,false,,3.1,false
+notino:e0cdf884:20261124T2027,e0cdf884,notino,beauty,Azzaro Chrome,2026-11-24,49.56,70.8,crossed-out price,30.0,48.93,-1.3,true,false,,69.9,true
+notino:e1d6ae6f:20261124T2024,e1d6ae6f,notino,beauty,Some By Mi Snail Truecica Miracle Repair Serum,2026-11-24,16.88,21.1,crossed-out price,20.0,17.2,1.9,true,false,,20.0,false
+notino:e39bec85:20261124T2026,e39bec85,notino,beauty,Weleda Cleansing Care Deep Cleansing Gel,2026-11-24,9.36,11.7,crossed-out price,20.0,9.52,1.7,true,false,,11.9,false
+notino:e47f33f3:20261124T2008,e47f33f3,notino,beauty,Chopard Iris Malika,2026-11-24,45.52,56.9,crossed-out price,20.0,47.6,4.4,true,false,,58.9,false
+notino:e7e47114:20261124T2027,e7e47114,notino,beauty,Revuele Hydra Therapy Intense Moisturising Expert,2026-11-24,1.8,2.4,crossed-out price,25.0,1.75,-2.9,true,true,2026-11-09,2.3,true
+notino:eaa4dfc4:20261124T2006,eaa4dfc4,notino,beauty,Yankee Candle Bayside Cedar,2026-11-24,9.44,11.8,crossed-out price,20.0,10.45,9.7,true,false,,11.5,false
+notino:ed19899a:20261124T2004,ed19899a,notino,beauty,Collistar Unica Redensifying Draining Anti-Bags Eye Contour,2026-11-24,28.32,35.4,crossed-out price,20.0,30.4,6.8,true,false,,38.0,false
+notino:ed964748:20261124T2014,ed964748,notino,beauty,Helia-D Botanic Concept,2026-11-24,3.76,4.7,crossed-out price,20.0,3.76,0.0,true,false,,4.7,true
+notino:f2f72966:20261124T0817,f2f72966,notino,beauty,Lierac Diopti Wrinkle Correction Cream,2026-11-24,15.92,19.9,crossed-out price,20.0,16.91,5.9,true,true,2026-11-10,19.9,false
+notino:0cd1a21d:20261125T2023,0cd1a21d,notino,beauty,Rimmel Wonder'Bond,2026-11-25,6.86,9.8,crossed-out price,30.0,7.35,6.7,true,false,,10.5,false
+notino:4444462f:20261125T2029,4444462f,notino,beauty,Guy Laroche Drakkar Bleu,2026-11-25,22.05,31.5,crossed-out price,30.0,23.45,6.0,true,true,2026-11-16,33.5,false
+notino:49c63245:20261125T2018,49c63245,notino,beauty,Diesel Fuel for Life,2026-11-25,36.47,52.1,crossed-out price,30.0,36.33,-0.4,true,true,2026-11-16,51.9,true
+notino:4cbecb71:20261125T2029,4cbecb71,notino,beauty,Lancôme Galatée Confort,2026-11-25,21.36,26.7,crossed-out price,20.0,21.04,-1.5,true,true,2026-11-16,40.9,true
+notino:73a93404:20261125T2004,73a93404,notino,beauty,Apivita Bee Sun Safe Hydra Melting Ultra-Light Spray SPF30,2026-11-25,12.74,18.2,crossed-out price,30.0,13.44,5.2,true,true,2026-11-02,15.5,false
+notino:75d5ded3:20261125T2004,75d5ded3,notino,beauty,Uriage Hygiène Thermal Micellar Water - Normal to Dry Skin,2026-11-25,9.92,12.4,crossed-out price,20.0,10.4,4.6,true,true,2026-11-03,13.0,false
+notino:7970a19e:20261125T2008,7970a19e,notino,beauty,Bourjois Twist Up The Volume,2026-11-25,7.35,10.5,crossed-out price,30.0,7.77,5.4,true,false,,11.1,false
+notino:87eab119:20261125T2014,87eab119,notino,beauty,essence Superman,2026-11-25,2.56,3.2,crossed-out price,20.0,1.5,-70.7,true,true,2026-11-19,1.5,true
+notino:92078577:20261125T0824,92078577,notino,beauty,Apivita Beevine Elixir Gift Pouch (with Light Cream),2026-11-25,28.0,40.0,crossed-out price,30.0,28.9,3.1,true,true,2026-11-02,34.0,false
+notino:92078577:20261125T2024,92078577,notino,beauty,Apivita Beevine Elixir Gift Pouch (with Light Cream),2026-11-25,25.9,37.0,crossed-out price,30.0,28.0,7.5,true,true,2026-11-02,34.0,false
+notino:e0cdf884:20261125T2028,e0cdf884,notino,beauty,Azzaro Chrome,2026-11-25,46.97,67.1,crossed-out price,30.0,48.93,4.0,true,false,,69.9,false
+notino:e48b657e:20261125T2011,e48b657e,notino,beauty,Vera Wang Rock Princess,2026-11-25,30.0,37.5,crossed-out price,20.0,31.87,5.9,true,false,,37.5,false
+notino:041db992:20261126T2020,041db992,notino,beauty,Wet n Wild MegaGlo,2026-11-26,2.64,3.3,crossed-out price,20.0,2.8,5.7,true,true,2026-11-11,3.5,false
+notino:13b67bf1:20261126T2020,13b67bf1,notino,beauty,Bielenda Professional Supremelab Barrier Renew,2026-11-26,9.04,11.3,crossed-out price,20.0,9.6,5.8,true,true,2026-11-02,10.5,false
+notino:18419204:20261126T0825,18419204,notino,beauty,Luvia Cosmetics All Eye Want Nude Aura,2026-11-26,19.12,23.9,crossed-out price,20.0,15.6,-22.6,true,true,2026-11-15,19.5,true
+notino:2712d178:20261126T0812,2712d178,notino,beauty,Korres Mediterranean Grape,2026-11-26,4.32,5.4,crossed-out price,20.0,4.1,-5.4,true,true,2026-11-09,4.1,true
+notino:28b13933:20261126T2027,28b13933,notino,beauty,Copenhagen Grooming Blazar,2026-11-26,16.88,21.1,crossed-out price,20.0,17.2,1.9,true,true,2026-10-29,17.9,false
+notino:331240b0:20261126T2007,331240b0,notino,beauty,Wet n Wild Ultimate Brow Kit,2026-11-26,3.2,4.0,crossed-out price,20.0,3.36,4.8,true,false,,4.2,false
+notino:33cadb68:20261126T2022,33cadb68,notino,beauty,Bielenda Golden Ceramides,2026-11-26,6.32,7.9,crossed-out price,20.0,6.72,6.0,true,true,2026-11-16,7.3,false
+notino:3a233a91:20261126T2012,3a233a91,notino,beauty,MAYBELLINE NEW YORK Primer Jelly,2026-11-26,6.79,9.7,crossed-out price,30.0,6.58,-3.2,true,false,,9.4,true
+notino:3eb56c72:20261126T2029,3eb56c72,notino,beauty,PALSAR7 Galvanic iron,2026-11-26,37.84,47.3,crossed-out price,20.0,38.0,0.4,true,false,,47.5,true
+notino:457169f2:20261126T0822,457169f2,notino,beauty,Air Wick Active Fresh Pumpkin & Winter Spice,2026-11-26,6.96,8.7,crossed-out price,20.0,6.48,-7.4,true,true,2026-11-16,7.6,true
+notino:4a854dbc:20261126T0802,4a854dbc,notino,beauty,Benton Aloe BHA,2026-11-26,14.8,18.5,crossed-out price,20.0,13.2,-12.1,true,false,,16.5,true
+notino:4d59c045:20261126T2001,4d59c045,notino,beauty,Olival Professional Microexfoliant,2026-11-26,8.8,11.0,crossed-out price,20.0,9.36,6.0,true,false,,11.6,false
+notino:591352ba:20261126T2021,591352ba,notino,beauty,Natura Siberica Anti-Ox Wild Blueberry,2026-11-26,5.52,6.9,crossed-out price,20.0,5.84,5.5,true,false,,7.3,false
+notino:5b21e97d:20261126T2023,5b21e97d,notino,beauty,Wet n Wild Chameleon Chrome Eyeliner,2026-11-26,2.96,3.7,crossed-out price,20.0,3.12,5.1,true,false,,3.9,false
+notino:6eb3a0b6:20261126T0803,6eb3a0b6,notino,beauty,Mercedes-Benz Woman in Red,2026-11-26,55.92,69.9,crossed-out price,20.0,48.72,-14.8,true,false,,59.8,true
+notino:7bf4ca52:20261126T2017,7bf4ca52,notino,beauty,NIVEA Derma Skin Clear,2026-11-26,4.2,6.0,crossed-out price,30.0,4.41,4.8,true,false,,6.3,false
+notino:7e1f98fd:20261126T2009,7e1f98fd,notino,beauty,Air Wick Active Fresh Jasmine Bouquet,2026-11-26,5.44,6.8,crossed-out price,20.0,8.0,32.0,false,true,2026-11-16,9.5,false
+notino:87023ee9:20261126T2010,87023ee9,notino,beauty,EcoTools Face Tools,2026-11-26,7.92,9.9,crossed-out price,20.0,7.92,0.0,true,false,,9.9,true
+notino:8e11b0d7:20261126T2004,8e11b0d7,notino,beauty,Olival Professional Hydro Cica,2026-11-26,8.88,11.1,crossed-out price,20.0,9.36,5.1,true,true,2026-11-10,11.7,false
+notino:92078577:20261126T2024,92078577,notino,beauty,Apivita Beevine Elixir Gift Pouch (with Light Cream),2026-11-26,24.22,34.6,crossed-out price,30.0,25.9,6.5,true,true,2026-11-02,34.0,false
+notino:a299f107:20261126T2003,a299f107,notino,beauty,Delia Cosmetics Collagen,2026-11-26,3.28,4.1,crossed-out price,20.0,3.44,4.7,true,true,2026-11-02,4.3,false
+notino:a361d13e:20261126T2010,a361d13e,notino,beauty,Ziaja Med Atopic Skin,2026-11-26,3.22,4.6,crossed-out price,30.0,3.43,6.1,true,true,2026-11-09,4.4,false
+notino:ae0a603c:20261126T2020,ae0a603c,notino,beauty,Eveline Cosmetics Vitamin C 3x Action,2026-11-26,4.64,5.8,crossed-out price,20.0,4.88,4.9,true,true,2026-11-02,6.1,false
+notino:d46454de:20261126T0813,d46454de,notino,beauty,essence Spot Squad Holo Pimple Patches,2026-11-26,2.08,2.6,crossed-out price,20.0,1.92,-8.3,true,false,,2.2,true
+notino:d76fe0e8:20261126T0805,d76fe0e8,notino,beauty,Gisada Ambassadora,2026-11-26,78.75,87.5,crossed-out price,10.0,72.9,-8.0,true,false,,76.9,true
+notino:e00258c5:20261126T2009,e00258c5,notino,beauty,Bielenda Skin Academy Solution,2026-11-26,2.48,3.1,crossed-out price,20.0,2.64,6.1,true,false,,3.1,false
+notino:e39bec85:20261126T2026,e39bec85,notino,beauty,Weleda Cleansing Care Deep Cleansing Gel,2026-11-26,8.88,11.1,crossed-out price,20.0,9.36,5.1,true,false,,11.7,false
+notino:e47f33f3:20261126T2008,e47f33f3,notino,beauty,Chopard Iris Malika,2026-11-26,43.12,53.9,crossed-out price,20.0,45.52,5.3,true,false,,56.9,false
+notino:e78003a9:20261126T2008,e78003a9,notino,beauty,Air Wick Freshmatic Linen In The Air,2026-11-26,4.24,5.3,crossed-out price,20.0,4.72,10.2,true,false,,5.9,false
+notino:e7e47114:20261126T2027,e7e47114,notino,beauty,Revuele Hydra Therapy Intense Moisturising Expert,2026-11-26,1.72,2.3,crossed-out price,25.2,1.75,1.7,true,true,2026-11-09,2.3,false
+notino:ed19899a:20261126T2004,ed19899a,notino,beauty,Collistar Unica Redensifying Draining Anti-Bags Eye Contour,2026-11-26,26.48,33.1,crossed-out price,20.0,28.32,6.5,true,false,,35.4,false
+notino:ed964748:20261126T2015,ed964748,notino,beauty,Helia-D Botanic Concept,2026-11-26,3.52,4.4,crossed-out price,20.0,3.76,6.4,true,false,,4.7,false
+notino:efd6ed8a:20261126T0806,efd6ed8a,notino,beauty,Calvin Klein Defy,2026-11-26,16.12,21.5,crossed-out price,25.0,13.87,-16.2,true,true,2026-11-09,16.9,true
+notino:efd6ed8a:20261126T2006,efd6ed8a,notino,beauty,Calvin Klein Defy,2026-11-26,13.65,19.5,crossed-out price,30.0,13.87,1.6,true,true,2026-11-26,16.9,false
+notino:056a345e:20261127T0802,056a345e,notino,beauty,Rilastil Acnestil,2026-11-27,16.8,21.0,crossed-out price,20.0,16.8,0.0,true,true,2026-11-22,21.0,true
+notino:18419204:20261127T0825,18419204,notino,beauty,Luvia Cosmetics All Eye Want Nude Aura,2026-11-27,19.6,24.5,crossed-out price,20.0,15.6,-25.6,true,true,2026-11-15,19.5,true
+notino:2712d178:20261127T0812,2712d178,notino,beauty,Korres Mediterranean Grape,2026-11-27,3.92,4.9,crossed-out price,20.0,4.1,4.4,true,true,2026-11-09,4.1,false
+notino:38eae9ee:20261127T2019,38eae9ee,notino,beauty,Armani Eau de Nuit,2026-11-27,70.24,87.8,crossed-out price,20.0,71.12,1.2,true,true,2026-11-09,88.9,false
+notino:472cdcad:20261127T0817,472cdcad,notino,beauty,Dr.Jart+ Cicapair™ Redness Rescue Regimen,2026-11-27,20.92,27.9,crossed-out price,25.0,21.37,2.1,true,false,,28.0,false
+notino:4a854dbc:20261127T0802,4a854dbc,notino,beauty,Benton Aloe BHA,2026-11-27,13.2,16.5,crossed-out price,20.0,13.2,0.0,true,true,2026-11-26,16.5,true
+notino:4cbecb71:20261127T2029,4cbecb71,notino,beauty,Lancôme Galatée Confort,2026-11-27,20.08,25.1,crossed-out price,20.0,21.04,4.6,true,true,2026-11-16,40.9,false
+notino:5d321c92:20261127T0816,5d321c92,notino,beauty,Revox B77 JUST Oil Control Skincare Routine,2026-11-27,16.15,19.0,crossed-out price,15.0,16.15,0.0,true,false,,19.0,true
+notino:75d5ded3:20261127T2004,75d5ded3,notino,beauty,Uriage Hygiène Thermal Micellar Water - Normal to Dry Skin,2026-11-27,10.72,13.4,crossed-out price,20.0,9.92,-8.1,true,true,2026-11-03,12.4,true
+notino:f2f72966:20261127T0817,f2f72966,notino,beauty,Lierac Diopti Wrinkle Correction Cream,2026-11-27,17.52,21.9,crossed-out price,20.0,15.92,-10.1,true,true,2026-11-10,19.9,true
+notino:003c9cc0:20261128T0805,003c9cc0,notino,beauty,Missha M Perfect Cover BB Cream Pro,2026-11-28,14.32,17.9,crossed-out price,20.0,11.6,-23.4,true,true,2026-11-09,17.9,true
+notino:8f2d5fad:20261128T0801,8f2d5fad,notino,beauty,Secret play Orchid Natural Pheromones,2026-11-28,15.6,19.5,crossed-out price,20.0,13.2,-18.2,true,true,2026-11-20,16.1,true
+notino:d76fe0e8:20261128T0805,d76fe0e8,notino,beauty,Gisada Ambassadora,2026-11-28,80.55,89.5,crossed-out price,10.0,72.9,-10.5,true,false,,76.9,true
+notino:e894c9ec:20261128T0807,e894c9ec,notino,beauty,essence Juicy Bomb,2026-11-28,4.0,5.0,crossed-out price,20.0,3.68,-8.7,true,true,2026-11-02,4.0,true
+notino:edaf51d0:20261128T2005,edaf51d0,notino,beauty,LONDONTOWN Kur Illuminating Nail Concealer,2026-11-28,14.0,17.5,crossed-out price,20.0,13.51,-3.6,true,true,2026-11-11,14.7,true
+notino:fdedc794:20261128T0812,fdedc794,notino,beauty,The Library of Fragrance Banana Flambee,2026-11-28,15.12,18.9,crossed-out price,20.0,14.0,-8.0,true,true,2026-11-16,15.9,true
+notino:554ce1f8:20261129T0818,554ce1f8,notino,beauty,Gloria Vanderbilt Minuit New a York,2026-11-29,11.7,13.0,crossed-out price,10.0,9.5,-23.2,true,true,2026-11-20,9.5,true
+notino:80826145:20261129T0823,80826145,notino,beauty,Essential Parfums The Musc Extrait,2026-11-29,108.9,121.0,crossed-out price,10.0,90.95,-19.7,true,true,2026-11-20,107.0,true
+notino:aed86624:20261129T0802,aed86624,notino,beauty,Mustela BIO Stelatopia+,2026-11-29,10.8,13.5,crossed-out price,20.0,10.32,-4.7,true,true,2026-11-02,11.9,true
+notino:ecaa1438:20261129T0803,ecaa1438,notino,beauty,Mizon Good Bye Blemish Fresh Toner,2026-11-29,15.72,18.5,crossed-out price,15.0,14.36,-9.5,true,true,2026-11-03,14.9,true
+notino:071cd576:20261130T2221,071cd576,notino,beauty,Natura Siberica Polar White Birch,2026-11-30,6.8,8.5,crossed-out price,20.0,6.0,-13.3,true,false,,7.5,true
+notino:079f7602:20261130T0805,079f7602,notino,beauty,Arencia Green Tea + LHA Deep Pore Rice Cake Cleanser,2026-11-30,20.72,25.9,crossed-out price,20.0,11.9,-74.1,true,false,,15.9,true
+notino:187944a5:20261130T0816,187944a5,notino,beauty,VT Cosmetics PDRN Essence Stick Balm,2026-11-30,20.72,25.9,crossed-out price,20.0,20.72,0.0,true,true,2026-11-23,25.6,true
+notino:280aed26:20261130T0811,280aed26,notino,beauty,KISS Falscara Remover,2026-11-30,7.82,9.2,crossed-out price,15.0,7.82,0.0,true,true,2026-11-23,9.2,true
+notino:29b0b103:20261130T0824,29b0b103,notino,beauty,BEPER C301ABE101,2026-11-30,9.2,11.5,crossed-out price,20.0,9.2,0.0,true,true,2026-11-23,10.9,true
+notino:30699242:20261130T0813,30699242,notino,beauty,Cosrx One Step Original Tone Clarifying Moisture Pad,2026-11-30,19.92,24.9,crossed-out price,20.0,12.9,-54.4,true,false,,24.7,true
+notino:3783fded:20261130T0807,3783fded,notino,beauty,So Eco Blush Brush,2026-11-30,5.28,6.6,crossed-out price,20.0,4.88,-8.2,true,false,,6.1,true
+notino:42bfb5f5:20261130T0802,42bfb5f5,notino,beauty,Cosrx Hydrium Triple Hyaluronic Water Wave Sheet Mask,2026-11-30,2.4,3.0,crossed-out price,20.0,2.1,-14.3,true,false,,2.2,true
+notino:4affefa9:20261130T0807,4affefa9,notino,beauty,Dermacol Bio Retinol,2026-11-30,11.12,13.9,crossed-out price,20.0,8.75,-27.1,true,false,,12.5,true
+notino:575e4094:20261130T2215,575e4094,notino,beauty,Orto Parisi Boccanera,2026-11-30,130.5,145.0,crossed-out price,10.0,123.25,-5.9,true,false,,137.0,true
+notino:591352ba:20261130T2221,591352ba,notino,beauty,Natura Siberica Anti-Ox Wild Blueberry,2026-11-30,6.16,7.7,crossed-out price,20.0,5.52,-11.6,true,false,,6.9,true
+notino:604cf938:20261130T0829,604cf938,notino,beauty,Dr.Ceuracle Hyal Reyouth Moist Sun,2026-11-30,17.85,21.0,crossed-out price,15.0,16.5,-8.2,true,false,,16.5,true
+notino:60f442e4:20261130T0807,60f442e4,notino,beauty,Flawless Finishing Touch Cleanse,2026-11-30,38.32,47.9,crossed-out price,20.0,38.32,0.0,true,true,2026-11-03,47.9,true
+notino:642265c8:20261130T0820,642265c8,notino,beauty,Lattafa Bayaan,2026-11-30,28.47,33.5,crossed-out price,15.0,27.9,-2.0,true,false,,29.4,true
+notino:6d87f996:20261130T0823,6d87f996,notino,beauty,Dr. Althea 345 Relief Cream Mask,2026-11-30,2.4,3.0,crossed-out price,20.0,2.4,0.0,true,true,2026-11-23,3.0,true
+notino:6fcb27b4:20261130T0821,6fcb27b4,notino,beauty,Clinique Mini Kit Healthy Skin Routine Skin Type 2,2026-11-30,14.17,18.9,crossed-out price,25.0,11.85,-19.6,true,true,2026-11-15,15.5,true
+notino:71771034:20261130T0811,71771034,notino,beauty,Hamidi Fondue Tropical Mango,2026-11-30,21.16,24.9,crossed-out price,15.0,25.9,18.3,false,true,2026-11-09,37.0,false
+notino:83b6f82c:20261130T0819,83b6f82c,notino,beauty,AA Cosmetics Y Lift Supreme Serum-activator,2026-11-30,8.4,10.5,crossed-out price,20.0,8.4,0.0,true,true,2026-11-23,10.5,true
+notino:aed86624:20261130T0802,aed86624,notino,beauty,Mustela BIO Stelatopia+,2026-11-30,11.6,14.5,crossed-out price,20.0,10.32,-12.4,true,true,2026-11-02,11.9,true
+notino:c387a2f5:20261130T0807,c387a2f5,notino,beauty,Revox B77 JUST Collagen Amino Acids + HA,2026-11-30,5.52,6.5,crossed-out price,15.1,5.52,0.0,true,true,2026-11-23,6.5,true
+notino:cf973bbd:20261130T0805,cf973bbd,notino,beauty,ETUDE 0.2 Therapy Air Mask Pearl,2026-11-30,1.6,2.0,crossed-out price,20.0,1.5,-6.7,true,true,2026-11-03,1.6,true
+notino:d42643c2:20261130T0826,d42643c2,notino,beauty,Sister's Aroma Home Fragrance Angry Pistachio,2026-11-30,20.8,26.0,crossed-out price,20.0,20.8,0.0,true,true,2026-11-23,24.5,true
+notino:da3e34a3:20261130T2209,da3e34a3,notino,beauty,Natura Siberica Royal Caviar,2026-11-30,12.32,15.4,crossed-out price,20.0,11.12,-10.8,true,false,,13.9,true
+notino:da4cc6fd:20261130T0801,da4cc6fd,notino,beauty,Ormonde Jayne Kashmir,2026-11-30,167.45,197.0,crossed-out price,15.0,167.45,0.0,true,false,,197.0,true
+notino:e930a4c6:20261130T0822,e930a4c6,notino,beauty,L’Oréal Paris Revitalift Vitamina C,2026-11-30,17.2,21.5,crossed-out price,20.0,14.14,-21.6,true,false,,20.2,true
+notino:f6a9aec7:20261130T0810,f6a9aec7,notino,beauty,Zimaya Reverie Aqua,2026-11-30,22.4,28.0,crossed-out price,20.0,21.0,-6.7,true,true,2026-11-23,28.0,true
+notino:ffee0e55:20261130T0819,ffee0e55,notino,beauty,Loewe Solo Ella Elixir,2026-11-30,160.0,200.0,crossed-out price,20.0,147.2,-8.7,true,false,,178.0,true
+notino:070d7491:20261201T0821,070d7491,notino,beauty,fresh Lotus Youth Preserve Dream Cream,2026-12-01,48.4,60.5,crossed-out price,20.0,39.13,-23.7,true,true,2026-11-30,55.9,true
+notino:1649a11f:20261201T0802,1649a11f,notino,beauty,IsaDora Brush Powder,2026-12-01,12.72,15.9,crossed-out price,20.0,12.66,-0.5,true,true,2026-11-24,13.5,true
+notino:3783fded:20261201T0807,3783fded,notino,beauty,So Eco Blush Brush,2026-12-01,5.36,6.7,crossed-out price,20.0,4.88,-9.8,true,false,,6.1,true
+notino:3a3a96cf:20261201T0805,3a3a96cf,notino,beauty,Bielenda Professional Supremelab Energy Boost,2026-12-01,11.12,13.9,crossed-out price,20.0,11.12,0.0,true,true,2026-11-24,13.9,true
+notino:7be19688:20261201T0808,7be19688,notino,beauty,Millefiori Milano White Musk,2026-12-01,9.2,11.5,crossed-out price,20.0,9.2,0.0,true,false,,11.5,true
+notino:8eaec4dc:20261201T0828,8eaec4dc,notino,beauty,SOSU Cosmetics Liquid Blush,2026-12-01,14.8,18.5,crossed-out price,20.0,13.2,-12.1,true,false,,16.5,true
+notino:a58d8c57:20261201T0808,a58d8c57,notino,beauty,Castelbel Green Sencha,2026-12-01,23.92,29.9,crossed-out price,20.0,25.41,5.9,true,false,,29.9,false
+notino:edaf51d0:20261201T0805,edaf51d0,notino,beauty,LONDONTOWN Kur Illuminating Nail Concealer,2026-12-01,12.72,15.9,crossed-out price,20.0,13.51,5.8,true,true,2026-11-11,14.7,false
+notino:f5e9677a:20261201T0830,f5e9677a,notino,beauty,TOM FORD Soleil Neige,2026-12-01,36.4,45.5,crossed-out price,20.0,42.9,15.2,true,false,,42.9,false
+notino:fdedc794:20261201T0812,fdedc794,notino,beauty,The Library of Fragrance Banana Flambee,2026-12-01,15.6,19.5,crossed-out price,20.0,14.0,-11.4,true,true,2026-11-16,15.9,true
+tigota:023cf29b:20261101T0828,023cf29b,tigota,beauty,Acqua crema doposole viso 50ml,2026-11-01,17.6,22.0,crossed-out price,20.0,22.0,20.0,false,false,,22.0,false
+tigota:0aaea688:20261101T0818,0aaea688,tigota,beauty,Rossetto Idratante n. 16,2026-11-01,13.9,17.9,crossed-out price,22.0,17.9,22.3,false,false,,17.9,false
+tigota:0d806a80:20261101T0815,0d806a80,tigota,beauty,Lattafa Oud Elixir Eau De Parfum Unisex 100Ml,2026-11-01,18.13,25.9,crossed-out price,30.0,25.9,30.0,false,false,,25.9,false
+tigota:176ad348:20261101T0811,176ad348,tigota,beauty,Aaz Qaed Al Fursan Eau De Parfum Uomo Ml50,2026-11-01,7.95,14.9,crossed-out price,47.0,14.9,46.6,false,false,,14.9,false
+tigota:2b8871b7:20261101T0827,2b8871b7,tigota,beauty,Cipria Compatta n. 02,2026-11-01,19.9,25.9,crossed-out price,23.0,25.9,23.2,false,false,,25.9,false
+tigota:2da09125:20261101T2027,2da09125,tigota,beauty,Cipria Compatta n. 01,2026-11-01,19.9,25.9,crossed-out price,23.0,25.9,23.2,false,false,,25.9,false
+tigota:34bf8756:20261101T0828,34bf8756,tigota,beauty,Gel solare viso antirughe SPF 50+ 50ml,2026-11-01,15.9,19.9,crossed-out price,20.0,19.9,20.1,false,false,,19.9,false
+tigota:463172a2:20261101T0820,463172a2,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 110,2026-11-01,11.9,12.53,crossed-out price,5.0,12.53,5.0,false,true,2026-10-31,12.53,false
+tigota:5746b48d:20261101T0814,5746b48d,tigota,beauty,HOP PRECIOUS OUD EAU DE PARFUM UNISEX ML100,2026-11-01,24.9,29.9,crossed-out price,17.0,29.9,16.7,false,false,,29.9,false
+tigota:60871842:20261101T0823,60871842,tigota,beauty,Palette Occhi Look Book Enigma,2026-11-01,11.9,15.9,crossed-out price,25.0,15.9,25.2,false,false,,15.9,false
+tigota:61d60632:20261101T0820,61d60632,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 120,2026-11-01,11.9,12.53,crossed-out price,5.0,12.53,5.0,false,true,2026-10-31,12.53,false
+tigota:66b3a98a:20261101T0823,66b3a98a,tigota,beauty,Palette Occhi Look Book Maverick,2026-11-01,11.9,15.9,crossed-out price,25.0,15.9,25.2,false,false,,15.9,false
+tigota:68280efa:20261101T0819,68280efa,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 160,2026-11-01,11.9,12.53,crossed-out price,5.0,12.53,5.0,false,true,2026-10-31,12.53,false
+tigota:6e7de6b9:20261101T2010,6e7de6b9,tigota,beauty,Boss Bottled Striking Lavender Eau De Parfum Uomo 50ml,2026-11-01,55.23,78.9,crossed-out price,30.0,78.9,30.0,false,false,,78.9,false
+tigota:8248d818:20261101T0814,8248d818,tigota,beauty,Ck One Essence Parfum Unisex 50Ml,2026-11-01,27.9,47.9,crossed-out price,42.0,47.9,41.8,false,false,,47.9,false
+tigota:837950e4:20261101T0823,837950e4,tigota,beauty,Palette Occhi Look Book Player,2026-11-01,11.9,15.9,crossed-out price,25.0,15.9,25.2,false,false,,15.9,false
+tigota:b35ff91d:20261101T0828,b35ff91d,tigota,beauty,Crema solare viso antirughe SPF 24 50ml,2026-11-01,15.9,19.9,crossed-out price,20.0,19.9,20.1,false,false,,19.9,false
+tigota:b90f3725:20261101T0820,b90f3725,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 130,2026-11-01,11.9,12.53,crossed-out price,5.0,12.53,5.0,false,true,2026-10-31,12.53,false
+tigota:c8d9b770:20261101T2027,c8d9b770,tigota,beauty,Cipria Compatta n. 04,2026-11-01,19.9,25.9,crossed-out price,23.0,25.9,23.2,false,false,,25.9,false
+tigota:d3fb5dca:20261101T0827,d3fb5dca,tigota,beauty,Cipria Compatta n. 03,2026-11-01,19.9,25.9,crossed-out price,23.0,25.9,23.2,false,false,,25.9,false
+tigota:d7874836:20261101T0820,d7874836,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 140,2026-11-01,11.9,12.53,crossed-out price,5.0,12.53,5.0,false,true,2026-10-30,12.53,false
+tigota:d8f0d195:20261101T0823,d8f0d195,tigota,beauty,Palette Occhi Look Book Original,2026-11-01,11.9,15.9,crossed-out price,25.0,15.9,25.2,false,false,,15.9,false
+tigota:e4f9c1da:20261101T2014,e4f9c1da,tigota,beauty,HOP OUD VANILLA EAU DE PARFUM UNISEX  ML100,2026-11-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:e6334801:20261101T0814,e6334801,tigota,beauty,HOP OUD WHITE EAU DE PARFUM UNISEX ML100,2026-11-01,14.9,19.9,crossed-out price,25.0,19.9,25.1,false,false,,19.9,false
+tigota:f39d315e:20261101T2027,f39d315e,tigota,beauty,Dopo sole viso 50ml,2026-11-01,15.9,19.9,crossed-out price,20.0,19.9,20.1,false,false,,19.9,false
+tigota:f92af5cc:20261101T0820,f92af5cc,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 150,2026-11-01,11.9,12.53,crossed-out price,5.0,12.53,5.0,false,true,2026-10-31,12.53,false
+tigota:fe31d54e:20261101T0814,fe31d54e,tigota,beauty,HOP BLACK OUD EAU DE PARFUM UNISEX ML100,2026-11-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:463172a2:20261130T2040,463172a2,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 110,2026-11-30,11.9,17.9,crossed-out price,34.0,11.9,0.0,true,false,,17.9,true
+tigota:61d60632:20261130T2040,61d60632,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 120,2026-11-30,11.9,17.9,crossed-out price,34.0,11.9,0.0,true,false,,17.9,true
+tigota:68280efa:20261130T2040,68280efa,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 160,2026-11-30,11.9,17.9,crossed-out price,34.0,11.9,0.0,true,false,,17.9,true
+tigota:b90f3725:20261130T2040,b90f3725,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 130,2026-11-30,11.9,17.9,crossed-out price,34.0,11.9,0.0,true,false,,17.9,true
+tigota:d7874836:20261130T2040,d7874836,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 140,2026-11-30,11.9,17.9,crossed-out price,34.0,11.9,0.0,true,false,,17.9,true
+tigota:f92af5cc:20261130T2040,f92af5cc,tigota,beauty,Revlon Fondotinta Stick Glimmer Moisturizer 150,2026-11-30,11.9,17.9,crossed-out price,34.0,11.9,0.0,true,false,,17.9,true
+tigota:004187e0:20261201T0802,004187e0,tigota,beauty,Cavalli Paradiso  Eau De Parfum Donna 50ml,2026-12-01,27.93,39.9,crossed-out price,30.0,39.9,30.0,false,false,,39.9,false
+tigota:021edf39:20261201T0807,021edf39,tigota,beauty,Karl Lagerfeld Bois De Oud Eau De Toilette Uomo 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,24.9,15.9,true,true,2026-11-01,29.9,false
+tigota:02821aeb:20261201T2001,02821aeb,tigota,beauty,FERRAGAMO LIBERA  Eau De Parfum Donna 50ml,2026-12-01,53.13,75.9,crossed-out price,30.0,75.9,30.0,false,false,,75.9,false
+tigota:03fb2067:20261201T0808,03fb2067,tigota,beauty,LAMBORGHINI PRESTIGIO EAU DE TOILETTE UOMO 125ML,2026-12-01,9.9,19.9,crossed-out price,50.0,19.9,50.3,false,false,,19.9,false
+tigota:0793234b:20261201T2011,0793234b,tigota,beauty,Saphir Elite Cherry Paradise Eau De Parfum Unisex 100ml,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:091e3661:20261201T2003,091e3661,tigota,beauty,BOSS Alive Eau de Parfum 30ml,2026-12-01,34.83,49.75,crossed-out price,30.0,49.75,30.0,false,false,,49.75,false
+tigota:09cbe438:20261201T2002,09cbe438,tigota,beauty,Signorina Eau De Parfum 50ml,2026-12-01,53.13,75.9,crossed-out price,30.0,75.9,30.0,false,false,,75.9,false
+tigota:0b507c28:20261201T0824,0b507c28,tigota,beauty,Head &amp; Shoulders Shampoo Antiforfora Cute Secca 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:0ba04668:20261201T0827,0ba04668,tigota,beauty,Head &amp; Shoulders Balsamo Antiforfora Lisci &amp; Setosi 220 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:0d3dce8f:20261201T0802,0d3dce8f,tigota,beauty,Fleur De Pecher Eau De Parfum Donna 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:0d60accc:20261201T0802,0d60accc,tigota,beauty,Fleur de Murier Eau De Parfum Donna 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:0dec365c:20261201T2005,0dec365c,tigota,beauty,Azzaro Pour Homme Eau de Toilette ML100,2026-12-01,48.65,69.5,crossed-out price,30.0,69.5,30.0,false,false,,69.5,false
+tigota:0f2377b7:20261201T2014,0f2377b7,tigota,beauty,Color Riche Rossetto N. 226,2026-12-01,13.9,18.5,crossed-out price,25.0,18.5,24.9,false,false,,18.5,false
+tigota:10d885f6:20261201T2010,10d885f6,tigota,beauty,Ck One Eau De Toilette Unisex 50Ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:151ef379:20261201T2006,151ef379,tigota,beauty,HUGO BOSS BOTTLED EAU DE PARFUM UOMO 100ML,2026-12-01,71.68,102.4,crossed-out price,30.0,102.4,30.0,false,false,,102.4,false
+tigota:159d5352:20261201T2004,159d5352,tigota,beauty,Classique Eau De Toilette Donna 100ml,2026-12-01,86.0,122.85,crossed-out price,30.0,122.85,30.0,false,false,,122.85,false
+tigota:1958eeee:20261201T0824,1958eeee,tigota,beauty,Head &amp; Shoulders Shampoo Antiforfora Supreme Ripara* 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:1c15a1f1:20261201T0825,1c15a1f1,tigota,beauty,Head &amp; Shoulders Antiforfora Shampoo + Balsamo 2In1 Antiprurito 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:1d3e5f6c:20261201T2001,1d3e5f6c,tigota,beauty,Arrogance Pour Elle Eau De Parfum Donna 30ml,2026-12-01,8.12,11.6,crossed-out price,30.0,11.6,30.0,false,false,,11.6,false
+tigota:1d5225e3:20261201T2005,1d5225e3,tigota,beauty,Q by Dolce&amp;Gabbana Eau de Parfum 50 ml,2026-12-01,64.96,92.8,crossed-out price,30.0,69.9,7.1,true,true,2026-12-01,92.8,false
+tigota:1e034271:20261201T0808,1e034271,tigota,beauty,Bois D&apos;Ambre Eau De Toilette Uomo 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:1e4a387b:20261201T2010,1e4a387b,tigota,beauty,Ck One Essence Parfum Unisex 100ml,2026-12-01,41.93,59.9,crossed-out price,30.0,59.9,30.0,false,false,,59.9,false
+tigota:201f9a20:20261201T2003,201f9a20,tigota,beauty,Iceberg Twice Platinum Eau De Toilette Donna 125ml,2026-12-01,16.73,23.9,crossed-out price,30.0,23.9,30.0,false,false,,23.9,false
+tigota:23d74474:20261201T2004,23d74474,tigota,beauty,Guess Amore Venezia Eau De Toilette Donna 100ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:23ec9c69:20261201T0806,23ec9c69,tigota,beauty,CAVALLI UOMO PARFUM ML100,2026-12-01,39.9,59.9,crossed-out price,33.0,59.9,33.4,false,false,,59.9,false
+tigota:254a940c:20261201T0820,254a940c,tigota,beauty,BOURJOIS PALETTE OMBRETTI GOLD GLAMOUR 03,2026-12-01,12.9,16.9,crossed-out price,24.0,16.9,23.7,false,false,,16.9,false
+tigota:26745cb0:20261201T2003,26745cb0,tigota,beauty,Cavalli Paradiso  Eau De Parfum Donna 75ml,2026-12-01,40.25,57.5,crossed-out price,30.0,57.5,30.0,false,false,,57.5,false
+tigota:28c57ed2:20261201T0801,28c57ed2,tigota,beauty,Fleur de Pivoine Eau De Parfum Donna 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:29de4fb0:20261201T0827,29de4fb0,tigota,beauty,Head &amp; Shoulders Balsamo Per Cute E Capelli Supreme Idrata 220 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:2b8f3058:20261201T2004,2b8f3058,tigota,beauty,D&amp;G 3 L&apos;Imperatrice Donna Eau De Toilette 100,2026-12-01,52.43,74.9,crossed-out price,30.0,74.9,30.0,false,false,,74.9,false
+tigota:2d8bdb7c:20261201T0805,2d8bdb7c,tigota,beauty,Vanderbilt Eau De Toilette Donna 100ml,2026-12-01,7.95,12.99,crossed-out price,39.0,12.99,38.8,false,false,,12.99,false
+tigota:2e975ab2:20261201T2006,2e975ab2,tigota,beauty,VERSACE EROS FLAME Eau De Parfum Uomo 30ml,2026-12-01,41.93,59.9,crossed-out price,30.0,59.9,30.0,false,false,,59.9,false
+tigota:3129690f:20261201T2004,3129690f,tigota,beauty,Cool Water Eau De Toilette Donna 50ml,2026-12-01,26.53,37.9,crossed-out price,30.0,37.9,30.0,false,false,,37.9,false
+tigota:35d45c66:20261201T0804,35d45c66,tigota,beauty,Guess Seductive Eau De Toilette Donna 30ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:3cb6fb8f:20261201T2003,3cb6fb8f,tigota,beauty,Arrogance Femme Eau De Toilette 30Ml,2026-12-01,8.39,11.99,crossed-out price,30.0,11.99,30.0,false,false,,11.99,false
+tigota:3e199424:20261201T2008,3e199424,tigota,beauty,Acqua Eau De Toilette Uomo 125ml,2026-12-01,9.9,19.9,crossed-out price,50.0,9.9,0.0,true,true,2026-11-03,19.9,true
+tigota:402f26cc:20261201T0824,402f26cc,tigota,beauty,Head &amp; Shoulders Shampoo Antiforfora Citrus Fresh Per Capelli Grassi 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:40cd91f4:20261201T2002,40cd91f4,tigota,beauty,KARL LAGERFELD FLEAUR D&apos;IRIS EAU DE PARFUM DONNA  ML50,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:4196f876:20261201T2003,4196f876,tigota,beauty,TRUSSARDI DONNA PINK EAU DE TOILETTE 30ML,2026-12-01,27.93,39.9,crossed-out price,30.0,39.9,30.0,false,false,,39.9,false
+tigota:46200003:20261201T2008,46200003,tigota,beauty,Victor Eau De Toilette Uomo 100ml,2026-12-01,12.95,18.5,crossed-out price,30.0,18.5,30.0,false,false,,18.5,false
+tigota:490b8844:20261201T2020,490b8844,tigota,beauty,SERGIO TACCHINI CLASSICO EAU DE TOILETTE ML50,2026-12-01,12.25,17.5,crossed-out price,30.0,17.5,30.0,false,false,,17.5,false
+tigota:4bc26546:20261201T2005,4bc26546,tigota,beauty,Fila F-Identity Eau De Toilette Donna 90Ml,2026-12-01,11.13,15.9,crossed-out price,30.0,15.9,30.0,false,false,,15.9,false
+tigota:4e8a18af:20261201T2008,4e8a18af,tigota,beauty,Iceberg Twice Gold Eau de Toilette uomo 125ml,2026-12-01,16.73,23.9,crossed-out price,30.0,23.9,30.0,false,false,,23.9,false
+tigota:4e9b3778:20261201T2009,4e9b3778,tigota,beauty,Valentino Uomo Eau De Toilette 100ml,2026-12-01,79.03,112.9,crossed-out price,30.0,112.9,30.0,false,false,,112.9,false
+tigota:517e9ebd:20261201T2003,517e9ebd,tigota,beauty,DOLCE &amp; GABBANA DOLCE SHINE EAU DE PARFUM DONNA    ML50,2026-12-01,53.13,75.9,crossed-out price,30.0,75.9,30.0,false,false,,75.9,false
+tigota:5746b48d:20261201T2010,5746b48d,tigota,beauty,HOP PRECIOUS OUD EAU DE PARFUM UNISEX ML100,2026-12-01,20.93,29.9,crossed-out price,30.0,24.9,15.9,true,true,2026-12-01,29.9,false
+tigota:58d72299:20261201T2008,58d72299,tigota,beauty,David Beckham Classic Blue Eau De Toilette Uomo 50ml,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:5faebd14:20261201T0809,5faebd14,tigota,beauty,Be Eau De Toilette Unisex 100ml,2026-12-01,29.9,44.9,crossed-out price,33.0,44.9,33.4,false,false,,44.9,false
+tigota:61f90fb6:20261201T2005,61f90fb6,tigota,beauty,Gocce Eau De Toilette Donna 100ml,2026-12-01,10.49,11.9,crossed-out price,12.0,14.99,30.0,false,false,,11.9,false
+tigota:646e2c0c:20261201T2001,646e2c0c,tigota,beauty,Ysl Black Opium Eau De Parfum Donna 90ml,2026-12-01,101.08,144.4,crossed-out price,30.0,144.4,30.0,false,false,,144.4,false
+tigota:66540425:20261201T2004,66540425,tigota,beauty,D&amp;G 3 L&apos;IMPERATRICE DONNA EAU DE TOILETTE 50ML,2026-12-01,29.9,54.9,crossed-out price,46.0,54.9,45.5,false,false,,54.9,false
+tigota:68122709:20261201T0826,68122709,tigota,beauty,Head &amp; Shoulders Antiforfora Shampoo + Balsamo 2In1 Classic Clean 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:689ae628:20261201T2009,689ae628,tigota,beauty,Ck One Eau De Toilette Unisex 100ml,2026-12-01,29.9,44.9,crossed-out price,33.0,44.9,33.4,false,false,,44.9,false
+tigota:69e208fa:20261201T2006,69e208fa,tigota,beauty,Ck Eternity Aromatic Essence Parfum Uomo 50ml,2026-12-01,39.13,55.9,crossed-out price,30.0,55.9,30.0,false,false,,55.9,false
+tigota:6ba8f740:20261201T2022,6ba8f740,tigota,beauty,MAX FACTOR  CIPRIA CREME PUFF NEW 42 DEEP BEIGE,2026-12-01,9.5,13.99,crossed-out price,32.0,13.99,32.1,false,false,,13.99,false
+tigota:70182e05:20261201T2007,70182e05,tigota,beauty,Arrogance Uomo Anniversary Eau De Parfum 50ml,2026-12-01,16.79,23.99,crossed-out price,30.0,23.99,30.0,false,false,,23.99,false
+tigota:717a09a9:20261201T2002,717a09a9,tigota,beauty,Signorina Unica Eau De Parfum Donna 50ml,2026-12-01,53.13,75.9,crossed-out price,30.0,75.9,30.0,false,false,,75.9,false
+tigota:729b7ad2:20261201T2006,729b7ad2,tigota,beauty,Saphir The Fighter Eau De Parfum Uomo 50ml,2026-12-01,5.53,7.9,crossed-out price,30.0,7.9,30.0,false,false,,7.9,false
+tigota:75317ea9:20261201T2003,75317ea9,tigota,beauty,Vanilla Eau De Toilette Donna 50Ml,2026-12-01,10.43,14.9,crossed-out price,30.0,14.9,30.0,false,false,,14.9,false
+tigota:75edd3a9:20261201T0809,75edd3a9,tigota,beauty,Deep Blue Eau De Toilette Uomo 100ml,2026-12-01,9.9,14.9,crossed-out price,34.0,14.9,33.6,false,false,,14.9,false
+tigota:76047800:20261201T0810,76047800,tigota,beauty,HOP OUD SAFFRON EAU DE PARFUM UNISEX ML100,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:7947703e:20261201T2006,7947703e,tigota,beauty,Saphir Boxes Eau De Parfum Uomo 50ml,2026-12-01,5.53,7.9,crossed-out price,30.0,7.9,30.0,false,false,,7.9,false
+tigota:7aafab8f:20261201T0810,7aafab8f,tigota,beauty,Ck One Eau De Toilette Unisex 200ml,2026-12-01,34.93,49.9,crossed-out price,30.0,49.9,30.0,false,false,,49.9,false
+tigota:7cb78d69:20261201T2007,7cb78d69,tigota,beauty,Police To Be Hyperverse Eau De Toilette Uomo 75ml,2026-12-01,22.33,31.9,crossed-out price,30.0,31.9,30.0,false,false,,31.9,false
+tigota:7d0b0e9d:20261201T2008,7d0b0e9d,tigota,beauty,Versace Dylan Blue Eau De Toilette Uomo 100ml,2026-12-01,61.25,87.5,crossed-out price,30.0,87.5,30.0,false,false,,87.5,false
+tigota:7d552ba2:20261201T2007,7d552ba2,tigota,beauty,Twice Nero Eau De Toilette Uomo 125Ml,2026-12-01,16.73,23.9,crossed-out price,30.0,23.9,30.0,false,false,,23.9,false
+tigota:80d52494:20261201T2005,80d52494,tigota,beauty,Saphir Perfect Woman Eau De Parfum Donna  50ml,2026-12-01,5.53,7.9,crossed-out price,30.0,7.9,30.0,false,false,,7.9,false
+tigota:8294616a:20261201T2007,8294616a,tigota,beauty,Pepe Jeans Bold Eau De Parfum Uomo 100Ml,2026-12-01,27.23,38.9,crossed-out price,30.0,38.9,30.0,false,false,,38.9,false
+tigota:829cd176:20261201T0804,829cd176,tigota,beauty,Ysl Opium Eau De Toilette Donna 50ml,2026-12-01,73.15,104.5,crossed-out price,30.0,104.5,30.0,false,false,,104.5,false
+tigota:82be455f:20261201T2009,82be455f,tigota,beauty,Ck Be Eau De Toilette Unisex 200ml,2026-12-01,34.93,49.9,crossed-out price,30.0,49.9,30.0,false,false,,49.9,false
+tigota:874be829:20261201T2005,874be829,tigota,beauty,Bold Instinct Eau De Parfum Uomo 50ml,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:888f4e88:20261201T2002,888f4e88,tigota,beauty,Police To Be Hyperverse Eau De Parfum Donna 75ml,2026-12-01,22.33,31.9,crossed-out price,30.0,31.9,30.0,false,false,,31.9,false
+tigota:88b4b874:20261201T2002,88b4b874,tigota,beauty,Signorina Misteriosa Eau De Parfum Donna 50ml,2026-12-01,53.13,75.9,crossed-out price,30.0,75.9,30.0,false,false,,75.9,false
+tigota:89e24060:20261201T2009,89e24060,tigota,beauty,CK Everyone Eau De Toilette Unisex 50ml,2026-12-01,30.73,43.9,crossed-out price,30.0,43.9,30.0,false,false,,43.9,false
+tigota:8a37e0c6:20261201T2002,8a37e0c6,tigota,beauty,Lancome Miracle Eau De Parfum Donna 30ml,2026-12-01,53.48,76.4,crossed-out price,30.0,76.4,30.0,false,false,,76.4,false
+tigota:8c9d1ea3:20261201T2008,8c9d1ea3,tigota,beauty,Juventus Eau De Toilette Uomo 100ml,2026-12-01,15.68,22.4,crossed-out price,30.0,22.4,30.0,false,false,,22.4,false
+tigota:8d141723:20261201T0822,8d141723,tigota,beauty,MAX FACTOR  CIPRIA CREME PUFF NEW 13 NOUVEAU BEIG,2026-12-01,9.5,13.99,crossed-out price,32.0,13.99,32.1,false,false,,13.99,false
+tigota:8da77a39:20261201T0802,8da77a39,tigota,beauty,Karl Lagerfeld Fleur De Vanille Eau De Parfum Donna 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:9374e698:20261201T2004,9374e698,tigota,beauty,Classique Eau De Toilette Donna 50ml,2026-12-01,62.23,88.9,crossed-out price,30.0,88.9,30.0,false,false,,88.9,false
+tigota:94e9622b:20261201T0820,94e9622b,tigota,beauty,BOURJOIS PALETTE OMBRETTI GOLD GLAMOUR 01,2026-12-01,12.9,16.9,crossed-out price,24.0,16.9,23.7,false,false,,16.9,false
+tigota:979e5dee:20261201T2001,979e5dee,tigota,beauty,Burani Gaia Eau de Parfum Pour Femme  100 ml,2026-12-01,20.93,29.9,crossed-out price,30.0,24.9,15.9,true,true,2026-12-01,29.9,false
+tigota:a8c924aa:20261201T2009,a8c924aa,tigota,beauty,CK Everyone Eau De Toilette Unisex 100ml,2026-12-01,40.25,57.5,crossed-out price,30.0,57.5,30.0,false,false,,57.5,false
+tigota:a8e4e9fe:20261201T2005,a8e4e9fe,tigota,beauty,Moschino Cheap&amp;Chic Love Eau De Toilette 50ml,2026-12-01,31.43,44.9,crossed-out price,30.0,44.9,30.0,false,false,,44.9,false
+tigota:ab1e5d21:20261201T0826,ab1e5d21,tigota,beauty,Head &amp; Shoulders Shampoo Antiforfora Anticaduta Men Ultra 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:ace8a115:20261201T2012,ace8a115,tigota,beauty,Pepe Jeans For Him Eau De Toilette 50Ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:adec2610:20261201T2004,adec2610,tigota,beauty,Cavalli Just Her New Eau De Toilette 30ml,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:b532ef12:20261201T2009,b532ef12,tigota,beauty,Warrior Eau De Toilette Uomo 30ml,2026-12-01,6.97,9.95,crossed-out price,30.0,9.95,29.9,false,false,,9.95,false
+tigota:b5b18172:20261201T0805,b5b18172,tigota,beauty,Roma eau de toilette donna ml 50,2026-12-01,38.43,54.9,crossed-out price,30.0,54.9,30.0,false,false,,54.9,false
+tigota:b7f336b5:20261201T2009,b7f336b5,tigota,beauty,Tommy Impact Eau De Toilette Uomo 50Ml,2026-12-01,32.83,46.9,crossed-out price,30.0,46.9,30.0,false,false,,46.9,false
+tigota:bcb88f46:20261201T2009,bcb88f46,tigota,beauty,Ck Be Eau De Toilette Unisex 50Ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:bdaa6cd9:20261201T0801,bdaa6cd9,tigota,beauty,Ferragamo Signorina Romantica Eau De Parfum Donna 50ml,2026-12-01,53.13,75.9,crossed-out price,30.0,75.9,30.0,false,false,,75.9,false
+tigota:c2760712:20261201T0824,c2760712,tigota,beauty,Head &amp; Shoulders Shampoo Antiforfora Classic Clean 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:c62fa28a:20261201T2008,c62fa28a,tigota,beauty,INTER EAU DE TOILETTE UOMO 100ML,2026-12-01,15.68,22.4,crossed-out price,30.0,22.4,30.0,false,false,,22.4,false
+tigota:c906eda1:20261201T2006,c906eda1,tigota,beauty,Saphir My Identity Eau De Parfum Uomo 50ml,2026-12-01,5.53,7.9,crossed-out price,30.0,7.9,30.0,false,false,,7.9,false
+tigota:ca125eb1:20261201T2006,ca125eb1,tigota,beauty,Acqua di Giò Eau De Parfum Uomo 50ml,2026-12-01,61.25,87.5,crossed-out price,30.0,87.5,30.0,false,false,,87.5,false
+tigota:cac77ef8:20261201T2008,cac77ef8,tigota,beauty,Ducati 1926 Eau De Toilette Uomo 50Ml,2026-12-01,11.13,15.9,crossed-out price,30.0,15.9,30.0,false,false,,15.9,false
+tigota:ccdb4428:20261201T0806,ccdb4428,tigota,beauty,MINERAL BLACK EAU DE PARFUM UOMO 50ML,2026-12-01,19.9,26.95,crossed-out price,26.0,26.95,26.2,false,false,,26.95,false
+tigota:ccdb4428:20261201T2006,ccdb4428,tigota,beauty,MINERAL BLACK EAU DE PARFUM UOMO 50ML,2026-12-01,18.87,19.9,crossed-out price,5.0,19.9,5.2,false,false,,19.9,false
+tigota:cd65d1b6:20261201T0823,cd65d1b6,tigota,beauty,MAX FACTOR  CIPRIA CREME PUFF NEW 41 MEDIUM BEIGE,2026-12-01,9.5,13.99,crossed-out price,32.0,13.99,32.1,false,false,,13.99,false
+tigota:d0112c19:20261201T2005,d0112c19,tigota,beauty,Olympea Eau De Parfum Donna 30ml,2026-12-01,44.73,63.9,crossed-out price,30.0,63.9,30.0,false,false,,63.9,false
+tigota:d17d23b8:20261201T2004,d17d23b8,tigota,beauty,Bergamotto Eau De Toilette Donna 100ml,2026-12-01,5.57,7.95,crossed-out price,30.0,7.95,29.9,false,false,,7.95,false
+tigota:d1a73dad:20261201T2004,d1a73dad,tigota,beauty,Liu Jo Silkway Eau De Toilette Donna 100Ml,2026-12-01,29.33,41.9,crossed-out price,30.0,41.9,30.0,false,false,,41.9,false
+tigota:d54fdc88:20261201T2009,d54fdc88,tigota,beauty,Joop! Homme Eau De Toilette 125ml,2026-12-01,41.93,59.9,crossed-out price,30.0,59.9,30.0,false,false,,59.9,false
+tigota:d910308b:20261201T2005,d910308b,tigota,beauty,Instinct Eau De Parfum Uomo 50ml,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:d95191ed:20261201T2010,d95191ed,tigota,beauty,CK One Gold Eau De Toilette Unisex 100ml,2026-12-01,29.9,44.9,crossed-out price,33.0,44.9,33.4,false,false,,44.9,false
+tigota:d970b219:20261201T2008,d970b219,tigota,beauty,Ducati Sport Eau De Toilette Uomo 50Ml,2026-12-01,11.13,15.9,crossed-out price,30.0,15.9,30.0,false,false,,15.9,false
+tigota:db867b91:20261201T2021,db867b91,tigota,beauty,TRUSSARDI 1911 EAU DE TOILETTE UOMO ML50,2026-12-01,29.9,59.5,crossed-out price,50.0,59.5,49.7,false,false,,59.5,false
+tigota:dcb6d5d9:20261201T2019,dcb6d5d9,tigota,beauty,Scandal Eau De Parfum Donna 80ml,2026-12-01,90.65,129.5,crossed-out price,30.0,129.5,30.0,false,false,,129.5,false
+tigota:dec7fec6:20261201T0822,dec7fec6,tigota,beauty,MAN ICE Eau De Toilette Uomo 30ml,2026-12-01,27.23,38.9,crossed-out price,30.0,38.9,30.0,false,false,,38.9,false
+tigota:e066e4df:20261201T0807,e066e4df,tigota,beauty,Bois De Cyprès Eau De Toilette Uomo 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:e10fa0f3:20261201T2002,e10fa0f3,tigota,beauty,Lady Million Eau De Parfum Donna 30ml,2026-12-01,45.43,64.9,crossed-out price,30.0,64.9,30.0,false,false,,64.9,false
+tigota:e1e41e77:20261201T2006,e1e41e77,tigota,beauty,YSL Y Eau De Parfum Uomo 60ml,2026-12-01,62.93,89.9,crossed-out price,30.0,89.9,30.0,false,false,,89.9,false
+tigota:e495a6fd:20261201T0820,e495a6fd,tigota,beauty,BOURJOIS PALETTE OMBRETTI GOLD GLAMOUR 02,2026-12-01,12.9,16.9,crossed-out price,24.0,16.9,23.7,false,false,,16.9,false
+tigota:e4f105d1:20261201T2004,e4f105d1,tigota,beauty,ALYSSA ASHLEY WHITE MUSK EAU DE TOILETTE DONNA M50,2026-12-01,9.95,22.9,crossed-out price,57.0,22.9,56.6,false,false,,22.9,false
+tigota:e6334801:20261201T2010,e6334801,tigota,beauty,HOP OUD WHITE EAU DE PARFUM UNISEX ML100,2026-12-01,13.93,19.9,crossed-out price,30.0,14.9,6.5,true,true,2026-12-01,19.9,false
+tigota:e70de234:20261201T0803,e70de234,tigota,beauty,FLEUR DE THE&apos;EAU DE PARFUM DONNA 50ML,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+tigota:eb9fc1ed:20261201T2011,eb9fc1ed,tigota,beauty,SAPHIR ELITE EXPRESSO NOIR EAU DE PARFUM UNISEX 100ML,2026-12-01,13.93,19.9,crossed-out price,30.0,19.9,30.0,false,false,,19.9,false
+tigota:ef0a5061:20261201T0825,ef0a5061,tigota,beauty,Head &amp; Shoulders Shampoo Antiforfora Menthol Fresh 250 Ml,2026-12-01,2.55,3.99,crossed-out price,36.0,3.99,36.1,false,false,,3.99,false
+tigota:f1394de3:20261201T0805,f1394de3,tigota,beauty,Pour Femme Eau De Parfum 50Ml,2026-12-01,29.9,57.5,crossed-out price,48.0,57.5,48.0,false,false,,57.5,false
+tigota:f8bcfab6:20261201T2006,f8bcfab6,tigota,beauty,Saphir Affaire Eau De Parfum Uomo 50ml,2026-12-01,5.53,7.9,crossed-out price,30.0,7.9,30.0,false,false,,7.9,false
+tigota:f9ba62aa:20261201T2007,f9ba62aa,tigota,beauty,Fila F-Identity Eau De Toilette Uomo 90Ml,2026-12-01,11.13,15.9,crossed-out price,30.0,15.9,30.0,false,false,,15.9,false
+tigota:fedbc519:20261201T0807,fedbc519,tigota,beauty,Bois De Yuzu Eau De Toilette Uomo 50ml,2026-12-01,20.93,29.9,crossed-out price,30.0,29.9,30.0,false,false,,29.9,false
+toyscenter:00b2db8f:20261113T0822,00b2db8f,toyscenter,toys,Lego ideas peanuts: la cuccia di snoopy - 21368,2026-11-13,59.99,79.99,list price from -N%,25.0,59.99,0.0,true,true,2026-11-12,59.99,true
+toyscenter:04ab9f3a:20261113T0841,04ab9f3a,toyscenter,toys,Playmobil 72080 elicottero della polizia,2026-11-13,15.19,22.01,list price from -N%,31.0,17.02,10.8,true,true,2026-11-12,15.19,false
+toyscenter:085ef997:20261113T0808,085ef997,toyscenter,toys,Lego harry potter tm castello di hogwarts™: ala est - 76473,2026-11-13,187.49,249.99,list price from -N%,25.0,187.49,0.0,true,false,,187.49,true
+toyscenter:2e5359f3:20261113T0922,2e5359f3,toyscenter,toys,"Lego classic 11024 base grigia, tavola per costruzioni quadrata con 48x48 bottoncini, piattaforma classica per mattoncini",2026-11-13,13.9,14.95,list price from -N%,7.0,11.99,-15.9,true,true,2026-11-12,11.99,true
+toyscenter:6e756a2b:20261113T0816,6e756a2b,toyscenter,toys,Lego ideas 21366 lontre marine,2026-11-13,82.49,109.99,list price from -N%,25.0,82.49,0.0,true,true,2026-11-12,82.49,true
+toyscenter:791bb28e:20261113T0853,791bb28e,toyscenter,toys,Monopoly - i borghi più belli d'italia - edizione veneto,2026-11-13,25.5,35.92,list price from -N%,29.0,21.79,-17.0,true,true,2026-10-23,21.79,true
+toyscenter:c6e55dd9:20261113T0923,c6e55dd9,toyscenter,toys,Sottosopra challenge – gioco sfida divertente per tutta la famiglia,2026-11-13,19.9,30.15,list price from -N%,34.0,23.99,17.0,true,true,2026-11-12,19.9,false
+toyscenter:d4e0b978:20261113T0852,d4e0b978,toyscenter,toys,"Nerf n-series - dardi nerf n1, confezione da 50 dardi, compatibili solo con blaster nerf n series",2026-11-13,6.99,12.94,list price from -N%,46.0,8.79,20.5,true,true,2026-10-23,6.99,false
+toyscenter:d7af5a36:20261113T0823,d7af5a36,toyscenter,toys,Lego botanicals fiori di cosmos - 11514,2026-11-13,11.9,15.06,list price from -N%,21.0,11.9,0.0,true,true,2026-11-12,11.9,true
+toyscenter:2419f385:20261118T2019,2419f385,toyscenter,toys,"Lego icons 10300 macchina del tempo ritorno al futuro, set modellino delorean da costruire, minifigure di doc e marty mcfly",2026-11-18,149.99,199.99,list price from -N%,25.0,149.99,0.0,true,true,2026-10-28,149.99,true
+toyscenter:995aea52:20261118T2005,995aea52,toyscenter,toys,Lego lego ideas mamma ho perso l'aereo - 21330,2026-11-18,224.99,299.99,list price from -N%,25.0,224.99,0.0,true,true,2026-11-12,224.99,true
+toyscenter:b6e3de62:20261118T2038,b6e3de62,toyscenter,toys,"Hasbro marvel, iron man e i suoi fantastici amici, guanto repulsore, giocattolo elettronico per roleplay",2026-11-18,14.99,17.03,list price from -N%,12.0,13.59,-10.3,true,true,2026-11-12,13.59,true
+toyscenter:e1fab7f1:20261118T2011,e1fab7f1,toyscenter,toys,"Lego harry potter 76454 hogwarts: torre scalinata, modulare 10+",2026-11-18,187.49,249.99,list price from -N%,25.0,187.49,0.0,true,true,2026-11-12,187.49,true
+toyscenter:0035cb47:20261119T0900,0035cb47,toyscenter,toys,"Clementoni - memo marvel spidey and his amazing friends, 18304",2026-11-19,9.9,11.0,list price from -N%,10.0,9.9,0.0,true,true,2026-10-23,8.79,true
+toyscenter:02789dd6:20261119T2006,02789dd6,toyscenter,toys,Hot wheels racing formula 1 griglia di partenza,2026-11-19,31.33,36.86,list price from -N%,15.0,29.59,-5.9,true,true,2026-11-12,29.59,true
+toyscenter:036ecfcc:20261119T0819,036ecfcc,toyscenter,toys,Lego speed champions 77239 - porsche 911 gt3 rs con minifigure 9+,2026-11-19,21.59,26.99,list price from -N%,20.0,21.59,0.0,true,true,2026-11-12,21.59,true
+toyscenter:073e8e3f:20261119T0837,073e8e3f,toyscenter,toys,"Hot wheels monster trucks - tiger shark super scalatore rc, veicolo radiocomandato con 3 modalità per gareggiare, scalare e fare acrobazie",2026-11-19,54.9,75.21,list price from -N%,27.0,54.46,-0.8,true,true,2026-10-28,51.74,true
+toyscenter:088fc158:20261119T0812,088fc158,toyscenter,toys,"Lego classic 10698 scatola mattoncini creativi grande per costruire macchina fotografica, vespa e ruspa giocattolo",2026-11-19,37.99,49.99,list price from -N%,24.0,37.49,-1.3,true,true,2026-11-12,,true
+toyscenter:092ce1fb:20261119T0817,092ce1fb,toyscenter,toys,Lego one piece dori contro brogi – giganti di little garden - 75644,2026-11-19,59.99,79.99,list price from -N%,25.0,59.99,0.0,true,true,2026-11-12,59.99,true
+toyscenter:09db9c88:20261119T0901,09db9c88,toyscenter,toys,Clementoni - 16237 - sapientino basic frozen 2,2026-11-19,7.9,10.0,list price from -N%,21.0,7.99,1.1,true,true,2026-10-23,7.9,false
+toyscenter:09fd2228:20261119T0818,09fd2228,toyscenter,toys,Lego city 60479 cellulare della polizia,2026-11-19,13.9,19.86,list price from -N%,30.0,14.9,6.7,true,true,2026-11-12,13.9,false
+toyscenter:0a328b24:20261119T0858,0a328b24,toyscenter,toys,Clementoni - 16940 - sapientino primo inglese,2026-11-19,12.9,15.0,list price from -N%,14.0,11.99,-7.6,true,true,2026-11-13,11.99,true
+toyscenter:0a5c3248:20261119T0814,0a5c3248,toyscenter,toys,Lego friends 42684 – caffè sogni unicorno,2026-11-19,32.9,40.12,list price from -N%,18.0,29.99,-9.7,true,true,2026-11-12,29.99,true
+toyscenter:0a5f55d7:20261119T0916,0a5f55d7,toyscenter,toys,Crazy chic make up studio,2026-11-19,22.5,33.09,list price from -N%,32.0,22.5,0.0,true,true,2026-10-23,22.5,true
+toyscenter:0c689bd5:20261119T0844,0c689bd5,toyscenter,toys,Playmobil 71464 gommone dei pompieri e acquascooter per bambini dai 4 anni,2026-11-19,20.19,30.13,list price from -N%,33.0,23.99,15.8,true,true,2026-10-23,20.19,false
+toyscenter:0d07d2ce:20261119T0916,0d07d2ce,toyscenter,toys,"Lego city 60508 rapina al treno della polizia giocattolo, treno telecomandato con binario",2026-11-19,139.99,199.99,list price from -N%,30.0,149.99,6.7,true,true,2026-11-12,139.99,false
+toyscenter:0d82a562:20261119T0902,0d82a562,toyscenter,toys,"Hasbro marvel, spidey e i suoi fantastici amici, camion dei pompieri rescue-webs, action figure e veicolo",2026-11-19,28.93,43.18,list price from -N%,33.0,32.24,10.3,true,true,2026-10-30,28.93,false
+toyscenter:0ea71c00:20261119T0809,0ea71c00,toyscenter,toys,Lego city 60504 – motoscafo di soccorso guardia costiera,2026-11-19,82.49,109.99,list price from -N%,25.0,82.49,0.0,true,true,2026-11-12,82.49,true
+toyscenter:0ff933b7:20261119T0914,0ff933b7,toyscenter,toys,Lego - 10358 - icons transformers soundwave da collezione,2026-11-19,134.99,179.99,list price from -N%,25.0,134.99,0.0,true,true,2026-11-13,134.99,true
+toyscenter:12ca5dc6:20261119T0850,12ca5dc6,toyscenter,toys,Winning moves - monopoly - i borghi più belli d'italia - lazio,2026-11-19,24.49,36.01,list price from -N%,32.0,24.49,0.0,true,true,2026-11-12,24.49,true
+toyscenter:13e64863:20261119T0832,13e64863,toyscenter,toys,Tablet ridi e impara 12-36 mesi - fisher-price,2026-11-19,19.99,24.99,list price from -N%,20.0,19.99,0.0,true,true,2026-11-12,19.99,true
+toyscenter:1b45caeb:20261119T0903,1b45caeb,toyscenter,toys,"Paw patrol, elicottero di skye – giocattolo elicottero di skye per bambini",2026-11-19,10.42,17.08,list price from -N%,39.0,10.97,5.0,true,true,2026-11-18,10.42,false
+toyscenter:1bdf721a:20261119T0826,1bdf721a,toyscenter,toys,Lego city treno a vapore vintage - 60511,2026-11-19,67.49,89.99,list price from -N%,25.0,67.49,0.0,true,true,2026-11-12,67.49,true
+toyscenter:1ec6813c:20261119T0826,1ec6813c,toyscenter,toys,"Lego architecture 21060 castello di himeji, kit modellismo adulti, collezione monumenti, albero ciliegio in fiore da costruire",2026-11-19,119.99,159.99,list price from -N%,25.0,119.99,0.0,true,true,2026-11-12,119.99,true
+toyscenter:1efdc8eb:20261119T0921,1efdc8eb,toyscenter,toys,Dune - imperium,2026-11-19,44.99,49.99,list price from -N%,10.0,34.99,-28.6,true,true,2026-11-12,34.99,true
+toyscenter:2083a299:20261119T0855,2083a299,toyscenter,toys,"Baby clementoni - il mio primo tablet, educativo parlante",2026-11-19,13.09,21.11,list price from -N%,38.0,16.79,22.0,true,true,2026-10-23,13.09,false
+toyscenter:21c8774d:20261119T0824,21c8774d,toyscenter,toys,Lego editions football lionel messi – celebrazione - 43018,2026-11-19,125.99,179.99,list price from -N%,30.0,134.99,6.7,true,true,2026-11-08,125.99,false
+toyscenter:259f31d6:20261119T2010,259f31d6,toyscenter,toys,Lego star wars tm calendario dell’avvento 2026 - 75456,2026-11-19,33.24,34.99,list price from -N%,5.0,25.88,-28.4,true,true,2026-11-12,25.88,true
+toyscenter:25a2dba7:20261119T0846,25a2dba7,toyscenter,toys,Lego disney princess casa del villaggio e barca - 43282,2026-11-19,15.9,19.88,list price from -N%,20.0,15.99,0.6,true,true,2026-11-12,,false
+toyscenter:26b907c7:20261119T0849,26b907c7,toyscenter,toys,"Hasbro nerf elite 2.0 confezione ricarica 50 dardi elite 2.0 ufficiali, compatibile con tutti i blaster nerf elite",2026-11-19,6.99,13.98,list price from -N%,50.0,11.19,37.5,true,true,2026-11-12,6.99,false
+toyscenter:270a5fc1:20261119T0824,270a5fc1,toyscenter,toys,Lego friends 42695 – rimorchio per cavallo e puledro,2026-11-19,26.99,29.99,list price from -N%,10.0,23.99,-12.5,true,true,2026-11-12,23.99,true
+toyscenter:2d92b8b9:20261119T0820,2d92b8b9,toyscenter,toys,Lego city 60488 – food truck patatine,2026-11-19,17.99,19.99,list price from -N%,10.0,15.99,-12.5,true,true,2026-11-12,15.99,true
+toyscenter:2e385ee3:20261119T0917,2e385ee3,toyscenter,toys,Lego duplo 10474 – veicoli creativi,2026-11-19,15.99,19.99,list price from -N%,20.0,15.99,0.0,true,true,2026-11-12,15.99,true
+toyscenter:33af387f:20261119T2049,33af387f,toyscenter,toys,"Play-doh, negozio di ciambelle – playset",2026-11-19,18.39,22.99,list price from -N%,20.0,18.39,0.0,true,true,2026-10-23,18.39,true
+toyscenter:39ae0406:20261119T0835,39ae0406,toyscenter,toys,Mattel games - uno elite formula 1,2026-11-19,15.53,19.91,list price from -N%,22.0,15.99,2.9,true,true,2026-11-12,15.53,false
+toyscenter:39ddbd54:20261119T0811,39ddbd54,toyscenter,toys,Lego harry potter 76463 – hogwarts infermeria,2026-11-19,74.99,99.99,list price from -N%,25.0,74.99,0.0,true,true,2026-11-12,74.99,true
+toyscenter:3b635cda:20261119T0817,3b635cda,toyscenter,toys,Lego | disney 43300 winnie the pooh,2026-11-19,104.99,149.99,list price from -N%,30.0,112.49,6.7,true,true,2026-11-12,104.99,false
+toyscenter:429a1c68:20261119T0857,429a1c68,toyscenter,toys,Clementoni - 16296 - cucu',2026-11-19,4.55,5.99,list price from -N%,24.0,4.67,2.6,true,true,2026-10-23,4.55,false
+toyscenter:44a4d6de:20261119T0825,44a4d6de,toyscenter,toys,Lego lego city autolavaggio drive-in - 60497,2026-11-19,50.59,54.99,list price from -N%,8.0,41.24,-22.7,true,true,2026-11-12,41.24,true
+toyscenter:49d4dd7f:20261119T0815,49d4dd7f,toyscenter,toys,Lego harry potter tm piante di erbologia di hogwarts™ - 76474,2026-11-19,74.99,99.99,list price from -N%,25.0,74.99,0.0,true,true,2026-11-13,74.99,true
+toyscenter:4a30cd2c:20261119T0844,4a30cd2c,toyscenter,toys,Winning moves - monopoly - i borghi più belli d'italia - calabria,2026-11-19,24.49,36.01,list price from -N%,32.0,28.79,14.9,true,true,2026-11-12,24.49,false
+toyscenter:505ca712:20261119T0810,505ca712,toyscenter,toys,Lego botanicals 11510 rametti di magnolia,2026-11-19,39.9,49.87,list price from -N%,20.0,37.49,-6.4,true,true,2026-11-12,37.49,true
+toyscenter:5b2490af:20261119T0905,5b2490af,toyscenter,toys,"Hasbro star wars, grogu coccolavventura – giocattolo animatronico, peluche interattivo",2026-11-19,44.76,69.94,list price from -N%,36.0,47.12,5.0,true,true,2026-10-30,44.76,false
+toyscenter:5bb35e87:20261119T0831,5bb35e87,toyscenter,toys,Barbie petal pop - rosa rossa,2026-11-19,22.09,29.85,list price from -N%,26.0,23.9,7.6,true,true,2026-10-23,22.09,false
+toyscenter:5c625ecf:20261119T0905,5c625ecf,toyscenter,toys,Lego star wars 75441 – attack cruiser classe venator,2026-11-19,55.99,79.99,list price from -N%,30.0,59.99,6.7,true,true,2026-11-12,55.99,false
+toyscenter:5cd659cc:20261119T0833,5cd659cc,toyscenter,toys,"Fisher-price piramide 5 anelli eco, in materiali vegetali, giocattolo impilabile",2026-11-19,9.03,12.9,list price from -N%,30.0,10.32,12.5,true,true,2026-10-23,9.03,false
+toyscenter:5d1a497c:20261119T0837,5d1a497c,toyscenter,toys,"Hot wheels monster trucks - rhinomite r/c, camion radiocomandato in scala 1:64, pneumatici grip action inclusi",2026-11-19,19.78,29.97,list price from -N%,34.0,20.83,5.0,true,true,2026-11-12,19.78,false
+toyscenter:5da7c7b8:20261119T0853,5da7c7b8,toyscenter,toys,Baby clementoni - think &amp;amp; play - fruit puzzle - 17512,2026-11-19,10.9,13.97,list price from -N%,22.0,9.35,-16.6,true,true,2026-10-23,9.35,true
+toyscenter:626fa32c:20261119T0806,626fa32c,toyscenter,toys,Super mario galaxy - uovo di yoshi basic playset,2026-11-19,34.07,50.1,list price from -N%,32.0,37.49,9.1,true,true,2026-10-28,34.07,false
+toyscenter:6790a0a8:20261119T0850,6790a0a8,toyscenter,toys,"Nerf elite 2.0 - eaglepoint rd-8, blaster con tamburo da 8 dardi, mirino e canna staccabili",2026-11-19,29.85,39.8,list price from -N%,25.0,29.85,0.0,true,true,2026-11-12,29.85,true
+toyscenter:6e4254c9:20261119T0810,6e4254c9,toyscenter,toys,Lego icons 11373 il signore degli anelli: elmo di sauron,2026-11-19,56.24,74.99,list price from -N%,25.0,56.24,0.0,true,true,2026-11-12,56.24,true
+toyscenter:70bbfdb3:20261119T2030,70bbfdb3,toyscenter,toys,"Hot wheels city, pista e playset mega garage del t-rex",2026-11-19,97.49,129.99,list price from -N%,25.0,97.49,0.0,true,true,2026-10-28,97.49,true
+toyscenter:734405a7:20261119T0805,734405a7,toyscenter,toys,Lego technic hypercar koenigsegg sadair's spear - 42232,2026-11-19,337.49,449.99,list price from -N%,25.0,427.0,21.0,true,false,,337.49,false
+toyscenter:754c6583:20261119T0848,754c6583,toyscenter,toys,Monopoly formula 1,2026-11-19,39.0,44.83,list price from -N%,13.0,33.74,-15.6,true,true,2026-11-12,33.74,true
+toyscenter:77fafc51:20261119T0853,77fafc51,toyscenter,toys,"Clementoni puzzle museum collection - munch, ""the scream"" - 1000 pezzi, puzzle adulti",2026-11-19,11.9,14.0,list price from -N%,15.0,11.19,-6.3,true,true,2026-11-12,11.19,true
+toyscenter:79153e9e:20261119T0821,79153e9e,toyscenter,toys,"Lego technic scavatrice a cucchiaia rovescia, giochi per bambini 7+, veicolo con escavatore posteriore, pala e stabilizzatori",2026-11-19,9.49,9.99,list price from -N%,5.0,7.99,-18.8,true,true,2026-11-12,7.99,true
+toyscenter:796541cc:20261119T0834,796541cc,toyscenter,toys,"Fisher-price, lettore musicale canta e impara, giocattolo elettronico ridi impara 6-36 mesi",2026-11-19,11.58,17.03,list price from -N%,32.0,12.72,9.0,true,true,2026-10-23,11.58,false
+toyscenter:7a334181:20261119T0808,7a334181,toyscenter,toys,Lego speed champions ferrari 499p - 77261,2026-11-19,25.19,27.99,list price from -N%,10.0,22.39,-12.5,true,true,2026-11-12,22.39,true
+toyscenter:7d7f09a6:20261119T0848,7d7f09a6,toyscenter,toys,Hasbro beyblade x - lanciabey basic per trottole beyblade x,2026-11-19,7.49,12.91,list price from -N%,42.0,10.39,27.9,true,true,2026-11-12,7.49,false
+toyscenter:7e502fda:20261119T0826,7e502fda,toyscenter,toys,"Lego botanicals 10343 mini-orchidea, fiori finti da costruire, botanical collection per adulti, idea regalo per donna o uomo",2026-11-19,26.99,29.99,list price from -N%,10.0,23.0,-17.3,true,true,2026-10-23,23.0,true
+toyscenter:7fa72d01:20261119T0922,7fa72d01,toyscenter,toys,"Disney princess - ariel bambola snodata, con capi e accessori scintillanti ispirati al film disney, giocattolo per bambini, 3+ anni, hlw10",2026-11-19,10.99,18.02,list price from -N%,39.0,12.85,14.5,true,true,2026-10-23,10.99,false
+toyscenter:8060444e:20261119T0830,8060444e,toyscenter,toys,Mattel games - scrabble in legno,2026-11-19,24.9,33.2,list price from -N%,25.0,26.21,5.0,true,true,2026-11-07,24.9,false
+toyscenter:8ab2c498:20261119T0851,8ab2c498,toyscenter,toys,"Hasbro marvel captain america: steve rogers – action figure con accessorio, da 22,5 cm",2026-11-19,12.99,14.93,list price from -N%,13.0,11.99,-8.3,true,true,2026-11-12,11.99,true
+toyscenter:8b9ff94c:20261119T0901,8b9ff94c,toyscenter,toys,"Disney puzzle blitz – gioco da tavolo per bambini 8+ e famiglie – sfida di velocità, logica e osservazione – 100 sfide, 4 livelli – per 2-4 giocatori",2026-11-19,25.49,34.92,list price from -N%,27.0,24.9,-2.4,true,true,2026-10-23,24.9,true
+toyscenter:8bb06034:20261119T0846,8bb06034,toyscenter,toys,"Hasbro marvel spider-man, spider-man real webs ultimate blaster, blaster spara ragnatele,  giocattolo per giochi d'imitazione, giocattoli di spider-man, per bambini e bambine dai 5 anni in su",2026-11-19,17.21,30.19,list price from -N%,43.0,19.88,13.4,true,true,2026-11-12,17.21,false
+toyscenter:8d31b2ff:20261119T0845,8d31b2ff,toyscenter,toys,"Hasbro beyblade x, dual pack, assortimento di 2 trottole beyblade",2026-11-19,19.9,24.87,list price from -N%,20.0,19.9,0.0,true,true,2026-10-23,19.9,true
+toyscenter:91a788dc:20261119T0919,91a788dc,toyscenter,toys,Mattel games - uno flip gioco di carte per tutta la famiglia,2026-11-19,8.81,12.96,list price from -N%,32.0,10.39,15.2,true,true,2026-11-12,8.81,false
+toyscenter:9e66b01f:20261119T0807,9e66b01f,toyscenter,toys,Lego friends 42689 – casa amicizia heartlake city,2026-11-19,67.49,89.99,list price from -N%,25.0,67.49,0.0,true,true,2026-11-12,67.49,true
+toyscenter:9fee2a49:20261119T0813,9fee2a49,toyscenter,toys,Lego botanicals margherite - 11508,2026-11-19,11.99,14.99,list price from -N%,20.0,11.99,0.0,true,true,2026-11-12,11.99,true
+toyscenter:9ff4abb5:20261119T0818,9ff4abb5,toyscenter,toys,Lego city 60489 – jet vs auto sportiva,2026-11-19,26.99,29.99,list price from -N%,10.0,23.99,-12.5,true,true,2026-11-12,23.99,true
+toyscenter:a03eb115:20261119T0809,a03eb115,toyscenter,toys,"Lego technic 42173 hypercar koenigsegg jesko absolut grigia, modellino di auto da costruire, macchina giocattolo bambini 10+",2026-11-19,45.42,52.81,list price from -N%,14.0,39.74,-14.3,true,true,2026-11-12,39.74,true
+toyscenter:a1f0694b:20261119T0821,a1f0694b,toyscenter,toys,"Lego duplo classic 10460 base verde, piastra giocattolo per mattoncini da 24x24 bottoncini, costruzioni creative per bambini",2026-11-19,10.39,12.99,list price from -N%,20.0,10.39,0.0,true,true,2026-11-12,10.39,true
+toyscenter:a2653d84:20261119T0917,a2653d84,toyscenter,toys,Lego - 21362 - ideas collezione di minerali con cristalli e supporti,2026-11-19,44.99,59.99,list price from -N%,25.0,44.99,0.0,true,true,2026-10-31,44.99,true
+toyscenter:a312e6a1:20261119T0838,a312e6a1,toyscenter,toys,Hot wheels - attacco del mega squalo,2026-11-19,29.46,45.32,list price from -N%,35.0,33.74,12.7,true,true,2026-11-12,29.46,false
+toyscenter:a34fadbe:20261119T0811,a34fadbe,toyscenter,toys,Lego disney princess belle e il castello incantato della bestia - 43289,2026-11-19,31.99,39.99,list price from -N%,20.0,29.99,-6.7,true,true,2026-11-12,29.99,true
+toyscenter:aa01c7fc:20261119T0816,aa01c7fc,toyscenter,toys,"Lego harry potter 76450 book nook hogwarts express: treno, 4 pers. 10+",2026-11-19,69.99,99.99,list price from -N%,30.0,74.99,6.7,true,true,2026-11-01,69.99,false
+toyscenter:ab330afb:20261119T0835,ab330afb,toyscenter,toys,"Uno minecraft, l'iconico gioco di carte nella versione ispirata la videogioco",2026-11-19,8.81,12.96,list price from -N%,32.0,9.27,5.0,true,true,2026-11-12,8.81,false
+toyscenter:ab9acdfa:20261119T0847,ab9acdfa,toyscenter,toys,"Peppa pig - peppa's muddy puddles party, bambola di peppa interattiva",2026-11-19,31.99,39.99,list price from -N%,20.0,29.99,-6.7,true,true,2026-11-06,29.99,true
+toyscenter:ac3ae93a:20261119T0919,ac3ae93a,toyscenter,toys,Dc universe batmobile,2026-11-19,42.5,47.75,list price from -N%,11.0,35.99,-18.1,true,true,2026-11-12,35.99,true
+toyscenter:ad1ee86e:20261119T0820,ad1ee86e,toyscenter,toys,Lego botanicals funghi del bosco - 11505,2026-11-19,59.99,79.99,list price from -N%,25.0,59.99,0.0,true,true,2026-11-12,59.99,true
+toyscenter:add0af97:20261119T0814,add0af97,toyscenter,toys,Lego speed champions auto da corsa lego® f1 academy™ - 77258,2026-11-19,25.19,27.99,list price from -N%,10.0,22.39,-12.5,true,true,2026-11-12,22.39,true
+toyscenter:b383bf75:20261119T0903,b383bf75,toyscenter,toys,"Paw patrol: the dino movie, skye dino rescue jet con ali ripiegabili e tenaglia funzionante, giocattoli per bambini e bambine dai 3 anni in su",2026-11-19,14.89,21.9,list price from -N%,32.0,15.36,3.1,true,true,2026-11-12,14.89,false
+toyscenter:b4765f49:20261119T0902,b4765f49,toyscenter,toys,"Clementoni - memo disney princess - gioco educativo, 18302",2026-11-19,9.9,11.0,list price from -N%,10.0,8.79,-12.6,true,true,2026-11-12,8.79,true
+toyscenter:b48724ec:20261119T0813,b48724ec,toyscenter,toys,Lego harry potter 76466 pietra filosofale – edizione del collezionista,2026-11-19,119.99,159.99,list price from -N%,25.0,119.99,0.0,true,true,2026-11-18,119.99,true
+toyscenter:b67cd1ad:20261119T0843,b67cd1ad,toyscenter,toys,Playmobil 72114 drago nero,2026-11-19,30.44,34.99,list price from -N%,13.0,26.24,-16.0,true,true,2026-10-23,26.24,true
+toyscenter:b731ae14:20261119T0849,b731ae14,toyscenter,toys,"Monopoly pokémon edition – gioco da tavolo per 2-4 giocatori, dai 8 anni in su. perfetto per bambini e fan dei pokémon - 45 min",2026-11-19,22.31,32.81,list price from -N%,32.0,23.49,5.0,true,true,2026-10-23,22.31,false
+toyscenter:b933f54f:20261119T0807,b933f54f,toyscenter,toys,Lego minecraft stazione di ghast - 21597,2026-11-19,74.99,99.99,list price from -N%,25.0,74.99,0.0,true,true,2026-11-12,74.99,true
+toyscenter:b983c332:20261119T0816,b983c332,toyscenter,toys,Lego minecraft 21585 – fattoria galline,2026-11-19,17.99,19.99,list price from -N%,10.0,15.99,-12.5,true,true,2026-11-12,15.99,true
+toyscenter:b9bb6671:20261119T0923,b9bb6671,toyscenter,toys,Sweet takes - gioco da tavolo divertente per feste - hasbro,2026-11-19,6.88,12.07,list price from -N%,43.0,7.25,5.1,true,true,2026-10-23,6.88,false
+toyscenter:c7242ea6:20261119T0904,c7242ea6,toyscenter,toys,Dixit disney,2026-11-19,22.99,35.92,list price from -N%,36.0,28.79,20.1,true,true,2026-11-12,22.99,false
+toyscenter:c8469bde:20261119T0824,c8469bde,toyscenter,toys,"Lego technic 42200 pull-back thunderroarus, monster truck giocattolo da costruire, giochi bambini 7+, regalo fan monster jam",2026-11-19,25.75,27.99,list price from -N%,8.0,22.39,-15.0,true,true,2026-11-12,22.39,true
+toyscenter:cde5be0c:20261119T0908,cde5be0c,toyscenter,toys,Monopattino evolutivo 2 in 1 - move&amp;amp;grow - chicco,2026-11-19,38.43,54.9,list price from -N%,30.0,41.24,6.8,true,true,2026-11-12,38.43,false
+toyscenter:ce61ba8a:20261119T0926,ce61ba8a,toyscenter,toys,Lego minecraft 21584 – viaggio nel portale del nether e dell'end,2026-11-19,14.24,14.99,list price from -N%,5.0,11.99,-18.8,true,true,2026-11-12,11.99,true
+toyscenter:d39c90e5:20261119T0815,d39c90e5,toyscenter,toys,Lego fortnite consegna di rifornimenti - 77080,2026-11-19,32.9,40.12,list price from -N%,18.0,29.99,-9.7,true,true,2026-11-12,29.99,true
+toyscenter:d3c6d5bb:20261119T0818,d3c6d5bb,toyscenter,toys,Playmobil 72133 tre cavalli da collezione,2026-11-19,19.03,20.03,list price from -N%,5.0,15.99,-19.0,true,true,2026-11-12,15.99,true
+toyscenter:d703d11b:20261119T0822,d703d11b,toyscenter,toys,"Lego creator 3 in 1 31163 gatto giocoso giocattolo, si trasforma in piccione o in cane - animali da costruire per bambini 8+",2026-11-19,23.74,24.99,list price from -N%,5.0,19.99,-18.8,true,true,2026-11-12,19.99,true
+toyscenter:da9c8c62:20261119T0811,da9c8c62,toyscenter,toys,Lego lego friends cabina glamping nella natura - 42682,2026-11-19,22.74,24.99,list price from -N%,9.0,24.99,9.0,false,false,,19.99,false
+toyscenter:dad898fe:20261119T0833,dad898fe,toyscenter,toys,"Uno versione harry potter, gioco di carte",2026-11-19,8.99,13.03,list price from -N%,31.0,9.27,3.0,true,true,2026-10-23,8.99,false
+toyscenter:db0bebf5:20261119T0827,db0bebf5,toyscenter,toys,Hot wheels - loop autolavaggio,2026-11-19,48.99,49.99,list price from -N%,2.0,37.49,-30.7,true,true,2026-10-28,37.49,true
+toyscenter:db317c60:20261119T0806,db317c60,toyscenter,toys,"Hasbro star wars the black series, il mandaloriano e grogu",2026-11-19,39.71,47.84,list price from -N%,17.0,35.99,-10.3,true,true,2026-10-28,35.99,true
+toyscenter:dd590a2c:20261119T0914,dd590a2c,toyscenter,toys,Clementoni - crazy chic bracciali multicolor,2026-11-19,14.9,16.93,list price from -N%,12.0,11.69,-27.5,true,true,2026-10-23,11.69,true
+toyscenter:e02a6ce9:20261119T0851,e02a6ce9,toyscenter,toys,Monopoly - i borghi più belli d'italia - edizione piemonte e valle d'aosta,2026-11-19,22.32,36.0,list price from -N%,38.0,24.49,8.9,true,true,2026-11-12,22.32,false
+toyscenter:e4d3376b:20261119T0906,e4d3376b,toyscenter,toys,Disney darlings - bambola feature ispirata a stitch,2026-11-19,32.52,50.03,list price from -N%,35.0,37.49,13.3,true,true,2026-11-12,32.52,false
+toyscenter:e5216295:20261119T0915,e5216295,toyscenter,toys,Auto da corsa,2026-11-19,8.9,10.0,list price from -N%,11.0,7.99,-11.4,true,true,2026-11-18,7.99,true
+toyscenter:e652af67:20261119T0819,e652af67,toyscenter,toys,"Lego harry potter 76424 ford anglia volante, modellino di macchina giocattolo da costruire, giochi bambini 7+ con minifigure",2026-11-19,11.9,15.06,list price from -N%,21.0,11.99,0.8,true,true,2026-11-18,11.9,false
+toyscenter:e6f8e09a:20261119T0829,e6f8e09a,toyscenter,toys,"​​mattel brick shop hot wheels - '15 audi r8 lms serie elite, set da costruire con 820 pezzi, dettagli realistici e adesivi per personalizzare l'auto",2026-11-19,34.93,49.9,list price from -N%,30.0,37.49,6.8,true,true,2026-10-28,34.93,false
+toyscenter:ed51cdfb:20261119T0926,ed51cdfb,toyscenter,toys,"Duracell - nuovo plus 100 d, batterie torcia alcaline, confezione da 2",2026-11-19,4.64,5.8,list price from -N%,20.0,4.64,0.0,true,true,2026-11-12,4.64,true
+toyscenter:f32c0d5e:20261119T0856,f32c0d5e,toyscenter,toys,Baby clementoni - tumbling car,2026-11-19,24.43,34.9,list price from -N%,30.0,24.9,1.9,true,true,2026-10-23,24.43,false
+toyscenter:f3d4159f:20261119T0915,f3d4159f,toyscenter,toys,Lego super heroes personaggio di spider-man - 76346,2026-11-19,74.99,99.99,list price from -N%,25.0,74.99,0.0,true,true,2026-11-12,74.99,true
+toyscenter:f40e7d6e:20261119T0812,f40e7d6e,toyscenter,toys,Lego technic auto mitsubishi eclipse fast and furious - 42229,2026-11-19,48.74,64.99,list price from -N%,25.0,48.74,0.0,true,true,2026-10-28,48.74,true
+toyscenter:ff469ac3:20261119T0840,ff469ac3,toyscenter,toys,Playmobil action heroes 71729 - auto della polizia per bambini dai 4 anni,2026-11-19,27.21,43.19,list price from -N%,37.0,29.99,9.3,true,true,2026-11-18,27.21,false
+toyscenter:6bac8545:20261120T0908,6bac8545,toyscenter,toys,"Hasbro marvel legend series, maschera premium di wolverine",2026-11-20,86.08,124.75,list price from -N%,31.0,93.74,8.2,true,true,2026-11-12,86.08,false
+toyscenter:827956f4:20261120T0909,827956f4,toyscenter,toys,"Disney frozen - elsa e nook, set con bambola con abito azzurro e creatura acquatica a forma di cavallo, ispirati al film disney frozen 2, 3+ anni, hlw58",2026-11-20,35.42,52.87,list price from -N%,33.0,37.28,5.0,true,true,2026-11-12,35.42,false
+toyscenter:9b0af2e2:20261120T0826,9b0af2e2,toyscenter,toys,Lego duplo 10473 autopompa con manichetta e pompiere,2026-11-20,28.49,29.99,list price from -N%,5.0,23.99,-18.8,true,true,2026-11-15,23.99,true
+toyscenter:a6fcd1a1:20261120T0835,a6fcd1a1,toyscenter,toys,Barbie playset pizza shop,2026-11-20,27.65,40.07,list price from -N%,31.0,29.9,7.5,true,true,2026-11-12,27.65,false
+toyscenter:c2863c1f:20261120T2020,c2863c1f,toyscenter,toys,"Lego minecraft 21268 la casa del maialino, gioco di ruolo bambini 7+ con personaggi, animali giocattolo e fattoria da costruire",2026-11-20,17.49,20.1,list price from -N%,13.0,15.99,-9.4,true,true,2026-11-12,15.99,true
+toyscenter:d832b88b:20261120T0815,d832b88b,toyscenter,toys,Lego super heroes spider-man: inseguimento del trasportatore di detenuti - 76349,2026-11-20,44.99,49.99,list price from -N%,10.0,39.99,-12.5,true,true,2026-11-12,37.49,true
+toyscenter:dcc17d6f:20261120T0834,dcc17d6f,toyscenter,toys,Barbie deluxe style playset armadio,2026-11-20,44.99,59.99,list price from -N%,25.0,44.99,0.0,true,true,2026-11-12,44.99,true
+toyscenter:e781667c:20261120T0904,e781667c,toyscenter,toys,"Mattel disney pixar toy story 5 - woody ""ciao, amico!""",2026-11-20,24.9,27.98,list price from -N%,11.0,18.2,-36.8,true,true,2026-10-23,18.2,true
+toyscenter:0626ed33:20261121T2107,0626ed33,toyscenter,toys,"Ravensburger - puzzle pokémon, 300 pezzi xxl, età raccomandata 9+ anni",2026-11-21,9.8,11.95,list price from -N%,18.0,8.9,-10.1,true,true,2026-11-12,8.9,true
+toyscenter:33af387f:20261121T0850,33af387f,toyscenter,toys,"Play-doh, negozio di ciambelle – playset",2026-11-21,15.0,23.08,list price from -N%,35.0,18.39,18.4,true,true,2026-10-23,15.0,false
+toyscenter:4700cda3:20261121T2114,4700cda3,toyscenter,toys,"Tenda da campeggio 5 posti con 2 camere impermeabile con baldacchino, 590x245x193 cm, grigio",2026-11-21,134.99,179.99,list price from -N%,25.0,134.99,0.0,true,true,2026-10-28,134.99,true
+toyscenter:517b1395:20261121T2037,517b1395,toyscenter,toys,Barbie signature - capodanno lunare 2026,2026-11-21,58.49,77.99,list price from -N%,25.0,58.49,0.0,true,true,2026-10-28,58.49,true
+toyscenter:5dd084d0:20261121T0847,5dd084d0,toyscenter,toys,"Hasbro star wars the black series, darth vader (fine del duello) – action figure collezionabile da 15 cm, ispirata alla serie obi-wan kenobi",2026-11-21,30.63,34.81,list price from -N%,12.0,27.99,-9.4,true,true,2026-11-12,27.99,true
+toyscenter:8dad033d:20261121T2023,8dad033d,toyscenter,toys,Lego® ideas - 21356  - battello a vapore fluviale,2026-11-21,247.49,329.99,list price from -N%,25.0,247.49,0.0,true,true,2026-10-28,247.49,true
+toyscenter:1005508f:20261122T0830,1005508f,toyscenter,toys,Hot wheels stunt tracks scontri nell'ipersfera,2026-11-22,35.99,59.98,list price from -N%,40.0,44.99,20.0,true,true,2026-10-28,35.99,false
+toyscenter:21f3a6ac:20261122T0805,21f3a6ac,toyscenter,toys,Barbie cd player,2026-11-22,74.99,99.99,list price from -N%,25.0,74.99,0.0,true,true,2026-10-28,74.99,true
+toyscenter:2692330a:20261122T0855,2692330a,toyscenter,toys,"Ravensburger - puzzleball 3d k-pop demon hunters, 72 pezzi, puzzle 3d a sfera per bambini, 6 anni+",2026-11-22,11.99,15.99,list price from -N%,25.0,12.79,6.3,true,true,2026-11-12,,false
+toyscenter:359c243a:20261122T0900,359c243a,toyscenter,toys,Ravensburger 3d puzzle ball disney stitch - 72 pezzi - puzzle originale 6+,2026-11-22,10.39,15.98,list price from -N%,35.0,11.05,6.0,true,true,2026-11-12,,false
+toyscenter:380c9937:20261122T0922,380c9937,toyscenter,toys,"Moto elettrica per bambini con licenza ufficiale vespa batteria 6v, fari e clacson, per bimbi da 18-36 mesi, verde, 66.5x38x52cm",2026-11-22,59.99,79.99,list price from -N%,25.0,59.99,0.0,true,true,2026-10-28,59.99,true
+toyscenter:3f86932f:20261122T0858,3f86932f,toyscenter,toys,"Ravensburger gravitrax trax, gioco innovativo ed educativo stem, 8+ anni, accessorio",2026-11-22,13.99,19.99,list price from -N%,30.0,15.99,12.5,true,true,2026-11-12,,false
+toyscenter:445cf275:20261122T0918,445cf275,toyscenter,toys,"Trattore elettrico per bambini 3-6 anni con rimorchio rimovibile, batteria 12v e telecomando, rosso",2026-11-22,131.99,175.99,list price from -N%,25.0,131.99,0.0,true,true,2026-10-28,131.99,true
+toyscenter:4700cda3:20261122T2102,4700cda3,toyscenter,toys,"Tenda da campeggio 5 posti con 2 camere impermeabile con baldacchino, 590x245x193 cm, grigio",2026-11-22,134.99,179.99,list price from -N%,25.0,134.99,0.0,true,true,2026-10-28,134.99,true
+toyscenter:4f8ecbd4:20261122T0832,4f8ecbd4,toyscenter,toys,Mattel disney pixar toy story 5 - buzz lightyear lanciadischi,2026-11-22,29.99,49.98,list price from -N%,40.0,37.49,20.0,true,true,2026-10-28,29.99,false
+toyscenter:565439d1:20261122T0924,565439d1,toyscenter,toys,Carrozzina frozen,2026-11-22,44.99,59.99,list price from -N%,25.0,41.99,-7.1,true,true,2026-11-12,41.99,true
+toyscenter:5ee263a7:20261122T0922,5ee263a7,toyscenter,toys,Puzzle 500 pezzi primavera a parigi - puzzle ravensburger per adulti,2026-11-22,7.29,11.05,list price from -N%,34.0,8.79,17.1,true,true,2026-11-12,,false
+toyscenter:7cbf3bf5:20261122T0925,7cbf3bf5,toyscenter,toys,Bambola eleanor 45 cm,2026-11-22,56.24,74.99,list price from -N%,25.0,52.49,-7.1,true,true,2026-11-12,52.49,true
+toyscenter:7d9379fc:20261122T0917,7d9379fc,toyscenter,toys,Auto radiocomandata lamborghini aventador scala 1:10 con luci e 2.4ghz - motor &amp;amp; co,2026-11-22,52.49,69.99,list price from -N%,25.0,52.49,0.0,true,true,2026-10-28,52.49,true
+toyscenter:847288f6:20261122T0812,847288f6,toyscenter,toys,Lego jurassic world jurassic park jeep® wrangler - 77984,2026-11-22,149.99,199.99,list price from -N%,25.0,149.99,0.0,true,true,2026-10-28,149.99,true
+toyscenter:97663f63:20261122T0920,97663f63,toyscenter,toys,Table 2 in 1 82cm,2026-11-22,59.99,79.99,list price from -N%,25.0,59.99,0.0,true,true,2026-10-28,59.99,true
+toyscenter:9f6fa6ab:20261122T0809,9f6fa6ab,toyscenter,toys,Lego icons 10357 shelby cobra 427 s/c,2026-11-22,112.49,149.99,list price from -N%,25.0,112.49,0.0,true,true,2026-10-28,112.49,true
+toyscenter:a9bdd10f:20261122T0911,a9bdd10f,toyscenter,toys,"Macchina elettrica per bambini licenza mercedes slc 300 con telecomando, in pp e metallo, 107x62.5x44 cm, bianco",2026-11-22,128.99,171.99,list price from -N%,25.0,128.99,0.0,true,true,2026-10-28,128.99,true
+toyscenter:b6dc0287:20261122T0811,b6dc0287,toyscenter,toys,"Lego icons 10350 edificio tudor, modellino di casa in miniatura, collezione modular building, regalo per adulti, uomo o donna",2026-11-22,172.49,229.99,list price from -N%,25.0,229.99,25.0,false,false,,172.49,false
+toyscenter:c098d140:20261122T0929,c098d140,toyscenter,toys,Zaino asilo grande amico gufo,2026-11-22,44.99,59.99,list price from -N%,25.0,44.99,0.0,true,true,2026-10-28,44.99,true
+toyscenter:cb69b834:20261122T0912,cb69b834,toyscenter,toys,"Monster high mercoledì - enid sinclair, bambola da collezione in abito rosa con accessori premium",2026-11-22,44.99,59.99,list price from -N%,25.0,44.99,0.0,true,true,2026-10-28,44.99,true
+toyscenter:cd0ab0f5:20261122T0926,cd0ab0f5,toyscenter,toys,"Cupola per arrampicata bambini 3-8 anni, struttura in metallo per 4 bimbi, ø183x90cm, multicolore",2026-11-22,61.49,81.99,list price from -N%,25.0,61.49,0.0,true,true,2026-10-28,61.49,true
+toyscenter:d341a17d:20261122T0856,d341a17d,toyscenter,toys,"Ravensburger creart per bambini, kit per dipingere con i numeri, 7+, serie e, cani retriever",2026-11-22,7.35,10.97,list price from -N%,33.0,7.47,1.6,true,true,2026-11-12,,false
+toyscenter:d441fc34:20261122T0859,d441fc34,toyscenter,toys,Puzzle da 1000 pezzi stitch  challenge- ravensburger,2026-11-22,11.39,14.99,list price from -N%,24.0,11.99,5.0,true,true,2026-11-12,,false
+toyscenter:dff707c4:20261122T0920,dff707c4,toyscenter,toys,"Cavallo a dondolo per bambini 18-36 mesi con suoni, base in legno e cintura di sicurezza, marrone",2026-11-22,59.99,79.99,list price from -N%,25.0,59.99,0.0,true,true,2026-10-28,59.98,true
+toyscenter:e31205d6:20261122T0927,e31205d6,toyscenter,toys,"Ravensburger - creart serie d: gattini, kit per dipingere con i numeri, contiene una tavola prestampata, pennello, colori e accessori, gioco creativo per bambini 7+ anni",2026-11-22,11.99,14.99,list price from -N%,20.0,11.99,0.0,true,true,2026-11-08,,true
+toyscenter:f1aa366b:20261122T0819,f1aa366b,toyscenter,toys,"Lego  icons 10337 lamborghini countach 5000 quattrovalvole, modellino di auto per adulti, regalo uomo o donna da collezione",2026-11-22,134.99,179.99,list price from -N%,25.0,134.99,0.0,true,true,2026-10-28,134.99,true
+toyscenter:0a5f55d7:20261201T2108,0a5f55d7,toyscenter,toys,Crazy chic make up studio,2026-12-01,22.5,33.09,list price from -N%,32.0,22.5,0.0,true,true,2026-11-12,22.5,true
+toyscenter:2083a299:20261201T2047,2083a299,toyscenter,toys,"Baby clementoni - il mio primo tablet, educativo parlante",2026-12-01,19.0,20.88,list price from -N%,9.0,13.09,-45.1,true,true,2026-11-22,13.09,true
+toyscenter:2419f385:20261201T2020,2419f385,toyscenter,toys,"Lego icons 10300 macchina del tempo ritorno al futuro, set modellino delorean da costruire, minifigure di doc e marty mcfly",2026-12-01,175.2,199.09,list price from -N%,12.0,149.99,-16.8,true,true,2026-12-01,149.99,true
+toyscenter:445cf275:20261201T2107,445cf275,toyscenter,toys,"Trattore elettrico per bambini 3-6 anni con rimorchio rimovibile, batteria 12v e telecomando, rosso",2026-12-01,131.99,175.99,list price from -N%,25.0,131.99,0.0,true,true,2026-12-01,,true
+toyscenter:827956f4:20261201T2059,827956f4,toyscenter,toys,"Disney frozen - elsa e nook, set con bambola con abito azzurro e creatura acquatica a forma di cavallo, ispirati al film disney frozen 2, 3+ anni, hlw58",2026-12-01,35.42,52.87,list price from -N%,33.0,35.42,0.0,true,true,2026-11-22,35.42,true
+toyscenter:8d31b2ff:20261201T2040,8d31b2ff,toyscenter,toys,"Hasbro beyblade x, dual pack, assortimento di 2 trottole beyblade",2026-12-01,19.9,24.87,list price from -N%,20.0,19.9,0.0,true,true,2026-11-12,19.9,true
+toyscenter:91a17dc6:20261201T2051,91a17dc6,toyscenter,toys,"Ravensburger - 3d puzzle personaggi pokémon, 72 pezzi, 6+ anni",2026-12-01,10.39,15.98,list price from -N%,35.0,10.39,0.0,true,true,2026-11-12,10.39,true
+toyscenter:a03eb115:20261201T2008,a03eb115,toyscenter,toys,"Lego technic 42173 hypercar koenigsegg jesko absolut grigia, modellino di auto da costruire, macchina giocattolo bambini 10+",2026-12-01,47.5,52.78,list price from -N%,10.0,42.39,-12.1,true,true,2026-11-12,42.39,true
+toyscenter:aa01c7fc:20261201T2014,aa01c7fc,toyscenter,toys,"Lego harry potter 76450 book nook hogwarts express: treno, 4 pers. 10+",2026-12-01,84.9,99.88,list price from -N%,15.0,69.99,-21.3,true,true,2026-11-12,69.99,true
+toyscenter:b9bb6671:20261201T2113,b9bb6671,toyscenter,toys,Sweet takes - gioco da tavolo divertente per feste - hasbro,2026-12-01,10.0,12.05,list price from -N%,17.0,6.88,-45.3,true,true,2026-11-22,6.88,true
+toyscenter:cd93333d:20261201T2053,cd93333d,toyscenter,toys,Lego pokémon 72151 eevee,2026-12-01,41.99,59.99,list price from -N%,30.0,44.99,6.7,true,true,2026-11-12,44.99,false
+toyscenter:d7af5a36:20261201T2019,d7af5a36,toyscenter,toys,Lego botanicals fiori di cosmos - 11514,2026-12-01,11.9,15.06,list price from -N%,21.0,11.9,0.0,true,true,2026-11-12,11.9,true
+toyscenter:d919ed63:20261201T2049,d919ed63,toyscenter,toys,"Ravensburger - 3d puzzle storage box pokémon, 216 pezzi, 8+ anni",2026-12-01,24.85,27.92,list price from -N%,11.0,22.39,-11.0,true,true,2026-11-12,22.39,true
+toyscenter:e6f8e09a:20261201T2024,e6f8e09a,toyscenter,toys,"​​mattel brick shop hot wheels - '15 audi r8 lms serie elite, set da costruire con 820 pezzi, dettagli realistici e adesivi per personalizzare l'auto",2026-12-01,37.99,49.99,list price from -N%,24.0,34.93,-8.8,true,true,2026-11-22,34.93,true
+unieuro:29b4801a:20261119T0803,29b4801a,unieuro,toys,"LEGO Botanicals 11501 Bouquet di Tulipani, 14 Fiori Finti da Costruire per Adulti in 5 Colori, Regalo Fai da Te per Donne",2026-11-19,44.99,49.99,crossed-out price,10.0,49.99,10.0,false,true,2026-10-26,,false
+unieuro:85efde58:20261119T0803,85efde58,unieuro,toys,"LEGO ICONS 11375 Ferrari F2004 e Michael Schumacher, Modello di Auto F1 per Adulti, Regalo per i Fan degli Sport Motoristici",2026-11-19,69.99,79.99,crossed-out price,12.0,79.99,12.5,false,true,2026-10-26,,false
+unieuro:d2a1b3c0:20261119T2019,d2a1b3c0,unieuro,toys,Mediacom Smart KID 8 32 GB Wi-Fi Multicolore,2026-11-19,69.0,69.99,crossed-out price,1.0,69.0,0.0,true,false,,,true
+unieuro:dd17449c:20261119T0812,dd17449c,unieuro,toys,"LEGO ONE PIECE 75639 La Nave Pirata Going Merry, Barca Giocattolo con 5 Minifigure tra cui Luffy, Zoro e Nami per Bambini 10+",2026-11-19,99.99,109.9,crossed-out price,9.0,109.9,9.0,false,true,2026-10-30,,false
+unieuro:f3e60d06:20261119T0802,f3e60d06,unieuro,toys,"LEGO Botanicals 10343 Mini-Orchidea, Fiori Finti da Costruire, Botanical Collection per Adulti, Idea Regalo per Donna o Uomo",2026-11-19,24.99,29.99,crossed-out price,16.0,29.99,16.7,false,false,,,false

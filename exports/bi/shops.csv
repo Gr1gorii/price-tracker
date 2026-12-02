@@ -1,0 +1,7 @@
+shop,shop_name,domain,sector,product_urls,readings,runs,first_day,last_day,pct_readings_with_low30,pct_stock_unknown
+tigota,Tigotà,www.tigota.it,drugstore,349,37829,120,2026-10-02,2026-12-01,30.9,0.0
+lookfantastic,Lookfantastic,www.lookfantastic.it,beauty,298,32739,120,2026-10-02,2026-12-01,0.0,0.0
+unieuro,Unieuro,www.unieuro.it,electronics and appliances,211,22129,107,2026-10-08,2026-12-01,0.0,100.0
+euronics,Euronics,www.euronics.it,electronics and appliances,706,81771,122,2026-10-02,2026-12-01,0.0,0.0
+notino,Notino,www.notino.it,beauty,699,39424,118,2026-10-02,2026-12-01,62.8,0.6
+toyscenter,Toys Center,www.toyscenter.it,toys,357,33712,104,2026-10-02,2026-12-01,41.9,0.0

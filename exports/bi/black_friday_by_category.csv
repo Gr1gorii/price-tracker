@@ -1,0 +1,9 @@
+shop,category,products,pct_cheaper,pct_more_expensive,basket_change_pct
+euronics,appliances,205,11.7,34.1,4.4
+euronics,electronics,202,12.4,30.2,2.4
+euronics,toys,202,1.5,3.0,0.0
+lookfantastic,beauty,243,60.5,3.7,-8.5
+notino,beauty,271,27.3,39.1,2.6
+tigota,beauty,306,0.0,44.4,9.5
+toyscenter,toys,268,1.5,85.8,15.5
+unieuro,toys,206,0.0,16.5,4.2
