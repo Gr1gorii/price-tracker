@@ -27,6 +27,7 @@ bfp = "bfp.cli:app"
 [dependency-groups]
 analysis = [
     "scikit-learn>=1.9.1",
+    "statsmodels>=0.15.0",
 ]
 dbt = [
     "dbt-core>=1.12.7",
