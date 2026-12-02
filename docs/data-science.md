@@ -12,6 +12,8 @@ it would be used. All numbers come from `scripts/ds_models.py` and are stored in
 2. In the same shop and week, were products wearing a discount label cheaper than those without?
 3. Can a label that gives no real saving be detected from what the page shows, without any price
    history? And would such a model work on a shop it has never seen?
+4. How long do labels last, how soon do they come back, and does that explain the empty ones?
+   Answered with survival models in a separate document: [survival analysis](survival-analysis.md).
 
 ## Data
 
@@ -160,6 +162,9 @@ Transfer fails, in two different ways:
   from four shops does not generalise to a fifth.
 * A deployable version would need a small labelled sample from every new shop to recalibrate, and
   retraining every season.
+* With price history, one variable does better than the whole page-only model: a label that
+  follows another label by less than 30 days gave no real saving in 84.7% of cases, against 7.1%
+  otherwise (rule recall 97.7%, accuracy 86.5%). See the [survival analysis](survival-analysis.md).
 
 ## Model card
 
