@@ -84,7 +84,7 @@ for s, g in d.groupby("shop"):
                  "labelled_minus_unlabelled_pts": round(float(diff * 100), 2) if not np.isnan(diff) else None,
                  "diff_ci_pts": [round(float(x * 100), 2) for x in dd] if len(dd) else None}
     daily = g.groupby("local_date").dev.mean()
-    ci = boot_products(g, lambda f: f.groupby("local_date").dev.mean().reindex(daily.index).to_numpy())
+    ci = boot_products(g, lambda f, days=daily.index: f.groupby("local_date").dev.mean().reindex(days).to_numpy())
     event[s] = {"day": [str(x) for x in daily.index], "pct": list(np.round((np.exp(daily.to_numpy()) - 1) * 100, 2)),
                 "lo": list(np.round((np.exp(ci[0]) - 1) * 100, 2)), "hi": list(np.round((np.exp(ci[1]) - 1) * 100, 2))}
     print(s, effect[s])

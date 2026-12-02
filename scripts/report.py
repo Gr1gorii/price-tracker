@@ -370,7 +370,7 @@ save(fig, "fig7_example_product.png")
 fig, ax = plt.subplots(figsize=(10, 2.6))
 order = ["euronics", "lookfantastic", "notino", "tigota", "toyscenter", "unieuro"]
 for r, s in enumerate(order):
-    for k, (d, h, got, scheduled) in enumerate(runs[s]["grid"]):
+    for k, (_day, h, got, scheduled) in enumerate(runs[s]["grid"]):
         if not scheduled:
             continue
         ax.add_patch(plt.Rectangle((k // 2, r * 3 + h), 0.9, 0.9, color=INK if got else RED, lw=0))

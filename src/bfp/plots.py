@@ -156,7 +156,7 @@ def flagged_by_category(eps: pd.DataFrame, out: Path) -> Path:
     share = (stats["sum"] / stats["count"]).to_numpy() if len(stats) else np.array([])
     y = np.arange(len(stats))
     ax.barh(y, share, height=0.3, color=S1, zorder=2)
-    for yi, s, (cat, row) in zip(y, share, stats.iterrows(), strict=False):
+    for yi, s, (_, row) in zip(y, share, stats.iterrows(), strict=True):
         ax.text(s + 0.01, yi, f"{s:.0%}  ({int(row['sum'])}/{int(row['count'])})", va="center", fontsize=9, color=INK_2)
     ax.set_yticks(y, list(stats.index))
     ax.tick_params(axis="y", colors=INK_2, labelsize=10)
