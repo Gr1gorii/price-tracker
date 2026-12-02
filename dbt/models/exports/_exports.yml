@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: bi_shops
+    description: exports/bi/shops.csv
+  - name: bi_products
+    description: exports/bi/products.csv, one row per product with the month-before low and the usual price.
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+  - name: bi_daily_prices
+    description: exports/bi/daily_prices.csv, one row per product and day.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: ["product_id", "day"]
+    columns:
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('bi_products')
+                field: product_id
+  - name: bi_labels
+    description: exports/bi/labels.csv, one row per checked Black Week label.
+  - name: bi_shop_scorecard
+    description: exports/bi/shop_scorecard.csv
+  - name: bi_daily_shop_kpis
+    description: exports/bi/daily_shop_kpis.csv
+  - name: bi_real_deals_by_day
+    description: exports/bi/real_deals_by_day.csv
+  - name: bi_black_friday_by_category
+    description: exports/bi/black_friday_by_category.csv
