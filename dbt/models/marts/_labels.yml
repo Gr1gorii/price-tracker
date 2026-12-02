@@ -1,0 +1,93 @@
+version: 2
+
+models:
+  - name: fct_black_week_labels
+    description: >
+      Discount labels seen from 20 November to 1 December 2026 with at least 25 days of price
+      history before they started. One row per label; the values come from the reading with the
+      largest announced discount, the flags from any reading in the period. This is the table
+      behind the label results of docs/report.md and the training data of the classifier.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: episode_id
+        data_type: varchar
+        constraints: [{type: not_null}]
+        data_tests: [unique]
+      - name: shop
+        data_type: varchar
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_shops')
+                field: shop
+      - name: category
+        data_type: varchar
+      - name: title
+        data_type: varchar
+      - name: url
+        data_type: varchar
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: url
+      - name: start_date
+        data_type: date
+        description: UTC date of the first reading of the label, as in the Python export.
+      - name: price
+        data_type: double
+        data_tests: [not_null, positive]
+      - name: reference_price
+        data_type: double
+        description: Price the shop implies the product cost before.
+      - name: reference_source
+        data_type: varchar
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["crossed-out price", "list price from -N%"]
+      - name: claimed_pct
+        data_type: double
+        description: Announced discount, %.
+        data_tests:
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: true_low30
+        data_type: double
+        description: Lowest purchasable price in the 30 days before the label started.
+        data_tests: [not_null]
+      - name: real_pct
+        data_type: double
+        description: Discount against true_low30, %. Negative when the price is above the 30-day low.
+      - name: reference_above_low30
+        data_type: boolean
+        description: The implied previous price is more than 1% above the 30-day low.
+      - name: price_bump
+        data_type: boolean
+        description: The price rose by 10% or more inside the 30-day window.
+      - name: bump_date
+        data_type: date
+      - name: low30_shown
+        data_type: double
+        description: The page's own 30-day lowest price, if shown.
+      - name: history_days
+        data_type: bigint
+        data_tests:
+          - between:
+              arguments:
+                min_value: 25
+                max_value: 31
+      - name: readings
+        data_type: bigint
+        description: Readings of the label during Black Week.
+      - name: displayed_low30_above_true
+        data_type: boolean
+      - name: self_reported_low30_below_price
+        data_type: boolean
+      - name: no_real_saving
+        data_type: boolean
+        description: Real discount of 0.5% or less; the target of the classifier.
