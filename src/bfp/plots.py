@@ -149,7 +149,8 @@ def flagged_by_category(eps: pd.DataFrame, out: Path) -> Path:
     stats = stats[stats["count"] > 0]
     fig, ax = plt.subplots(figsize=(8, 4.2), dpi=150)
     _style(ax, "Share of flagged discounts by category",
-           "discount episodes with ≥ 25 days of history · any flag: reference above 30-day low, price bump ≥ 10 %,\n'30-day lowest' shown above what we observed, or shown below the discounted price")
+           "discount episodes with ≥ 25 days of history; any flag: reference above 30-day low, price bump ≥ 10 %,\n"
+           "'30-day lowest' shown above what we observed, or shown below the discounted price")
     ax.grid(False)
     ax.grid(True, axis="x", color=GRID, linewidth=1)
     ax.spines["bottom"].set_visible(False)

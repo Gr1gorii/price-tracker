@@ -108,7 +108,8 @@ async def run_shop(
         if out.crawl_delay and out.crawl_delay > limiter.interval:
             limiter.interval = out.crawl_delay
             if out.crawl_delay > st.max_crawl_delay_s:
-                log.warning("%s: robots.txt Crawl-delay %.0fs (> %.0fs) — run will be slow", shop.name, out.crawl_delay, st.max_crawl_delay_s)
+                log.warning("%s: robots.txt Crawl-delay %.0fs (> %.0fs); run will be slow",
+                            shop.name, out.crawl_delay, st.max_crawl_delay_s)
         out.interval_s = limiter.interval
 
         if main_robots.status == "blocked":

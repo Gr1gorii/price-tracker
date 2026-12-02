@@ -41,7 +41,8 @@ def shop_table(con, run_ids: list[str] | None = None) -> list[dict]:
     ).fetchall()
     shops: dict[str, dict] = {}
     for shop, status, n, wp, wr, wl, wd, methods in rows:
-        s = shops.setdefault(shop, {"shop": shop, "counts": {}, "with_prev": 0, "with_rrp": 0, "with_low30": 0, "with_pct": 0, "methods": set()})
+        s = shops.setdefault(shop, {"shop": shop, "counts": {}, "with_prev": 0, "with_rrp": 0, "with_low30": 0,
+                                    "with_pct": 0, "methods": set()})
         s["counts"][status] = n
         s["with_prev"] += wp
         s["with_rrp"] += wr
@@ -60,7 +61,8 @@ def shop_table(con, run_ids: list[str] | None = None) -> list[dict]:
 
 
 def render_markdown(table: list[dict], title: str) -> str:
-    head = "| shop | total | ok | success | " + " | ".join(FAIL_COLS) + " | robots_disallowed | prev shown | RRP shown | low30 shown | % shown | methods |"
+    head = ("| shop | total | ok | success | " + " | ".join(FAIL_COLS)
+            + " | robots_disallowed | prev shown | RRP shown | low30 shown | % shown | methods |")
     sep = "|" + "---|" * (head.count("|") - 1)
     lines = [f"### {title}", "", head, sep]
     for s in table:
@@ -69,7 +71,8 @@ def render_markdown(table: list[dict], title: str) -> str:
         lines.append(
             f"| {s['shop']} | {s['total']} | {s['ok']} | {rate} | "
             + " | ".join(str(c.get(k, 0)) for k in FAIL_COLS)
-            + f" | {c.get('robots_disallowed', 0)} | {s['with_prev']} | {s['with_rrp']} | {s['with_low30']} | {s['with_pct']} | {s['methods']} |"
+            + f" | {c.get('robots_disallowed', 0)} | {s['with_prev']} | {s['with_rrp']}"
+            + f" | {s['with_low30']} | {s['with_pct']} | {s['methods']} |"
         )
     return "\n".join(lines)
 

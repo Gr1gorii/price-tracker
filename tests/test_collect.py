@@ -161,7 +161,8 @@ def test_low30_api_called_only_for_discounted_pages(project, clock):
         "shop,url,category,ean\ntestshop,https://www.shop.test/p/a,toys,\ntestshop,https://www.shop.test/p/b,toys,\n"
         "testshop,https://www.shop.test/p/c,toys,\n")
     cfg = load_config(project)
-    respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(200, text="User-agent: *\nDisallow: /wp-json/omnibus/lowest/3\n"))
+    robots = "User-agent: *\nDisallow: /wp-json/omnibus/lowest/3\n"
+    respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(200, text=robots))
     respx.get("https://www.shop.test/p/a").mock(return_value=httpx.Response(200, html=_page(True, 1)))
     respx.get("https://www.shop.test/p/b").mock(return_value=httpx.Response(200, html=_page(False, 2)))
     respx.get("https://www.shop.test/p/c").mock(return_value=httpx.Response(200, html=_page(True, 3)))
