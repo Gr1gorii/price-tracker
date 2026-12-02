@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: shop_scorecard
+    description: >
+      One row per shop with the KPIs from docs/business-analysis.md: label integrity (share of
+      checked labels whose implied previous price is not above the 30-day low), median real
+      discount, share of labels without a saving, and on Black Friday the real deal rate and the
+      basket change against the month before.
+    columns:
+      - name: shop
+        data_tests: [unique, not_null]
+      - name: label_integrity_pct
+        description: 100 minus the share of labels whose implied previous price is more than 1% above the 30-day low.
+      - name: real_deal_rate_pct
+        description: Share of purchasable products cheaper on Black Friday than at any time in the month before.
+      - name: basket_change_pct
+        description: Black Friday basket of compared products against the same basket at the month-before lows.
+
