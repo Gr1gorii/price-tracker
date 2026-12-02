@@ -16,6 +16,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field, model_validator
 
 from bfp.ml import features as F
@@ -54,7 +55,21 @@ def load():
     return model, meta
 
 
-app = FastAPI(title="Empty discount label scorer", version="1.0")
+DESCRIPTION = """
+Scores a discount label from what a product page shows: the probability that the announced
+discount gives **no real saving** against the product's lowest price of the previous 30 days
+(the reference the EU Omnibus rule requires).
+
+Trained on 882 Black Week 2026 labels from Italian online shops. Try `POST /score` with the
+example body. Code, data and evaluation: https://github.com/Gr1gorii/price-tracker
+"""
+
+app = FastAPI(title="Empty discount label scorer", version="1.0", description=DESCRIPTION)
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse("/docs")
 
 
 @app.get("/health")

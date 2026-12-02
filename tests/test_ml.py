@@ -93,6 +93,11 @@ def client(artifacts, monkeypatch):
     serve.load.cache_clear()
 
 
+def test_root_opens_the_api_docs(client):
+    r = client.get("/", follow_redirects=False)
+    assert r.status_code == 307 and r.headers["location"] == "/docs"
+
+
 def test_health_and_model_info(client, artifacts):
     assert client.get("/health").json()["status"] == "ok"
     info = client.get("/model").json()
