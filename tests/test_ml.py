@@ -65,7 +65,7 @@ def artifacts(tmp_path_factory):
 def test_quality_gates_pass_and_files_are_written(artifacts):
     out, meta = artifacts
     assert meta["quality_gates"]["passed"]
-    assert (out / "model.joblib").exists() and (out / "metadata.json").exists()
+    assert all((out / f).exists() for f in ("model.joblib", "metadata.json", "model.json"))
     assert meta["metrics"]["cv_grouped_by_product"]["roc_auc"] >= 0.85
 
 
@@ -79,6 +79,43 @@ def test_failed_gate_writes_no_model(tmp_path):
     meta = train(DATA, tmp_path, Config(gates={"cv_roc_auc_min": 0.999, "cv_brier_max": 0.0}))
     assert not meta["quality_gates"]["passed"]
     assert not (tmp_path / "model.joblib").exists()
+
+
+# ---------------------------------------------------------------- export for the browser
+def test_exported_json_gives_the_model_probabilities(artifacts):
+    import json
+
+    import joblib
+    import numpy as np
+
+    from bfp.ml import export as E
+    out, _ = artifacts
+    js = json.loads((out / "model.json").read_text())
+    model = joblib.load(out / "model.joblib")
+    pages = E.labelled_pages(DATA)
+    expected = model.predict_proba(F.build(pages)[F.FEATURES])[:, 1]
+    assert np.abs(E.predict(js, pages) - expected).max() < 1e-12
+
+
+def test_price_thresholds_split_like_log_price():
+    import numpy as np
+
+    from bfp.ml.export import price_threshold
+    for t in (np.log(48.4), 2.5, 4.123456789):
+        p = price_threshold(float(t))
+        assert np.log(p) <= t < np.log(np.nextafter(p, np.inf))
+
+
+def test_committed_json_matches_the_committed_model():
+    import json
+
+    import joblib
+
+    from bfp.ml.export import to_json
+    art = Path("ml/artifacts")
+    model = joblib.load(art / "model.joblib")
+    meta = json.loads((art / "metadata.json").read_text())
+    assert json.loads((art / "model.json").read_text()) == to_json(model, meta)
 
 
 # ---------------------------------------------------------------- API
