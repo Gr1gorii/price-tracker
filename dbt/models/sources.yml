@@ -1,0 +1,35 @@
+version: 2
+
+sources:
+  - name: collector
+    description: Raw files written by the price collector (src/bfp/collect.py).
+    tables:
+      - name: observations
+        description: >
+          One row per product URL and collector run, partitioned by UTC date. Includes failed
+          requests (status other than ok).
+        meta:
+          external_location: "read_parquet('data/observations/**/*.parquet', hive_partitioning = true, union_by_name = true)"
+        columns:
+          - name: url
+            description: Product page URL; the product key.
+            data_tests: [not_null]
+          - name: slot
+            description: Run slot, for example 2026-11-27T20 (a trailing m marks a manual run).
+            data_tests: [not_null]
+          - name: ts
+            description: Moment the page was read (timestamp with time zone).
+            data_tests: [not_null]
+          - name: status
+            description: ok, not_found, blocked, parse_failed and other request outcomes.
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ["ok", "not_found", "blocked", "skipped_blocked", "parse_failed", "http_error", "network_error"]
+
+  - name: python_checker
+    description: Output of the Python compliance checker (scripts/da_analysis.py), used to test that the SQL models agree with it.
+    tables:
+      - name: label_episodes
+        meta:
+          external_location: "read_csv('exports/label_episodes.csv', header = true)"

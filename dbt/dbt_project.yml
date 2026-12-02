@@ -1,0 +1,40 @@
+# Analytics models over the collected prices. Run from the repository root:
+#   uv run --group dbt dbt build --project-dir dbt --profiles-dir dbt
+# Paths to the raw data are relative to the repository root.
+name: bf_prices
+version: "1.0.0"
+config-version: 2
+profile: bf_prices
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+target-path: "target"
+clean-targets: ["target", "logs"]
+
+vars:
+  # the same settings as config/settings.yaml (compliance section)
+  window_days: 30
+  min_history_days: 25
+  reference_tolerance: 0.01
+  bump_threshold: 0.10
+  episode_prev_tolerance: 0.01
+  # study periods, Rome dates
+  baseline_start: "2026-10-21"   # month before Black Week
+  baseline_end: "2026-11-19"
+  black_week_start: "2026-11-20"
+  black_week_end: "2026-12-01"
+  black_friday: "2026-11-27"
+  usual_price_start: "2026-10-05"  # median "usual" price for the daily price index
+  usual_price_end: "2026-11-15"
+  same_price_band: 0.01            # within 1% of the month-before low counts as the same price
+
+models:
+  bf_prices:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table

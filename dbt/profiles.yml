@@ -1,0 +1,7 @@
+bf_prices:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('BFP_DBT_DB', 'dbt/target/bf_prices.duckdb') }}"
+      threads: 4
