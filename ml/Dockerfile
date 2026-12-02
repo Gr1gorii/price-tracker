@@ -19,7 +19,8 @@ COPY src ./src
 COPY ml/artifacts ./ml/artifacts
 RUN uv sync --frozen --no-dev --group ml
 
-RUN useradd --create-home scorer
+# uid 1000: the user Hugging Face Spaces runs containers as
+RUN useradd --create-home --uid 1000 scorer
 USER scorer
 
 EXPOSE 8000
