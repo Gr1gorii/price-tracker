@@ -1,0 +1,51 @@
+version: 2
+
+# The raw source is a set of Parquet files, so its fixtures are written as SQL with every column.
+unit_tests:
+  - name: discount_needs_a_crossed_out_price_above_the_price_or_a_percentage
+    description: A crossed-out price below the price, or within half a cent of it, is not a discount; a shown percentage is.
+    model: stg_observations
+    given:
+      - input: source('collector', 'observations')
+        format: sql
+        rows: |
+          select * from (values
+              ('a', 10.0, 12.0,   null, 'InStock'),
+              ('b', 10.0, 9.0,    null, 'InStock'),
+              ('c', 10.0, 10.004, null, 'InStock'),
+              ('d', 10.0, null,   20.0, null),
+              ('e', 10.0, null,   null, 'OutOfStock')
+          ) t(url, price, displayed_prev_price, displayed_discount_pct, availability)
+          cross join (select
+              's1' as slot, timestamptz '2026-11-27 07:00:00+00' as ts, 'ok' as status, 'notino' as shop,
+              'beauty' as category, null::varchar as ean, 'x' as title,
+              null::double as displayed_rrp_price, null::double as displayed_low30_price)
+    expect:
+      rows:
+        - {url: a, has_discount: true,  purchasable: true}
+        - {url: b, has_discount: false, purchasable: true}
+        - {url: c, has_discount: false, purchasable: true}
+        - {url: d, has_discount: true,  purchasable: true}
+        - {url: e, has_discount: false, purchasable: false}
+
+  - name: failed_readings_are_dropped_and_a_repeated_run_keeps_the_later_reading
+    description: The Rome date of a reading at 23:30 UTC is the next day.
+    model: stg_observations
+    given:
+      - input: source('collector', 'observations')
+        format: sql
+        rows: |
+          select * from (values
+              ('s1', timestamptz '2026-11-27 07:00:00+00', 'ok',        10.0),
+              ('s1', timestamptz '2026-11-27 07:05:00+00', 'ok',        11.0),
+              ('s2', timestamptz '2026-11-27 19:00:00+00', 'not_found', null),
+              ('s3', timestamptz '2026-11-27 23:30:00+00', 'ok',        12.0)
+          ) t(slot, ts, status, price)
+          cross join (select
+              'a' as url, 'notino' as shop, 'beauty' as category, null::varchar as ean, 'x' as title,
+              null::double as displayed_prev_price, null::double as displayed_rrp_price,
+              null::double as displayed_low30_price, null::double as displayed_discount_pct, 'InStock' as availability)
+    expect:
+      rows:
+        - {slot: s1, price: 11.0, local_date: "2026-11-27"}
+        - {slot: s3, price: 12.0, local_date: "2026-11-28"}
