@@ -7,7 +7,7 @@ from bfp.http import DomainLimiter, Fetcher, make_client
 from bfp.robots import Robots, RobotsCache, strict_allowed, strict_rules
 
 TOKEN = "BFPriceTracker"
-O = "https://www.shop.test"
+ORIGIN = "https://www.shop.test"
 
 ROBOTS = """
 User-agent: *
@@ -25,40 +25,40 @@ Disallow: /
 
 
 def test_wildcards_that_robotparser_misses():
-    r = Robots.from_text(O, ROBOTS, TOKEN)
+    r = Robots.from_text(ORIGIN, ROBOTS, TOKEN)
     # robotparser alone says yes for these (prefix-only matching) — strict check must say no
-    assert r._rp.can_fetch(TOKEN, O + "/tv?sort=price")
-    assert not r.allowed(O + "/tv?sort=price")
-    assert not r.allowed(O + "/api/products.json")
-    assert r.allowed(O + "/api/products.json?x=1")  # '$' anchors the end
-    assert r.allowed(O + "/p/tv-55")
-    assert not r.allowed(O + "/checkout/step1")
+    assert r._rp.can_fetch(TOKEN, ORIGIN + "/tv?sort=price")
+    assert not r.allowed(ORIGIN + "/tv?sort=price")
+    assert not r.allowed(ORIGIN + "/api/products.json")
+    assert r.allowed(ORIGIN + "/api/products.json?x=1")  # '$' anchors the end
+    assert r.allowed(ORIGIN + "/p/tv-55")
+    assert not r.allowed(ORIGIN + "/checkout/step1")
 
 
 def test_longest_match_and_fail_closed_combination():
-    r = Robots.from_text(O, ROBOTS, TOKEN)
+    r = Robots.from_text(ORIGIN, ROBOTS, TOKEN)
     rules = strict_rules(ROBOTS, TOKEN)
-    assert strict_allowed(rules, O + "/account/public")  # longer Allow wins in strict
+    assert strict_allowed(rules, ORIGIN + "/account/public")  # longer Allow wins in strict
     # robotparser takes the first matching rule (Disallow /account/) -> combined result is disallowed
-    assert not r.allowed(O + "/account/public")
-    assert "robotparser=False" in r.explain(O + "/account/public")
+    assert not r.allowed(ORIGIN + "/account/public")
+    assert "robotparser=False" in r.explain(ORIGIN + "/account/public")
 
 
 def test_crawl_delay_and_sitemaps():
-    r = Robots.from_text(O, ROBOTS, TOKEN)
+    r = Robots.from_text(ORIGIN, ROBOTS, TOKEN)
     assert r.crawl_delay == 8
     assert r.sitemaps == ["https://www.shop.test/sitemap_index.xml"]
 
 
 def test_specific_group_beats_star():
     txt = "User-agent: *\nDisallow: /\n\nUser-agent: BFPriceTracker\nDisallow: /cart\n"
-    r = Robots.from_text(O, txt, TOKEN)
-    assert r.allowed(O + "/p/1") and not r.allowed(O + "/cart")
+    r = Robots.from_text(ORIGIN, txt, TOKEN)
+    assert r.allowed(ORIGIN + "/p/1") and not r.allowed(ORIGIN + "/cart")
 
 
 def test_disallow_all():
-    r = Robots.from_text(O, "User-agent: *\nDisallow: /\n", TOKEN)
-    assert not r.allowed(O + "/p/1")
+    r = Robots.from_text(ORIGIN, "User-agent: *\nDisallow: /\n", TOKEN)
+    assert not r.allowed(ORIGIN + "/p/1")
 
 
 def _cache(settings, clock):
