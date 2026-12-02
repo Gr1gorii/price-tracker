@@ -133,8 +133,9 @@ runs it after every green `ml` workflow on `main`, so the demo only ever serves 
 passed the tests, the quality gates and the container smoke test.
 
 Setup, once: create a Space write token on Hugging Face, add it to the GitHub repository as the
-secret `HF_TOKEN`, and add the repository variable `HF_SPACE` (for example
-`<user>/discount-label-scorer`). Without them the workflow is skipped.
+secret `HF_TOKEN`, and add the repository variable `HF_SPACE` with the Space name (for example
+`discount-label-scorer`; the Space is created under the token's account). Without them the
+workflow is skipped.
 
 ## 5. Tests
 

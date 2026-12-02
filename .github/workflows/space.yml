@@ -1,7 +1,8 @@
 name: space
 
 # Deploys the scoring API to a Hugging Face Space. Runs only when the repository has the variable
-# HF_SPACE (for example user/discount-label-scorer) and the secret HF_TOKEN (a write token).
+# HF_SPACE (a Space name such as discount-label-scorer, or user/name) and the secret HF_TOKEN (a
+# write token). Without a user part the Space goes to the token's account.
 
 on:
   workflow_run:
