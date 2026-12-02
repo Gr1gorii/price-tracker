@@ -15,3 +15,17 @@ models:
       - name: has_label
         description: A discount was announced in at least one reading of the day.
 
+  - name: int_discount_episodes
+    description: >
+      Readings that showed a discount, grouped into episodes. An episode ends at the first reading
+      without a discount or when the crossed-out price changes by more than 1%.
+    columns:
+      - name: observation_id
+        data_tests: [unique, not_null]
+      - name: episode_id
+        description: shop, first 8 hex characters of sha1(url) and the Rome start time; the same id as the Python checker.
+        data_tests: [not_null]
+      - name: episode_start
+        description: Time of the first reading of the episode.
+        data_tests: [not_null]
+
