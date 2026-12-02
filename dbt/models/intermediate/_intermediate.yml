@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: int_daily_prices
+    description: One row per product and Rome day with the lowest price, the lowest purchasable price and whether a label was shown.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: ["url", "day"]
+    columns:
+      - name: price
+        data_tests: [not_null, positive]
+      - name: price_in_stock
+        description: Lowest price of the day among readings where the product could be bought; null if it never could.
+      - name: has_label
+        description: A discount was announced in at least one reading of the day.
+
