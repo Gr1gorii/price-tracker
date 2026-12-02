@@ -4,7 +4,8 @@
 
 Steps: load and validate data, build features with the shared contract, evaluate (grouped CV, out of time),
 check quality gates, fit on all data, write model.joblib, metadata.json and reference distributions for
-drift monitoring. Exits with code 1 if a quality gate fails, so CI blocks a bad model.
+drift monitoring, and model.json for scoring in the browser (bfp.ml.export). Exits with code 1 if a
+quality gate fails, so CI blocks a bad model.
 """
 from __future__ import annotations
 
@@ -29,6 +30,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
 from bfp.ml import features as F
+from bfp.ml.export import to_json
 
 
 @dataclass
@@ -141,6 +143,7 @@ def train(data: Path, out: Path, cfg: Config) -> dict:
     if meta["quality_gates"]["passed"]:
         joblib.dump(model, out / "model.joblib")
         (out / "metadata.json").write_text(json.dumps(meta, indent=1))
+        (out / "model.json").write_text(json.dumps(to_json(model, meta), separators=(",", ":")) + "\n")
     return meta
 
 
@@ -154,7 +157,7 @@ def main(argv=None):
     if not meta["quality_gates"]["passed"]:
         print("quality gate failed: model not written", file=sys.stderr)
         sys.exit(1)
-    print(f"-> {args.out}/model.joblib, {args.out}/metadata.json")
+    print(f"-> {args.out}/model.joblib, {args.out}/metadata.json, {args.out}/model.json")
 
 
 if __name__ == "__main__":
