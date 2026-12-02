@@ -1,9 +1,9 @@
-"""Deploy the scoring API to a Hugging Face Space (Docker SDK).
+"""Deploy the scorer to a Hugging Face Space as a static page (free hosting, scored in the browser).
 
     HF_TOKEN=... uv run --no-project --with huggingface_hub python ml/space/deploy.py [<user>/]<space>
 
-Assembles the Space from the repository (Dockerfile at the root, the Space card as README.md, the
-package, the lock file and the committed model), creates the Space if needed and uploads it.
+Assembles the Space from the repository (the page, scorer.js, the Space card as README.md and the
+committed model.json exported by bfp.ml.export), creates the Space if needed and uploads it.
 Without a user part the Space goes to the account the token belongs to.
 """
 import os
@@ -19,12 +19,9 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def assemble(out: Path) -> None:
-    shutil.copy(ROOT / "ml/Dockerfile", out / "Dockerfile")
-    shutil.copy(ROOT / "ml/space/README.md", out / "README.md")
-    for name in ("pyproject.toml", "uv.lock"):
-        shutil.copy(ROOT / name, out / name)
-    shutil.copytree(ROOT / "src", out / "src", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
-    shutil.copytree(ROOT / "ml/artifacts", out / "ml/artifacts")
+    for name in ("index.html", "scorer.js", "README.md"):
+        shutil.copy(ROOT / "ml/space" / name, out / name)
+    shutil.copy(ROOT / "ml/artifacts/model.json", out / "model.json")
 
 
 def main() -> None:
@@ -37,11 +34,11 @@ def main() -> None:
     api = HfApi(token=token)
     if "/" not in space:
         space = f"{api.whoami()['name']}/{space}"
-    api.create_repo(space, repo_type="space", space_sdk="docker", exist_ok=True)
+    api.create_repo(space, repo_type="space", space_sdk="static", exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         assemble(Path(tmp))
         api.upload_folder(folder_path=tmp, repo_id=space, repo_type="space",
-                          commit_message=f"Deploy {sha or 'local build'}", delete_patterns=["src/**", "ml/**"])
+                          commit_message=f"Deploy {sha or 'local build'}", delete_patterns=["*.html", "*.js", "*.json"])
     print(f"https://huggingface.co/spaces/{space}")
 
 
