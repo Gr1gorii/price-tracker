@@ -21,6 +21,7 @@ The same study from three angles:
 | [Data analysis](docs/data-analysis.md) | SQL (DuckDB) on the raw collection, data quality checks, KPI scorecard, BI-ready exports in [`exports/`](exports) |
 | [Data science](docs/data-science.md) | Within-product price effect with product fixed effects and bootstrap intervals; a classifier for empty discount labels with grouped and leave-one-shop-out validation |
 | [Business analysis](docs/business-analysis.md) | Stakeholders, recommendations, KPI framework, requirements for a monitoring service, process, costs, risks, roadmap |
+| [ML engineering](docs/ml-engineering.md) | The classifier as software: shared feature contract, quality-gated training, versioned artifact, FastAPI service in Docker, drift monitoring, tests and CI |
 
 * Of 882 Black Week discount labels, the median announced **-25%**. Measured from the product's
   lowest price of the previous 30 days, the median real discount was **-2.0%** (95% CI 0.0 to 4.6).
