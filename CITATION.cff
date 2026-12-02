@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Were Black Friday 2026 discounts in Italy real? Price tracker, data and analysis"
+type: software
+authors:
+  - family-names: Klymenko
+    given-names: Hryhorii
+repository-code: "https://github.com/Gr1gorii/price-tracker"
+url: "https://gr1gorii.github.io/price-tracker/"
+abstract: >-
+  247,604 prices of 2,205 products in six Italian online shops, collected twice a day from
+  2 October to 1 December 2026, and an analysis of Black Friday discount labels against the
+  lowest price of the previous 30 days (EU Omnibus Directive, art. 17-bis Codice del Consumo).
+keywords:
+  - black friday
+  - pricing
+  - consumer protection
+  - omnibus directive
+  - web scraping
+  - data analysis
+license: GPL-3.0-only
+date-released: "2026-12-02"
+version: "1.0.0"
