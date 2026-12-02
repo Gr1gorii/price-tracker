@@ -91,7 +91,7 @@ for s, g in d.groupby("shop"):
 R["price_effect"] = effect
 
 fig, axes = plt.subplots(2, 3, figsize=(11, 5.2), sharex=True)
-for ax, s in zip(axes.flat, ["toyscenter", "lookfantastic", "notino", "tigota", "euronics", "unieuro"]):
+for ax, s in zip(axes.flat, ["toyscenter", "lookfantastic", "notino", "tigota", "euronics", "unieuro"], strict=False):
     e = event[s]
     x = pd.to_datetime(e["day"])
     ax.axvspan(pd.Timestamp(BW[0]), pd.Timestamp(BW[1]) + pd.Timedelta(days=1), color="#f4e7b8", lw=0)

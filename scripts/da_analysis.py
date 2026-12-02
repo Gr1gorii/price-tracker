@@ -101,7 +101,7 @@ for f in sorted(SQL.glob("[0-9][0-9]_*.sql")):
 # figures
 weekly = results["02_label_prevalence_weekly"][1].set_index("week")
 fig, ax = plt.subplots(figsize=(8, 3.6))
-for c, col in zip(weekly.columns, ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#6250d6"]):
+for c, col in zip(weekly.columns, ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#6250d6"], strict=False):
     ax.plot(pd.to_datetime(weekly.index) + pd.Timedelta(days=3), weekly[c], marker="o", ms=3.5, lw=1.8, color=col, label=c)
 ax.axvspan(pd.Timestamp("2026-11-20"), pd.Timestamp("2026-12-02"), color="#f4e7b8", lw=0)
 ax.xaxis.set_major_locator(matplotlib.dates.DayLocator(bymonthday=[1, 15]))
@@ -117,7 +117,7 @@ plt.close(fig)
 moves = results["06_price_moves_weekly"][1]
 shops = list(NAMES.values())
 fig, axes = plt.subplots(2, 3, figsize=(11, 4.6), sharex=True)
-for ax, s in zip(axes.flat, shops):
+for ax, s in zip(axes.flat, shops, strict=False):
     t = moves[moves.shop == s]
     x = pd.to_datetime(t.week)
     ax.bar(x - pd.Timedelta(days=1.2), t.rises, width=2.4, color="#e34948", label="rises")

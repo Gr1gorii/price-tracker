@@ -268,7 +268,7 @@ async def run_collection(
         task_shops.append(shop.name)
     log.info("run %s: %d shops to collect", run_id, len(tasks))
     results = await asyncio.gather(*tasks, return_exceptions=True)
-    for shop_name, r in zip(task_shops, results):
+    for shop_name, r in zip(task_shops, results, strict=False):
         if isinstance(r, BaseException):
             log.exception("shop %s crashed", shop_name, exc_info=r)
             runs.append(ShopRun(shop_name, stopped_reason=f"crash: {type(r).__name__}: {r}"))

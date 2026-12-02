@@ -63,7 +63,7 @@ def cluster_boot(e, values):
     order = np.argsort(codes, kind="stable")
     starts = np.searchsorted(codes[order], np.arange(len(uniq)))
     ends = np.append(starts[1:], len(codes))
-    groups = [order[a:b] for a, b in zip(starts, ends)]
+    groups = [order[a:b] for a, b in zip(starts, ends, strict=False)]
     if len(groups) < 5:
         return {k: (math.nan, math.nan) for k in values}
     draws = {k: [] for k in values}
@@ -259,7 +259,7 @@ save(fig, "fig1_announced_vs_real.png")
 # 2. distribution of real discounts
 fig, axes = plt.subplots(1, 4, figsize=(11, 3.1), sharey=True)
 bins = np.arange(-42.5, 65, 5)
-for ax, s in zip(axes, LABELLED):
+for ax, s in zip(axes, LABELLED, strict=False):
     e = elig[elig.shop == s]
     ax.hist(e.real.clip(-40, 60), bins=bins, color=BLUE, edgecolor="white")
     ax.axvline(0, color=INK, lw=1)
@@ -330,7 +330,7 @@ save(fig, "fig5_daily_real_deals.png")
 
 # 6. price index
 fig, axes = plt.subplots(2, 3, figsize=(11, 5), sharex=True, sharey=True)
-for ax, s in zip(axes.flat, ["toyscenter", "lookfantastic", "notino", "tigota", "euronics", "unieuro"]):
+for ax, s in zip(axes.flat, ["toyscenter", "lookfantastic", "notino", "tigota", "euronics", "unieuro"], strict=False):
     t = idx[idx.shop == s].copy()
     t["local_date"] = pd.to_datetime(t.local_date)
     t = t.set_index("local_date").asfreq("D")

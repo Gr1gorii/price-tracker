@@ -77,7 +77,7 @@ def score_frame(pages: pd.DataFrame) -> list[dict]:
     proba = model.predict_proba(X[F.FEATURES])[:, 1]
     thr = meta["threshold"]
     out = []
-    for (_, row), p, page in zip(X.iterrows(), proba, pages.to_dict("records")):
+    for (_, row), p, page in zip(X.iterrows(), proba, pages.to_dict("records"), strict=True):
         warn = []
         if row.shop not in meta["features"]["known_shops"]:
             warn.append("unknown shop: the model has not seen this shop and its probabilities are not calibrated for it")

@@ -19,7 +19,7 @@ def test_limiter_spacing(clock):
         return starts
 
     starts = asyncio.run(go())
-    gaps = [b - a for a, b in zip(starts, starts[1:])]
+    gaps = [b - a for a, b in zip(starts, starts[1:], strict=False)]
     assert all(abs(g - 5.0) < 1e-9 for g in gaps), gaps
 
 

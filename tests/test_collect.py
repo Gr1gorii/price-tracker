@@ -41,7 +41,7 @@ def test_end_to_end_run(project, cfg, clock):
     info = manifest["shops"]["testshop"]
     assert info["counts"] == {"ok": 1, "not_found": 1, "robots_disallowed": 1, "parse_failed": 1}
     assert info["requests"] == 4  # robots + 3 pages; the disallowed URL is never requested
-    gaps = [b - a for a, b in zip(times, times[1:])]
+    gaps = [b - a for a, b in zip(times, times[1:], strict=False)]
     assert gaps and min(gaps) >= 5.0
 
     files = list((project.observations / "date=2026-10-10").glob("*.parquet"))
