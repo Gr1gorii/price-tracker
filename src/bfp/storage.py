@@ -6,7 +6,7 @@ import gzip
 import hashlib
 import json
 import os
-from datetime import datetime, timezone, UTC
+from datetime import UTC, datetime
 from decimal import Decimal
 from pathlib import Path
 

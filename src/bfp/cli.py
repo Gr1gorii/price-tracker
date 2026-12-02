@@ -8,7 +8,6 @@ import os
 import sys
 from collections import Counter
 from datetime import date
-from typing import Optional
 
 import typer
 

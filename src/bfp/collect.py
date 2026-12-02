@@ -7,9 +7,9 @@ import logging
 import re
 import time
 from collections import Counter
-from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone, UTC
 from collections.abc import Callable
+from dataclasses import dataclass, field
+from datetime import UTC, datetime, timedelta
 from urllib.parse import urlsplit
 
 import httpx

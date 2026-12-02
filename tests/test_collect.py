@@ -1,7 +1,7 @@
 import asyncio
 import gzip
 import json
-from datetime import date, UTC
+from datetime import UTC, date
 
 import httpx
 import pyarrow.parquet as pq
@@ -210,7 +210,7 @@ def test_low30_api_fills_value(project, clock, settings):
 @respx.mock
 def test_blocked_shop_is_retried_once_per_slot_and_unblocked(project, cfg, clock):
     import json
-    from datetime import datetime, timedelta, timezone
+    from datetime import datetime, timedelta
     robots = respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(403))
     factory = lambda iv: DomainLimiter(iv, clock=clock, sleep=clock.sleep)  # noqa: E731
     asyncio.run(run_collection(cfg, project, SLOT, "actions", limiter_factory=factory))
@@ -235,7 +235,7 @@ def test_blocked_shop_is_retried_once_per_slot_and_unblocked(project, cfg, clock
 @respx.mock
 def test_retry_after_pauses_retries(project, cfg, clock):
     import json
-    from datetime import datetime, timedelta, timezone
+    from datetime import datetime, timedelta
     robots = respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(200, text=ROBOTS))
     old = (datetime.now(UTC) - timedelta(days=2)).isoformat()
     future = (datetime.now(UTC) + timedelta(days=3)).isoformat()
@@ -249,7 +249,7 @@ def test_retry_after_pauses_retries(project, cfg, clock):
 @respx.mock
 def test_give_up_after_stops_retries(project, cfg, clock):
     import json
-    from datetime import datetime, timedelta, timezone
+    from datetime import datetime, timedelta
     robots = respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(200, text=ROBOTS))
     old = (datetime.now(UTC) - timedelta(days=9)).isoformat()
     past = (datetime.now(UTC) - timedelta(hours=1)).isoformat()
