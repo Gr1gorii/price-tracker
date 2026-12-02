@@ -6,6 +6,13 @@ wants to know how their shop's labels compare. It is built on the CSV files that
 [dbt project](analytics-engineering.md) writes to [`exports/bi/`](../exports/bi), so every number
 on it has a tested definition behind it.
 
+Published version: [Black Friday Price Audit, Italy 2026](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026) on Tableau
+Public. It is built on `shop_scorecard.csv`, `real_deals_by_day.csv` and `labels.csv`, related on
+the shop, and shows four charts: products cheaper on Black Friday than in the month before, labels
+counted from a price not above the 30-day low, the daily share of cheaper products in Black Week,
+and the announced against the real discount of every label. The other pages below remain a
+specification.
+
 ## 1. Data model
 
 A star schema: two dimensions and two facts, plus small reporting tables that are already

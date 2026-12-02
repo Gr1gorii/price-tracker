@@ -21,7 +21,7 @@ The same study from three angles:
 
 | Document | Focus |
 |---|---|
-| [Data analysis](docs/data-analysis.md) | SQL (DuckDB) on the raw collection, data quality checks, KPI scorecard, BI-ready exports in [`exports/`](exports) and a [dashboard specification](docs/bi-dashboard.md) with measures in DAX and Tableau |
+| [Data analysis](docs/data-analysis.md) | SQL (DuckDB) on the raw collection, data quality checks, KPI scorecard, BI-ready exports in [`exports/`](exports) and a [dashboard specification](docs/bi-dashboard.md) with measures in DAX and Tableau; the dashboard is published on [Tableau Public](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026) |
 | [Analytics engineering](docs/analytics-engineering.md) | dbt project on DuckDB: staging, intermediate and mart models, the Python label checker rewritten in SQL and tested equal on all 882 labels, unit tests, a model contract, BI exports, CI |
 | [Data science](docs/data-science.md) | Within-product price effect with product fixed effects and bootstrap intervals; a classifier for empty discount labels with grouped and leave-one-shop-out validation |
 | [Survival analysis](docs/survival-analysis.md) | Kaplan-Meier and stratified Cox models of how long labels last and how soon they return; a label that follows another within 30 days is empty in 85% of cases (7% otherwise) |
