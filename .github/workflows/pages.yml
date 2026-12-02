@@ -39,7 +39,7 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir -p _site/dbt
-          cp website/index.html _site/index.html
+          cp -R website/. _site/
           cp dbt/target/static_index.html _site/dbt/index.html
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
