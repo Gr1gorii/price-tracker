@@ -19,3 +19,6 @@ dbt/target/
 dbt/logs/
 dbt/dbt_packages/
 dbt/.user.yml
+
+# local outputs of training and the export check
+build/
