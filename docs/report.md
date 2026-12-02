@@ -197,8 +197,9 @@ Three mechanisms appear in the data, and they overlap:
 ![Example product](figures/fig7_example_product.png)
 
 *Figure 7. Mario Badescu Drying Lotion at notino.it. The price was EUR 13.40 from 20 October to
-1 November, rose to EUR 20.50 on 3 November and was labelled -20% from 4 November. On Black
-Friday it cost EUR 15.12, 13% more than its 30-day low, which the same page displayed.*
+1 November and rose to EUR 20.50 on 3 November. From 4 November it was labelled -15%, and -20%
+from the evening of 16 November. On Black Friday it cost EUR 15.12, 13% more than its 30-day
+low, which the same page displayed.*
 
 ## 5. Results: prices, independent of labels
 
