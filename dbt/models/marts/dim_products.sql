@@ -1,5 +1,6 @@
 -- One row per product URL.
 select
+    left(sha1(url), 8)                                as product_id,
     url,
     any_value(shop)                                   as shop,
     any_value(category)                               as category,

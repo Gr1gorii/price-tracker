@@ -14,6 +14,9 @@ models:
   - name: dim_products
     description: One row per product URL with the latest title, first and last day seen and whether it ever wore a label.
     columns:
+      - name: product_id
+        description: First 8 hex characters of sha1(url); the same key as in the episode ids.
+        data_tests: [unique, not_null]
       - name: url
         data_tests: [unique, not_null]
       - name: shop
@@ -32,6 +35,12 @@ models:
           arguments:
             columns: ["url", "day"]
     columns:
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
       - name: url
         data_tests:
           - not_null

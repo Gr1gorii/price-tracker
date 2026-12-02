@@ -28,6 +28,7 @@ headline as (
 
 select
     h.episode_id,
+    left(sha1(h.url), 8)                             as product_id,
     h.shop,
     h.category,
     h.title,

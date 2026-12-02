@@ -20,6 +20,7 @@ usual as (
 )
 
 select
+    left(sha1(d.url), 8)                                   as product_id,
     d.url,
     d.shop,
     d.category,
