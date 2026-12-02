@@ -1,0 +1,41 @@
+version: 2
+
+models:
+  - name: fct_label_runs
+    description: >
+      One row per uninterrupted run of a discount label on a product page, with its duration,
+      whether it ended or was censored, the discount at the start, the real discount against the
+      30-day low when there is enough history, and the gap until the next label. Input of
+      scripts/survival.py.
+    columns:
+      - name: run_key
+        description: product_id and the Rome start time of the run.
+        data_tests: [unique, not_null]
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: duration_days
+        description: Days from the first reading with the label to the first reading without it (ended runs) or to the last reading with it (censored runs).
+        data_tests:
+          - not_null
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 61
+      - name: ended
+        description: The label was seen removed. False means censored at the product's last reading.
+      - name: left_truncated
+        description: The label was already on at the product's first reading, so its start is unknown.
+      - name: checkable
+        description: At least 25 days of history before the run started, so the real discount is known.
+      - name: no_real_saving
+        description: Real discount against the 30-day low of 0.5% or less, at the start of the run.
+      - name: price_change_after_pct
+        description: Price at the first reading without the label against the last price with it, %.
+      - name: days_since_previous_label
+        description: Days from the end of the product's previous run to the start of this one; null for the first run seen.
+      - name: gap_days
+        description: For ended runs, days from the end of the run to the start of the next one (label_returned) or to the product's last reading.
