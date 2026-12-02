@@ -26,7 +26,7 @@ The same study from three angles:
 | [Data science](docs/data-science.md) | Within-product price effect with product fixed effects and bootstrap intervals; a classifier for empty discount labels with grouped and leave-one-shop-out validation |
 | [Survival analysis](docs/survival-analysis.md) | Kaplan-Meier and stratified Cox models of how long labels last and how soon they return; a label that follows another within 30 days is empty in 85% of cases (7% otherwise) |
 | [Business analysis](docs/business-analysis.md) | Stakeholders, recommendations, KPI framework, requirements for a monitoring service, process, costs, risks, roadmap |
-| [ML engineering](docs/ml-engineering.md) | The classifier as software: shared feature contract, quality-gated training, versioned artifact, FastAPI service in Docker, drift monitoring, tests and CI |
+| [ML engineering](docs/ml-engineering.md) | The classifier as software: shared feature contract, quality-gated training, versioned artifact, FastAPI service in Docker, drift monitoring, tests and CI; [live demo](https://huggingface.co/spaces/GKL1/discount-label-scorer) that scores in the browser |
 
 * Of 882 Black Week discount labels, the median announced **-25%**. Measured from the product's
   lowest price of the previous 30 days, the median real discount was **-2.0%** (95% CI 0.0 to 4.6).

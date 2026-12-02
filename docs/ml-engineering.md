@@ -125,7 +125,7 @@ execute code when loaded, so the service only loads artifacts produced by `train
 
 ### Live demo
 
-The demo is a free, static [Hugging Face Space](https://huggingface.co/docs/hub/spaces-sdks-static):
+**[Try it](https://huggingface.co/spaces/GKL1/discount-label-scorer).** The demo is a free, static [Hugging Face Space](https://huggingface.co/docs/hub/spaces-sdks-static):
 a page with a form, where the model scores the label in the visitor's browser. (Docker Spaces on
 free hardware now need a paid plan; the FastAPI image above still runs anywhere Docker does.)
 
