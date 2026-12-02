@@ -1,0 +1,51 @@
+version: 2
+
+unit_tests:
+  - name: a_reading_without_a_discount_ends_the_episode
+    model: int_discount_episodes
+    given:
+      - input: ref('stg_observations')
+        rows:
+          - {observation_id: "1", shop: s, url: a, ts: "2026-11-20 07:00:00+00", has_discount: true,  prev_price: 20.0, price: 15.0}
+          - {observation_id: "2", shop: s, url: a, ts: "2026-11-20 19:00:00+00", has_discount: true,  prev_price: 20.0, price: 15.0}
+          - {observation_id: "3", shop: s, url: a, ts: "2026-11-21 07:00:00+00", has_discount: false, prev_price: null, price: 20.0}
+          - {observation_id: "4", shop: s, url: a, ts: "2026-11-21 19:00:00+00", has_discount: true,  prev_price: 20.0, price: 14.0}
+    expect:
+      rows:
+        - {observation_id: "1", episode_number: 1}
+        - {observation_id: "2", episode_number: 1}
+        - {observation_id: "4", episode_number: 2}
+
+  - name: a_new_crossed_out_price_starts_a_new_episode_but_a_small_change_does_not
+    model: int_discount_episodes
+    given:
+      - input: ref('stg_observations')
+        rows:
+          - {observation_id: "1", shop: s, url: a, ts: "2026-11-20 07:00:00+00", has_discount: true, prev_price: 20.0,  price: 15.0}
+          - {observation_id: "2", shop: s, url: a, ts: "2026-11-20 19:00:00+00", has_discount: true, prev_price: 20.1,  price: 15.0}
+          - {observation_id: "3", shop: s, url: a, ts: "2026-11-21 07:00:00+00", has_discount: true, prev_price: null,  price: 15.0}
+          - {observation_id: "4", shop: s, url: a, ts: "2026-11-21 19:00:00+00", has_discount: true, prev_price: 25.0,  price: 15.0}
+    expect:
+      rows:
+        - {observation_id: "1", episode_number: 1}
+        - {observation_id: "2", episode_number: 1}
+        - {observation_id: "3", episode_number: 1}
+        - {observation_id: "4", episode_number: 2}
+
+  - name: the_window_low_uses_only_purchasable_prices_and_finds_the_bump
+    model: int_episode_windows
+    given:
+      - input: ref('int_discount_episodes')
+        rows:
+          - {shop: s, url: a, episode_id: "s:a:1", episode_start: "2026-11-20 07:00:00+00"}
+      - input: ref('stg_observations')
+        rows:
+          - {url: a, ts: "2026-10-15 07:00:00+00", local_date: "2026-10-15", price: 5.0,  purchasable: true}
+          - {url: a, ts: "2026-10-25 07:00:00+00", local_date: "2026-10-25", price: 8.0,  purchasable: false}
+          - {url: a, ts: "2026-10-26 07:00:00+00", local_date: "2026-10-26", price: 10.0, purchasable: true}
+          - {url: a, ts: "2026-11-01 07:00:00+00", local_date: "2026-11-01", price: 15.0, purchasable: true}
+          - {url: a, ts: "2026-11-10 07:00:00+00", local_date: "2026-11-10", price: 12.0, purchasable: true}
+          - {url: a, ts: "2026-11-20 07:00:00+00", local_date: "2026-11-20", price: 9.0,  purchasable: true}
+    expect:
+      rows:
+        - {episode_id: "s:a:1", history_days: 4, true_low30: 10.0, bump_pct: 0.5}
