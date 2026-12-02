@@ -28,6 +28,10 @@ bfp = "bfp.cli:app"
 analysis = [
     "scikit-learn>=1.9.1",
 ]
+dbt = [
+    "dbt-core>=1.12.7",
+    "dbt-duckdb>=1.11.1",
+]
 dev = ["pytest>=8", "respx>=0.21"]
 ml = [
     "fastapi>=0.165.0",
