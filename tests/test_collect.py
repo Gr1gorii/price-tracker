@@ -1,7 +1,7 @@
 import asyncio
 import gzip
 import json
-from datetime import date
+from datetime import date, UTC
 
 import httpx
 import pyarrow.parquet as pq
@@ -223,7 +223,7 @@ def test_blocked_shop_is_retried_once_per_slot_and_unblocked(project, cfg, clock
 
     # 12 h later the shop answers again -> retried, collected, unblocked
     data = load_blocked(project)
-    data["testshop"]["last_check"] = (datetime.now(timezone.utc) - timedelta(hours=12)).isoformat()
+    data["testshop"]["last_check"] = (datetime.now(UTC) - timedelta(hours=12)).isoformat()
     (project.state / "blocked.json").write_text(json.dumps(data))
     robots.mock(return_value=httpx.Response(200, text=ROBOTS))
     _mock_shop([], clock)
@@ -237,8 +237,8 @@ def test_retry_after_pauses_retries(project, cfg, clock):
     import json
     from datetime import datetime, timedelta, timezone
     robots = respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(200, text=ROBOTS))
-    old = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
-    future = (datetime.now(timezone.utc) + timedelta(days=3)).isoformat()
+    old = (datetime.now(UTC) - timedelta(days=2)).isoformat()
+    future = (datetime.now(UTC) + timedelta(days=3)).isoformat()
     project.state.mkdir(parents=True, exist_ok=True)
     (project.state / "blocked.json").write_text(json.dumps({"testshop": {"since": old, "last_check": old, "retry_after": future}}))
     factory = lambda iv: DomainLimiter(iv, clock=clock, sleep=clock.sleep)  # noqa: E731
@@ -251,8 +251,8 @@ def test_give_up_after_stops_retries(project, cfg, clock):
     import json
     from datetime import datetime, timedelta, timezone
     robots = respx.get("https://www.shop.test/robots.txt").mock(return_value=httpx.Response(200, text=ROBOTS))
-    old = (datetime.now(timezone.utc) - timedelta(days=9)).isoformat()
-    past = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+    old = (datetime.now(UTC) - timedelta(days=9)).isoformat()
+    past = (datetime.now(UTC) - timedelta(hours=1)).isoformat()
     project.state.mkdir(parents=True, exist_ok=True)
     (project.state / "blocked.json").write_text(json.dumps({"testshop": {"since": old, "last_check": old, "give_up_after": past}}))
     factory = lambda iv: DomainLimiter(iv, clock=clock, sleep=clock.sleep)  # noqa: E731

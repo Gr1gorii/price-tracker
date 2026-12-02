@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import datetime, timezone, UTC
 
 import pytest
 
@@ -6,7 +6,7 @@ from bfp.schedule import Slot, current_slot, expected_slots, manual_slot, run_do
 
 
 def utc(s: str) -> datetime:
-    return datetime.fromisoformat(s).replace(tzinfo=timezone.utc)
+    return datetime.fromisoformat(s).replace(tzinfo=UTC)
 
 
 @pytest.mark.parametrize(

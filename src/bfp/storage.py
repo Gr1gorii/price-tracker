@@ -6,7 +6,7 @@ import gzip
 import hashlib
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timezone, UTC
 from decimal import Decimal
 from pathlib import Path
 
@@ -111,7 +111,7 @@ def save_failed_html(paths: Paths, slot: Slot, shop: str, url: str, html: str) -
     d = paths.failed_html / slot.local_date.isoformat() / shop
     d.mkdir(parents=True, exist_ok=True)
     path = d / f"{slot.file_prefix}_{h}.html.gz"
-    meta = f"<!-- bfp snapshot url={url} saved={datetime.now(timezone.utc).isoformat(timespec='seconds')} -->\n"
+    meta = f"<!-- bfp snapshot url={url} saved={datetime.now(UTC).isoformat(timespec='seconds')} -->\n"
     with gzip.open(path, "wt", encoding="utf-8") as f:
         f.write(meta + sanitize_html(html))
     return path.relative_to(paths.root).as_posix()
@@ -133,7 +133,7 @@ def load_blocked(paths: Paths) -> dict[str, dict]:
 def mark_blocked(paths: Paths, shop: str, run_id: str, reason: str) -> None:
     """First block sets `since`; later failed retries only update `last_check` / `retries`."""
     data = load_blocked(paths)
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    now = datetime.now(UTC).isoformat(timespec="seconds")
     entry = data.setdefault(shop, {"since": now, "run_id": run_id, "reason": reason, "retries": 0})
     entry["last_check"] = now
     entry["retries"] = entry.get("retries", 0) + (0 if entry["since"] == now else 1)

@@ -8,8 +8,8 @@ import re
 import time
 from collections import Counter
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
-from typing import Callable
+from datetime import datetime, timedelta, timezone, UTC
+from collections.abc import Callable
 from urllib.parse import urlsplit
 
 import httpx
@@ -59,7 +59,7 @@ def select_shops(cfg: Config, runner: str, only: list[str] | None) -> list[Shop]
 
 def _row(run_id: str, slot: Slot, shop: Shop, p: Product, **kw) -> dict:
     row = dict(
-        run_id=run_id, slot=slot.label, ts=datetime.now(timezone.utc), shop=shop.name, url=p.url,
+        run_id=run_id, slot=slot.label, ts=datetime.now(UTC), shop=shop.name, url=p.url,
         final_url=None, category=p.category, ean=p.ean, page_gtin=None, sku=None, title=None,
         price=None, currency=None, displayed_prev_price=None, displayed_rrp_price=None, displayed_low30_price=None,
         displayed_discount_pct=None, availability=None, parse_method="none", display_method=None,
@@ -182,7 +182,7 @@ async def _collect_one(cfg, paths, shop, p, slot, run_id, fetcher: Fetcher, robo
                         error="rendered redirect to disallowed URL")
     else:
         res = await fetcher.get(p.url, allow=robots.allowed)
-    base = dict(final_url=res.final_url, http_status=res.status, elapsed_ms=res.elapsed_ms, ts=datetime.now(timezone.utc))
+    base = dict(final_url=res.final_url, http_status=res.status, elapsed_ms=res.elapsed_ms, ts=datetime.now(UTC))
     if res.error and res.error.startswith("redirect target disallowed"):
         return _row(run_id, slot, shop, p, status="robots_disallowed", error=res.error, **base)
     if res.blocked:
@@ -234,7 +234,7 @@ async def run_collection(
     transport: httpx.AsyncBaseTransport | None = None,
     limiter_factory: Callable[[float], DomainLimiter] | None = None,
 ) -> dict:
-    started = datetime.now(timezone.utc)
+    started = datetime.now(UTC)
     run_id = f"{slot.label}__{runner}"
     blocked = storage.load_blocked(paths)
     shops = select_shops(cfg, runner, only)
@@ -280,7 +280,7 @@ async def run_collection(
         "runner": runner,
         "scheduled": slot.scheduled,
         "started_at": started.isoformat(timespec="seconds"),
-        "finished_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "finished_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "collector_version": __version__,
         "shops": {
             r.shop: {

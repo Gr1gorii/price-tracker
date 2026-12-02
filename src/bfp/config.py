@@ -171,7 +171,7 @@ class ShopsFile(BaseModel):
     shops: list[Shop]
 
     @model_validator(mode="after")
-    def _unique(self) -> "ShopsFile":
+    def _unique(self) -> ShopsFile:
         names = [s.name for s in self.shops]
         dupes = {n for n in names if names.count(n) > 1}
         if dupes:

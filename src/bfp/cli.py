@@ -28,7 +28,7 @@ def _setup(verbose: bool = False):
     return paths, load_config(paths)
 
 
-def _shops_arg(shops: Optional[str]) -> list[str] | None:
+def _shops_arg(shops: str | None) -> list[str] | None:
     return [s.strip() for s in shops.split(",") if s.strip()] if shops else None
 
 
@@ -97,11 +97,11 @@ def gate(
 
 @app.command()
 def collect(
-    shops: Optional[str] = typer.Option(None, help="Comma-separated shop names (default: all enabled for this runner)"),
+    shops: str | None = typer.Option(None, help="Comma-separated shop names (default: all enabled for this runner)"),
     runner: str = typer.Option("local", help="actions | local | server"),
-    slot: Optional[str] = typer.Option(None, help="Slot label from `bfp gate`; default: current slot or a manual label"),
+    slot: str | None = typer.Option(None, help="Slot label from `bfp gate`; default: current slot or a manual label"),
     scheduled: bool = typer.Option(False, help="Apply the gate: collect only inside a slot window, once per slot"),
-    limit: Optional[int] = typer.Option(None, help="Max products per shop"),
+    limit: int | None = typer.Option(None, help="Max products per shop"),
     force: bool = typer.Option(False, help="Re-collect shops already done in this slot"),
     verbose: bool = typer.Option(False, "-v"),
 ):
@@ -163,8 +163,8 @@ def probe(
 @app.command()
 def sitemap(
     shop: str,
-    pattern: Optional[str] = typer.Option(None, help="Regex for product URLs (default: shop.product_url_pattern)"),
-    keywords: Optional[str] = typer.Option(None, help="Comma-separated words that must appear in the URL"),
+    pattern: str | None = typer.Option(None, help="Regex for product URLs (default: shop.product_url_pattern)"),
+    keywords: str | None = typer.Option(None, help="Comma-separated words that must appear in the URL"),
     limit: int = typer.Option(500),
     max_sitemaps: int = typer.Option(20, help="Max sitemap files to download"),
     enrich: int = typer.Option(0, help="Fetch N candidate pages to fill title/EAN/price"),
@@ -183,7 +183,7 @@ def sitemap(
 def listing(
     shop: str,
     urls: list[str] = typer.Argument(..., help="Category/listing page URLs (or @file with one URL per line)"),
-    pattern: Optional[str] = typer.Option(None, help="Regex for product URLs (default: shop.product_url_pattern)"),
+    pattern: str | None = typer.Option(None, help="Regex for product URLs (default: shop.product_url_pattern)"),
     limit: int = typer.Option(500),
 ):
     """Product URLs linked from listing pages → candidates/<shop>.csv (for shops without product sitemaps)."""
@@ -238,9 +238,9 @@ def sql(query: str):
 
 @app.command()
 def check(
-    date_from: Optional[str] = typer.Option(None, "--from", help="YYYY-MM-DD (Rome), filter output"),
-    date_to: Optional[str] = typer.Option(None, "--to", help="YYYY-MM-DD (Rome)"),
-    history_url: Optional[str] = typer.Option(None, help="URL for chart (a); default: worst flagged episode"),
+    date_from: str | None = typer.Option(None, "--from", help="YYYY-MM-DD (Rome), filter output"),
+    date_to: str | None = typer.Option(None, "--to", help="YYYY-MM-DD (Rome)"),
+    history_url: str | None = typer.Option(None, help="URL for chart (a); default: worst flagged episode"),
 ):
     """Compliance check → reports/compliance.csv, episodes.csv and 3 PNGs."""
     from bfp import compliance
@@ -251,7 +251,7 @@ def check(
     _report_check(paths, cfg, df, obs, eps, history_url)
 
 
-def _d(s: Optional[str]) -> date | None:
+def _d(s: str | None) -> date | None:
     return date.fromisoformat(s) if s else None
 
 

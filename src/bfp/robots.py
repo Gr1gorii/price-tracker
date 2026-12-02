@@ -22,7 +22,7 @@ class Rule:
     regex: re.Pattern
 
     @classmethod
-    def build(cls, allow: bool, pattern: str) -> "Rule":
+    def build(cls, allow: bool, pattern: str) -> Rule:
         pat = unquote(pattern)
         anchored = pat.endswith("$")
         if anchored:
@@ -92,7 +92,7 @@ class Robots:
     _rules: list[Rule] = field(default_factory=list)
 
     @classmethod
-    def from_text(cls, origin_: str, text: str, ua_token: str, http_status: int | None = 200) -> "Robots":
+    def from_text(cls, origin_: str, text: str, ua_token: str, http_status: int | None = 200) -> Robots:
         rp = RobotFileParser()
         rp.set_url(origin_ + "/robots.txt")
         rp.parse(text.splitlines())

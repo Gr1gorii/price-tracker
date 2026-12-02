@@ -14,7 +14,7 @@ import json
 import subprocess
 import sys
 from dataclasses import asdict, dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timezone, UTC
 from pathlib import Path
 
 import joblib
@@ -123,9 +123,9 @@ def train(data: Path, out: Path, cfg: Config) -> dict:
 
     model = make_model(cfg).fit(X, y)
     data_sha = hashlib.sha256(Path(data).read_bytes()).hexdigest()
-    version = f"{datetime.now(timezone.utc):%Y%m%d}-{data_sha[:8]}"
+    version = f"{datetime.now(UTC):%Y%m%d}-{data_sha[:8]}"
     meta = {
-        "version": version, "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "git_sha": git_sha(),
+        "version": version, "created_at": datetime.now(UTC).isoformat(timespec="seconds"), "git_sha": git_sha(),
         "data": {"path": str(data), "sha256": data_sha, "rows": int(len(X)), "positive_rate": round(float(y.mean()), 4),
                  "start_dates": [str(start.min().date()), str(start.max().date())]},
         "features": {"numeric": F.NUMERIC, "categorical": F.CATEGORICAL, "known_shops": sorted(X.shop.unique()),

@@ -23,7 +23,7 @@ class Renderer:
         self.limiter = limiter
         self._pw = self._browser = self._context = None
 
-    async def __aenter__(self) -> "Renderer":
+    async def __aenter__(self) -> Renderer:
         try:
             from playwright.async_api import async_playwright
         except ImportError as e:
