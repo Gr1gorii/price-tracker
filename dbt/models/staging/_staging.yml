@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: stg_observations
+    description: >
+      Successful readings of product pages with typed price fields, the Rome date, whether the
+      product could be bought and whether the page showed a discount. A page read twice in the
+      same run keeps the later reading.
+    columns:
+      - name: observation_id
+        description: Hash of url and slot.
+        data_tests: [unique, not_null]
+      - name: shop
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["euronics", "lookfantastic", "notino", "tigota", "toyscenter", "unieuro"]
+      - name: url
+        data_tests: [not_null]
+      - name: local_date
+        description: Date in Europe/Rome of the moment the page was read.
+        data_tests: [not_null]
+      - name: price
+        description: Price the page charged, in euro.
+        data_tests:
+          - not_null
+          - positive
+      - name: prev_price
+        description: Crossed-out previous price shown next to the price, if any.
+      - name: list_price
+        description: Recommended retail price shown by the page; not treated as an announced reduction.
+      - name: low30_shown
+        description: The page's own "lowest price of the last 30 days", if it shows one.
+      - name: pct_shown
+        description: Discount percentage shown by the page, if any.
+      - name: purchasable
+        description: False when the page said OutOfStock, SoldOut or Discontinued; unknown stock counts as purchasable.
+        data_tests: [not_null]
+      - name: has_discount
+        description: The page announced a reduction, with a crossed-out price above the price or a positive percentage.
+        data_tests: [not_null]
