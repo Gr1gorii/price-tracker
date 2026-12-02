@@ -11,7 +11,9 @@ make dbt-docs    # static documentation with the lineage graph: dbt/target/stati
 ```
 
 Stack: dbt Core 1.12 with the DuckDB adapter, reading the Parquet files in `data/observations`
-directly. No warehouse or account is needed.
+directly. No warehouse or account is needed. The generated documentation, with the lineage graph
+and every model's columns and tests, is published at
+[gr1gorii.github.io/price-tracker/dbt](https://gr1gorii.github.io/price-tracker/dbt/).
 
 ## 1. Lineage
 
@@ -115,7 +117,8 @@ published numbers change:
 1. `dbt parse`;
 2. `dbt build`: models, unit tests, data tests, contract and the parity tests, in UTC;
 3. `git diff --exit-code exports/bi`: the committed exports match the models;
-4. `dbt docs generate --static`, uploaded as an artifact.
+4. `dbt docs generate --static`, uploaded as an artifact. The `pages` workflow builds the same
+   documentation and publishes it with the project website.
 
 ## 7. What dbt does not replace
 

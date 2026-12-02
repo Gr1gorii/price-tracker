@@ -1,6 +1,7 @@
 # Are Black Friday discounts real? Italy 2026
 
-Published report: [price-tracker](https://gr1gorii.github.io/price-tracker/)
+Project website: [gr1gorii.github.io/price-tracker](https://gr1gorii.github.io/price-tracker/)
+(the dbt documentation with the lineage graph is at [/dbt/](https://gr1gorii.github.io/price-tracker/dbt/))
 
 [![tests](https://github.com/Gr1gorii/price-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/tests.yml)
 [![ml](https://github.com/Gr1gorii/price-tracker/actions/workflows/ml.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/ml.yml)
