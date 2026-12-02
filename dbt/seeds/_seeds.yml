@@ -1,0 +1,14 @@
+version: 2
+
+seeds:
+  - name: shops
+    description: Display names and sectors of the six shops.
+    config:
+      column_types:
+        shop: varchar
+        shop_name: varchar
+        domain: varchar
+        sector: varchar
+    columns:
+      - name: shop
+        data_tests: [unique, not_null]

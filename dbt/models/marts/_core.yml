@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: dim_shops
+    description: One row per shop with its name, sector and what the collection saw.
+    columns:
+      - name: shop
+        data_tests: [unique, not_null]
+      - name: product_urls
+        data_tests: [not_null]
+      - name: pct_readings_with_low30
+        description: Share of readings where the page showed its own 30-day lowest price.
+
+  - name: dim_products
+    description: One row per product URL with the latest title, first and last day seen and whether it ever wore a label.
+    columns:
+      - name: url
+        data_tests: [unique, not_null]
+      - name: shop
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_shops')
+                field: shop
+
