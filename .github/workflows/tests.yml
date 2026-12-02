@@ -14,4 +14,6 @@ jobs:
         with:
           enable-cache: true
       - run: uv sync --frozen
+      - name: Lint
+        run: uvx ruff@0.14.0 check src scripts tests
       - run: uv run pytest
