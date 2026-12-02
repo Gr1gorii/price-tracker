@@ -1,0 +1,57 @@
+name: pages
+
+# Publishes the project website (website/) at the site root and the dbt documentation, with the
+# lineage graph, at /dbt/. Built in CI so the dbt docs carry no local paths.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "website/**"
+      - "dbt/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --group dbt
+      - name: Build the dbt models
+        run: uv run --group dbt dbt build --project-dir dbt --profiles-dir dbt
+      - name: Generate the dbt docs
+        run: uv run --group dbt dbt docs generate --project-dir dbt --profiles-dir dbt --static
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/dbt
+          cp website/index.html _site/index.html
+          cp dbt/target/static_index.html _site/dbt/index.html
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
