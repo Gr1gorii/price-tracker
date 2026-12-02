@@ -1,0 +1,41 @@
+name: dbt
+
+on:
+  push:
+    paths:
+      - "dbt/**"
+      - "data/observations/**"
+      - "exports/label_episodes.csv"
+      - "exports/bi/**"
+      - "docs/report_numbers.json"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".github/workflows/dbt.yml"
+  pull_request:
+    paths:
+      - "dbt/**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: UTC   # the models convert time zones explicitly; running in UTC checks that
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --group dbt
+      - name: Parse
+        run: uv run --group dbt dbt parse --project-dir dbt --profiles-dir dbt
+      - name: Build models and run unit, data and parity tests
+        run: uv run --group dbt dbt build --project-dir dbt --profiles-dir dbt
+      - name: The committed BI exports are up to date
+        run: git diff --exit-code --stat exports/bi
+      - name: Docs
+        run: uv run --group dbt dbt docs generate --project-dir dbt --profiles-dir dbt --static
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dbt-docs
+          path: dbt/target/static_index.html
