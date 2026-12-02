@@ -6,7 +6,7 @@ sdk: static
 app_file: index.html
 pinned: false
 license: gpl-3.0
-short_description: Does a discount label give a real saving? Scored in your browser.
+short_description: Does a discount label give a real saving?
 ---
 
 # Empty discount label scorer
