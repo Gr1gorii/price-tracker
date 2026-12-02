@@ -17,3 +17,24 @@ models:
       - name: basket_change_pct
         description: Black Friday basket of compared products against the same basket at the month-before lows.
 
+  - name: real_deals_by_day
+    description: One row per shop and Black Week day, plus a row per day for all shops together (shop = all).
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: ["shop", "day"]
+    columns:
+      - name: pct_cheaper
+        data_tests:
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 100
+
+  - name: black_friday_by_category
+    description: Black Friday against the month before, by shop and category.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: ["shop", "category"]
+
