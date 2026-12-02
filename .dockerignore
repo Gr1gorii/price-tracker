@@ -1,0 +1,10 @@
+# The scoring image needs only the package, the lock file and the model; everything else stays out
+# of the build context (the data alone is over 30 MB, and a local .venv must never be copied).
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+!ml/artifacts/
+**/__pycache__
+**/*.pyc
