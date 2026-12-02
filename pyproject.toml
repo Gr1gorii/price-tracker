@@ -29,6 +29,11 @@ analysis = [
     "scikit-learn>=1.9.1",
 ]
 dev = ["pytest>=8", "respx>=0.21"]
+ml = [
+    "fastapi>=0.165.0",
+    "scikit-learn>=1.9.1",
+    "uvicorn>=0.55.0",
+]
 
 [build-system]
 requires = ["hatchling"]
