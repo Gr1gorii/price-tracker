@@ -33,3 +33,10 @@ sources:
       - name: label_episodes
         meta:
           external_location: "read_csv('exports/label_episodes.csv', header = true)"
+
+  - name: published
+    description: Numbers published in docs/report.md, written by scripts/report.py.
+    tables:
+      - name: report_numbers
+        meta:
+          external_location: "read_text('docs/report_numbers.json')"
