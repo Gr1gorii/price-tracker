@@ -20,7 +20,7 @@ The same study from three angles:
 
 | Document | Focus |
 |---|---|
-| [Data analysis](docs/data-analysis.md) | SQL (DuckDB) on the raw collection, data quality checks, KPI scorecard, BI-ready exports in [`exports/`](exports) |
+| [Data analysis](docs/data-analysis.md) | SQL (DuckDB) on the raw collection, data quality checks, KPI scorecard, BI-ready exports in [`exports/`](exports) and a [dashboard specification](docs/bi-dashboard.md) with measures in DAX and Tableau |
 | [Analytics engineering](docs/analytics-engineering.md) | dbt project on DuckDB: staging, intermediate and mart models, the Python label checker rewritten in SQL and tested equal on all 882 labels, unit tests, a model contract, BI exports, CI |
 | [Data science](docs/data-science.md) | Within-product price effect with product fixed effects and bootstrap intervals; a classifier for empty discount labels with grouped and leave-one-shop-out validation |
 | [Business analysis](docs/business-analysis.md) | Stakeholders, recommendations, KPI framework, requirements for a monitoring service, process, costs, risks, roadmap |
