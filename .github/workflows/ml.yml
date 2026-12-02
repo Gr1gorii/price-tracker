@@ -1,0 +1,59 @@
+name: ml
+
+on:
+  push:
+    paths:
+      - "src/bfp/ml/**"
+      - "tests/test_ml.py"
+      - "exports/label_episodes.csv"
+      - "ml/**"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".github/workflows/ml.yml"
+  pull_request:
+    paths:
+      - "src/bfp/ml/**"
+      - "ml/**"
+  workflow_dispatch:
+
+jobs:
+  test-and-train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --group ml
+      - name: Tests
+        run: uv run --group ml pytest tests/test_ml.py -q
+      - name: Train with quality gates (fails the job if a gate fails)
+        run: uv run --group ml python -m bfp.ml.train --out build/model
+      - name: Compare with the committed model
+        run: |
+          python3 - <<'EOF'
+          import json
+          new = json.load(open("build/model/metadata.json"))["metrics"]["cv_grouped_by_product"]
+          old = json.load(open("ml/artifacts/metadata.json"))["metrics"]["cv_grouped_by_product"]
+          print(f"ROC AUC committed {old['roc_auc']}, retrained {new['roc_auc']}")
+          assert new["roc_auc"] >= old["roc_auc"] - 0.01, "retrained model is worse than the committed one"
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: model
+          path: build/model
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test-and-train
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -f ml/Dockerfile -t bfp-scorer .
+      - name: Smoke test
+        run: |
+          docker run -d --name scorer -p 8000:8000 bfp-scorer
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:8000/health && break; sleep 1; done
+          curl -fs -X POST http://127.0.0.1:8000/score -H 'content-type: application/json' \
+            -d '{"shop":"notino","category":"beauty","price":15.12,"previous_price":18.9,"low30_shown":13.4}'
+          docker logs scorer
