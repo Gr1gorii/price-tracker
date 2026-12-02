@@ -38,3 +38,9 @@ models:
           arguments:
             columns: ["shop", "category"]
 
+  - name: daily_shop_kpis
+    description: One row per shop and day for dashboards; the same table as exports/daily_shop_kpis.csv.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: ["shop", "day"]
