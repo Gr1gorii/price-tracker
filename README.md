@@ -3,6 +3,7 @@
 Published report: [price-tracker](https://gr1gorii.github.io/price-tracker/)
 
 [![tests](https://github.com/Gr1gorii/price-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/tests.yml)
+[![ml](https://github.com/Gr1gorii/price-tracker/actions/workflows/ml.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/ml.yml)
 
 Since the EU Omnibus directive (Italy: art. 17-bis Codice del Consumo), an announced price
 reduction must be computed from the **lowest price the seller applied in the previous 30 days**.
@@ -97,6 +98,17 @@ uv run bfp sql "select shop, status, count(*) from observations group by all"
 uv run bfp demo                              # checker + charts on SYNTHETIC data → reports/demo/
 uv run bfp hypotheses                        # pre-registered hypotheses → reports/hypotheses.md
 uv run bfp unblock <shop>                    # after re-checking a shop that blocked us
+```
+
+### Analysis and model
+
+```bash
+uv run python scripts/report.py                          # docs/report.md numbers and figures
+uv run python scripts/da_analysis.py                     # SQL in sql/, exports/, docs/data-analysis.md
+uv run --group analysis python scripts/ds_models.py      # docs/data-science.md numbers and figures
+uv run --group ml python -m bfp.ml.train                 # model with quality gates -> ml/artifacts/
+uv run --group ml uvicorn bfp.ml.serve:app --port 8000   # scoring API
+uv run --group ml python -m bfp.ml.monitor <labels.csv>  # batch scores and drift report
 ```
 
 ### Schedule (GitHub Actions)
