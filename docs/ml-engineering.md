@@ -80,6 +80,7 @@ docker build -f ml/Dockerfile -t bfp-scorer . && docker run -p 8000:8000 bfp-sco
 
 | Endpoint | |
 |---|---|
+| `GET /` | redirects to the interactive API docs (`/docs`) |
 | `GET /health` | status and model version |
 | `GET /model` | metadata: data hash, features, threshold, metrics, gates |
 | `POST /score` | one page |
@@ -116,20 +117,35 @@ category and an announced discount above the training range.
 Almost all of the time of a single request is fixed overhead (building a DataFrame, the sklearn
 pipeline call), so a crawler should send pages in batches.
 
-The container runs as a non-root user, installs dependencies from the lock file before copying
-the code (so code changes do not reinstall them), and has a health check. `joblib` files can
+The container runs as a non-root user (uid 1000), installs dependencies from the lock file before
+copying the code (so code changes do not reinstall them), and has a health check. A
+`.dockerignore` keeps the build context to the package, the lock file and the model, so the 30 MB
+of data and any local virtual environment never reach the image. `joblib` files can
 execute code when loaded, so the service only loads artifacts produced by `train.py` in CI.
+
+### Live demo
+
+The same image runs as a [Hugging Face Space](https://huggingface.co/docs/hub/spaces-sdks-docker)
+(Docker SDK, free CPU hardware). [`ml/space/deploy.py`](../ml/space/deploy.py) assembles the Space
+(the Dockerfile at its root, the [Space card](../ml/space/README.md), the package, the lock file
+and the committed model) and uploads it; [`.github/workflows/space.yml`](../.github/workflows/space.yml)
+runs it after every green `ml` workflow on `main`, so the demo only ever serves a model that
+passed the tests, the quality gates and the container smoke test.
+
+Setup, once: create a Space write token on Hugging Face, add it to the GitHub repository as the
+secret `HF_TOKEN`, and add the repository variable `HF_SPACE` (for example
+`<user>/discount-label-scorer`). Without them the workflow is skipped.
 
 ## 5. Tests
 
-`tests/test_ml.py` (17 tests, skipped when the `ml` group is not installed):
+`tests/test_ml.py` (18 tests, skipped when the `ml` group is not installed):
 
 * **Feature contract**: crossed-out price and percentage-only pages, a crossed-out price below
   the price is not a label, non-positive prices are rejected, training and serving give identical
   features for the same page.
 * **Training**: gates pass and files are written, training is deterministic (same metrics and
   threshold twice), a failed gate writes no model.
-* **API**: health and model info, a valid probability and decision, unknown shop warning, three
+* **API**: the root opens the docs, health and model info, a valid probability and decision, unknown shop warning, three
   invalid inputs return 422, batch results equal single results.
 * **Drift**: PSI is near zero on the training distribution and raises an alert on a shifted
   feature.
@@ -183,9 +199,17 @@ training data or the dependencies:
 4. upload the new artifact;
 5. build the Docker image, start it, and call `/health` and `/score` as a smoke test.
 
+When that workflow succeeds on `main`, [`space.yml`](../.github/workflows/space.yml) deploys the
+same commit to the Hugging Face Space (if configured).
+
 ## 8. Limits
 
 * 882 labels from four shops in one season: enough to show the pipeline, not to deploy to new
   shops (see the leave-one-shop-out results in the [data science](data-science.md) document).
 * The target comes from my own twice-daily observations, so it inherits their limits.
 * No online learning and no feedback loop from users; retraining is batch and manual.
+* The model sees one page and no history. The [survival analysis](survival-analysis.md) shows that
+  the time since the product's previous label is the strongest single signal (a label that
+  follows another within 30 days is empty in 85% of cases, against 7%). A service that stores
+  price history should add it as a feature; it would change the feature contract, so it belongs
+  in a new model version with its own gates.
