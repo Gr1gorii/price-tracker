@@ -4,6 +4,7 @@ Published report: [price-tracker](https://gr1gorii.github.io/price-tracker/)
 
 [![tests](https://github.com/Gr1gorii/price-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/tests.yml)
 [![ml](https://github.com/Gr1gorii/price-tracker/actions/workflows/ml.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/ml.yml)
+[![dbt](https://github.com/Gr1gorii/price-tracker/actions/workflows/dbt.yml/badge.svg)](https://github.com/Gr1gorii/price-tracker/actions/workflows/dbt.yml)
 
 Since the EU Omnibus directive (Italy: art. 17-bis Codice del Consumo), an announced price
 reduction must be computed from the **lowest price the seller applied in the previous 30 days**.
@@ -20,6 +21,7 @@ The same study from three angles:
 | Document | Focus |
 |---|---|
 | [Data analysis](docs/data-analysis.md) | SQL (DuckDB) on the raw collection, data quality checks, KPI scorecard, BI-ready exports in [`exports/`](exports) |
+| [Analytics engineering](docs/analytics-engineering.md) | dbt project on DuckDB: staging, intermediate and mart models, the Python label checker rewritten in SQL and tested equal on all 882 labels, unit tests, a model contract, BI exports, CI |
 | [Data science](docs/data-science.md) | Within-product price effect with product fixed effects and bootstrap intervals; a classifier for empty discount labels with grouped and leave-one-shop-out validation |
 | [Business analysis](docs/business-analysis.md) | Stakeholders, recommendations, KPI framework, requirements for a monitoring service, process, costs, risks, roadmap |
 | [ML engineering](docs/ml-engineering.md) | The classifier as software: shared feature contract, quality-gated training, versioned artifact, FastAPI service in Docker, drift monitoring, tests and CI |
@@ -105,6 +107,7 @@ uv run bfp unblock <shop>                    # after re-checking a shop that blo
 ```bash
 uv run python scripts/report.py                          # docs/report.md numbers and figures
 uv run python scripts/da_analysis.py                     # SQL in sql/, exports/, docs/data-analysis.md
+uv run --group dbt dbt build --project-dir dbt --profiles-dir dbt   # dbt models, tests, exports/bi/
 uv run --group analysis python scripts/ds_models.py      # docs/data-science.md numbers and figures
 uv run --group ml python -m bfp.ml.train                 # model with quality gates -> ml/artifacts/
 uv run --group ml uvicorn bfp.ml.serve:app --port 8000   # scoring API
