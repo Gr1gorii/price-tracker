@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Friday Price Audit</title>
+<meta name="description" content="A data project that checked 882 Black Friday discount labels in Italian online shops against the lowest price of the previous 30 days.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Black Friday Price Audit">
+<meta property="og:description" content="882 Black Friday discount labels in Italian online shops, checked against the lowest price of the previous 30 days.">
+<meta property="og:url" content="https://gr1gorii.github.io/price-tracker/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: one long argument in a reading column; charts and the pipeline break out wider; a quiet sticky section bar.
+   Palette: cool thermal-receipt paper, green-black ink, sale-label red for what shops announce, a plain blue for what the price history shows.
+   Type: Titillium Web (the Italian public-sector typeface) for headings, numbers and UI; Lora for running text. Single light theme by choice. */
+:root {
+  --ground: #F3F5F4;
+  --surface: #FFFFFF;
+  --ink: #17201D;
+  --muted: #56625E;
+  --rule: #D3DBD8;
+  --claim: #C4352B;
+  --real: #1D5FA6;
+  --same: #9AA7A2;
+  --real-tint: rgba(29, 95, 166, 0.10);
+  --on-claim: #FFFFFF;
+  --font-head: "Titillium Web", "Segoe UI", "Helvetica Neue", Helvetica, sans-serif;
+  --font-text: "Lora", Georgia, "Times New Roman", serif;
+  --text-col: 42rem;
+  --wide-col: 70rem;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 10; background: var(--ground);
+}
+h1, h2, h3, .ui { font-family: var(--font-head); text-wrap: balance; }
+h1, h2, h3 { margin: 0; color: var(--ink); }
+p { margin: 0; }
+a { color: var(--real); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--real); outline-offset: 3px; border-radius: 2px; }
+.num { font-family: var(--font-head); font-variant-numeric: tabular-nums; }
+s.was { color: var(--claim); text-decoration-thickness: 2px; }
+
+.wrap {
+  max-width: var(--wide-col); margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* section bar */
+.bar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: var(--ground); border-bottom: 1px solid var(--rule);
+}
+.bar .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 3.5rem; }
+.bar .who { font-family: var(--font-head); font-weight: 700; font-size: 1rem; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.bar nav { position: relative; margin-left: auto; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.bar nav::-webkit-scrollbar { display: none; }
+.bar nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0.9rem 0; }
+.bar nav a { font-family: var(--font-head); font-size: 0.95rem; font-weight: 600; color: var(--muted); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
+.bar nav a:hover, .bar nav a[aria-current="true"] { color: var(--ink); }
+.bar .mark {
+  position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--claim);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* opening */
+.open { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3rem, 6vw, 5rem); }
+.open .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 3.5rem); align-items: start; }
+.when { font-family: var(--font-head); font-size: 0.95rem; color: var(--muted); margin-bottom: 1rem; }
+h1 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.08; font-weight: 700; letter-spacing: -0.01em; }
+.lede { margin-top: 1.25rem; font-size: 1.125rem; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 0.55rem 1.25rem; margin: 1.75rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.facts dt { font-family: var(--font-head); color: var(--muted); font-size: 0.95rem; }
+.facts dd { margin: 0; font-family: var(--font-head); font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; min-width: 0; }
+.facts dd.stack { font-weight: 400; }
+.acts { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; margin-top: 1.75rem; }
+.btn {
+  display: inline-block; font-family: var(--font-head); font-weight: 700; font-size: 1rem;
+  background: var(--ink); color: var(--surface); text-decoration: none; padding: 0.7rem 1.15rem; border-radius: 3px;
+  transition: background 0.2s;
+}
+.btn:hover { background: var(--real); }
+.acts .plain { font-family: var(--font-head); font-weight: 600; }
+
+.case { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.25rem 1.25rem 1rem; margin: 0; min-width: 0; }
+.case h2 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+.case .sub { font-family: var(--font-head); color: var(--muted); font-size: 0.95rem; margin-top: 0.15rem; }
+.key { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin: 0.9rem 0 0.4rem; padding: 0; list-style: none; font-family: var(--font-head); font-size: 0.9rem; color: var(--muted); }
+.key li { display: flex; align-items: center; gap: 0.45rem; }
+.sw { display: inline-block; width: 1.4rem; height: 0; border-top: 2px solid var(--ink); }
+.sw.was { border-top: 2px dashed var(--claim); }
+.sw.low { height: 0.7rem; border: 0; border-bottom: 2px solid var(--real); background: var(--real-tint); }
+.sw.dot { width: 0.7rem; height: 0.7rem; border: 0; border-radius: 50%; background: var(--real); }
+.sw.ring { width: 0.7rem; height: 0.7rem; border: 2px solid var(--claim); border-radius: 50%; background: var(--surface); }
+.sw.sq { width: 0.8rem; height: 0.8rem; border: 0; border-radius: 2px; }
+.case figcaption { margin-top: 0.75rem; font-size: 0.98rem; }
+.case figcaption strong { font-weight: 600; }
+#story { position: relative; width: 100%; }
+#story svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: var(--font-head); }
+.axis text { fill: var(--muted); font-size: 12px; }
+.axis line { stroke: var(--rule); }
+.axis .bf { fill: var(--ink); font-weight: 700; }
+
+/* animation of the opening chart: one sequence, on load only */
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes show { to { opacity: 1; } }
+@keyframes grow { to { transform: scaleX(1); } }
+@keyframes drop { to { opacity: 1; transform: translateY(0); } }
+.play .price { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.7s cubic-bezier(0.45, 0, 0.25, 1) 0.25s forwards; }
+.play .wasline { opacity: 0; animation: show 0.5s ease-out 1.4s forwards; }
+.play .band { transform: scaleX(0); transform-origin: left center; transform-box: fill-box; animation: grow 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1.9s forwards; }
+.play .lowg { opacity: 0; animation: show 0.45s ease-out 2.6s forwards; }
+.play .tag { opacity: 0; transform: translateY(-10px); animation: drop 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) 3.0s forwards; }
+.play .gapg { opacity: 0; animation: show 0.45s ease-out 3.5s forwards; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .play .price, .play .wasline, .play .band, .play .lowg, .play .tag, .play .gapg { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; }
+  .bar .mark { transition: none; }
+}
+
+/* sections */
+section.part { padding-block: clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--rule); }
+.part > .wrap > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.15; font-weight: 700; max-width: var(--text-col); }
+.intro { max-width: var(--text-col); margin-top: 0.9rem; }
+
+.finding { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: clamp(2.5rem, 5vw, 3.75rem); align-items: start; }
+.finding h3 { font-size: 1.4rem; line-height: 1.25; font-weight: 700; }
+.finding .say { display: grid; gap: 0.85rem; }
+.finding .say p:first-of-type { margin-top: 0.2rem; }
+.big { font-family: var(--font-head); font-size: 1.15rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.chart { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.1rem 1.25rem 1rem; min-width: 0; margin: 0; }
+.chart .title { font-family: var(--font-head); font-weight: 700; font-size: 1rem; }
+.chart .base { font-family: var(--font-head); color: var(--muted); font-size: 0.9rem; }
+details { margin-top: 0.9rem; border-top: 1px solid var(--rule); padding-top: 0.6rem; }
+summary { font-family: var(--font-head); font-size: 0.9rem; font-weight: 600; color: var(--muted); cursor: pointer; }
+summary:hover { color: var(--ink); }
+.tablebox { overflow-x: auto; margin-top: 0.6rem; }
+table { border-collapse: collapse; width: 100%; font-family: var(--font-head); font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 0.4rem 0.75rem 0.4rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); }
+td.r, th.r { text-align: right; }
+
+/* dumbbell */
+.dumb { margin-top: 0.9rem; display: grid; gap: 0.2rem; }
+.drow { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); align-items: center; gap: 0.75rem; min-height: 2.6rem; border-radius: 3px; transition: background 0.2s; }
+.drow:hover { background: var(--ground); }
+.drow.total { border-top: 1px solid var(--rule); margin-top: 0.3rem; padding-top: 0.3rem; }
+.dname { font-family: var(--font-head); font-weight: 600; font-size: 0.95rem; line-height: 1.2; }
+.dname span { display: block; font-weight: 400; color: var(--muted); font-size: 0.82rem; }
+.dtrack { position: relative; height: 2.2rem; margin-right: 1.2rem; }
+.dtrack .ln { position: absolute; top: 50%; height: 2px; background: var(--same); transform: translateY(-50%); }
+.dtrack .pt { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; transform: translate(-50%, -50%); }
+.dtrack .pt.real { background: var(--real); box-shadow: 0 0 0 2px var(--surface); z-index: 1; }
+.dtrack .pt.claim { background: var(--surface); border: 2.5px solid var(--claim); width: 16px; height: 16px; }
+.dtrack .v { position: absolute; top: -0.45rem; transform: translateX(-50%); font-family: var(--font-head); font-size: 0.8rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dtrack .v.lo { top: auto; bottom: -0.5rem; }
+.daxis { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.75rem; }
+.daxis .ticks { position: relative; height: 1.3rem; margin-right: 1.2rem; border-top: 1px solid var(--rule); }
+.daxis .ticks span { position: absolute; top: 0.2rem; transform: translateX(-50%); font-family: var(--font-head); font-size: 0.8rem; color: var(--muted); }
+
+/* stacked bars */
+.stack { margin-top: 0.9rem; display: grid; gap: 0.45rem; }
+.srow { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.75rem; align-items: center; }
+.srow.total { border-top: 1px solid var(--rule); padding-top: 0.55rem; margin-top: 0.15rem; }
+.sbar { display: flex; gap: 2px; height: 1.9rem; }
+.sbar i { display: flex; align-items: center; justify-content: center; font-style: normal; font-family: var(--font-head); font-size: 0.82rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--surface); min-width: 0; overflow: hidden; white-space: nowrap; transition: filter 0.2s; }
+.sbar i:first-child { border-radius: 3px 0 0 3px; }
+.sbar i:last-child { border-radius: 0 3px 3px 0; }
+.sbar i.c { background: var(--real); }
+.sbar i.s { background: var(--same); color: var(--ink); }
+.sbar i.p { background: var(--claim); }
+.sbar i:hover { filter: brightness(1.08); }
+
+/* cadence columns */
+.cols { margin-top: 1rem; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.6rem; align-items: end; height: 13rem; position: relative; border-bottom: 1px solid var(--rule); }
+.col { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+.col .v { font-family: var(--font-head); font-weight: 700; font-size: 0.95rem; font-variant-numeric: tabular-nums; margin-bottom: 0.25rem; }
+.col b { display: block; width: 72%; max-width: 4rem; border-radius: 4px 4px 0 0; transition: filter 0.2s; }
+.col b:hover { filter: brightness(1.08); }
+.col.in b { background: var(--claim); }
+.col.out b { background: var(--real); }
+.collab { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.6rem; margin-top: 0.4rem; font-family: var(--font-head); font-size: 0.82rem; color: var(--muted); text-align: center; line-height: 1.25; }
+.groups { display: grid; grid-template-columns: 4fr 1fr; gap: 0.6rem; margin-top: 0.6rem; font-family: var(--font-head); font-size: 0.85rem; line-height: 1.25; }
+.groups span { border-top: 2px solid var(--claim); padding-top: 0.35rem; }
+.groups span + span { border-top-color: var(--real); }
+
+/* pipeline */
+.steps { list-style: none; margin: clamp(2rem, 4vw, 3rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; counter-reset: step; position: relative; }
+.steps li { counter-increment: step; padding: 0 1.1rem 0 0; position: relative; min-width: 0; }
+.steps li::before {
+  content: counter(step); display: flex; align-items: center; justify-content: center;
+  width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--ground); border: 2px solid var(--ink);
+  font-family: var(--font-head); font-weight: 700; font-size: 1rem; position: relative; z-index: 1;
+}
+.steps li::after { content: ""; position: absolute; top: 1.05rem; left: 2.1rem; right: 0; height: 2px; background: var(--rule); }
+.steps li:last-child::after { display: none; }
+.steps h3 { font-size: 1.2rem; font-weight: 700; margin-top: 0.9rem; }
+.steps p { font-size: 0.98rem; margin-top: 0.4rem; }
+.steps .tools { font-family: var(--font-head); font-size: 0.88rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.4; }
+.steps .fig { font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; margin-top: 0.7rem; font-variant-numeric: tabular-nums; }
+.runs { max-width: var(--text-col); margin-top: clamp(2rem, 4vw, 2.75rem); }
+
+/* roles */
+.roles { margin-top: clamp(1.75rem, 3vw, 2.5rem); overflow-x: auto; }
+.roles table { font-size: 1rem; min-width: 40rem; }
+.roles th { font-size: 0.9rem; }
+.roles td { padding: 0.95rem 1.25rem 0.95rem 0; }
+.roles td:first-child { font-weight: 700; white-space: nowrap; }
+.roles td:nth-child(2) { white-space: nowrap; }
+.roles td:nth-child(2) a { display: block; font-weight: 600; }
+.roles td:last-child { font-family: var(--font-text); font-size: 0.98rem; }
+
+/* method */
+.two { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 5vw, 4rem); margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+.two h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.6rem; }
+.plainlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.plainlist strong { font-family: var(--font-head); font-weight: 700; font-size: 1.02rem; display: block; }
+.limits { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.25rem; align-self: start; }
+.limits .plainlist { gap: 0.8rem; font-size: 0.98rem; }
+
+/* about */
+.foot { padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--rule); }
+.fine { font-family: var(--font-head); font-size: 0.88rem; color: var(--muted); overflow-wrap: anywhere; }
+
+/* tooltip */
+#tip {
+  position: fixed; z-index: 20; pointer-events: none; max-width: 16rem;
+  background: var(--ink); color: var(--surface); font-family: var(--font-head); font-size: 0.88rem; line-height: 1.35;
+  padding: 0.45rem 0.65rem; border-radius: 3px; opacity: 0; transform: translateY(4px);
+  transition: opacity 0.12s, transform 0.12s;
+}
+#tip.on { opacity: 1; transform: none; }
+[data-tip] { cursor: default; }
+
+@media (max-width: 960px) {
+  .open .wrap, .finding, .two { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .steps li { padding: 0 0 0 3.1rem; }
+  .steps li::before { position: absolute; left: 0; top: 0; }
+  .steps li::after { top: 2.1rem; left: 1.05rem; right: auto; width: 2px; height: calc(100% - 0.4rem); }
+  .steps h3 { margin-top: 0.25rem; }
+}
+@media (max-width: 560px) {
+  .bar .who { display: none; }
+  .bar nav { margin-left: 0; }
+  .drow, .daxis, .srow { grid-template-columns: 5.6rem minmax(0, 1fr); gap: 0.5rem; }
+  .dname { font-size: 0.88rem; }
+  .cols { height: 11rem; gap: 0.35rem; }
+  .collab { gap: 0.35rem; font-size: 0.75rem; }
+  .col .v { font-size: 0.85rem; }
+  .case, .chart { padding: 1rem 0.9rem 0.9rem; }
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="who" href="#top">Hryhorii Klymenko</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#findings">Findings</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#roles">By role</a></li>
+        <li><a href="#method">Method</a></li>
+      </ul>
+      <span class="mark" aria-hidden="true"></span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="open">
+    <div class="wrap">
+      <div>
+        <p class="when">Independent data project, Italy, October to December 2026</p>
+        <h1>I checked 882 Black Friday discount labels against what the shops charged in the month before</h1>
+        <p class="lede">Since 2023 an Italian shop that announces a price cut must count it from its lowest price of the previous 30 days. Shoppers cannot see that price history, so I collected it: twice a day for two months in six online shops. Then I measured every Black Week label against it.</p>
+        <dl class="facts">
+          <dt>Prices collected</dt><dd>247,604</dd>
+          <dt>Product pages</dt><dd>2,620 in six shops</dd>
+          <dt>Runs completed</dt><dd>681 of 714 scheduled</dd>
+          <dt>Stack</dt><dd class="stack">Python, SQL, dbt, DuckDB, pandas, statsmodels, scikit-learn, FastAPI, Docker, GitHub Actions</dd>
+        </dl>
+        <div class="acts">
+          <a class="btn" href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md">Read the full report</a>
+          <a class="plain" href="https://github.com/Gr1gorii/price-tracker">Open the code on GitHub</a>
+        </div>
+      </div>
+
+      <figure class="case">
+        <h2>One label, checked</h2>
+        <p class="sub">Mario Badescu Drying Lotion at Notino, daily price in euros</p>
+        <ul class="key" aria-hidden="true">
+          <li><span class="sw"></span>Price on the page</li>
+          <li><span class="sw was"></span>Crossed-out price</li>
+          <li><span class="sw low"></span>Lowest price in the 30 days before the label</li>
+        </ul>
+        <div id="story" role="img" aria-label="Price history from 14 October to 1 December 2026. The price was 13.40 euros in late October, jumped to 18.90 and 20.50 at the start of November, and on Black Friday it was 15.12 euros under a label of minus 20 percent from 18.90. The lowest price of the 30 days before the label was 13.40 euros."></div>
+        <figcaption>On Black Friday the page showed <span class="num"><s class="was">€18.90</s> €15.12</span>, a 20% discount. In the 30 days before that label started, the same product had sold for <span class="num">€13.40</span>. Measured the way the law counts it, the Black Friday price was <strong class="num">12.8% higher</strong>. The price had been raised on 2 and 3 November, three weeks before.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="part" id="findings">
+    <div class="wrap">
+      <h2>What the data showed</h2>
+      <p class="intro">Three results from the <a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md">report</a>. Each comes with its sample size; intervals and robustness checks are in the documents linked below.</p>
+
+      <div class="finding">
+        <div class="say">
+          <h3>The median label promised 25% off and gave 2%</h3>
+          <p class="big">Median label: <s class="was">-25%</s> real -2%</p>
+          <p>882 labels shown during Black Week had at least 25 days of price history behind them. Measured from the lowest price of the 30 days before each label, 77% started from a higher price and 48% gave no real saving at all.</p>
+          <p>Tigotà was the exception: 92% of its labels matched the rule. At Toys Center the figure was 1%.</p>
+        </div>
+        <figure class="chart">
+          <p class="title">Announced and real discount by shop</p>
+          <p class="base">Median per label, Black Week 20 November to 1 December</p>
+          <ul class="key" aria-hidden="true">
+            <li><span class="sw ring"></span>Announced on the label</li>
+            <li><span class="sw dot"></span>Real, against the 30-day low</li>
+          </ul>
+          <div class="dumb" id="dumb"></div>
+          <details>
+            <summary>Show the numbers</summary>
+            <div class="tablebox"><table id="dumb-table"></table></div>
+          </details>
+        </figure>
+      </div>
+
+      <div class="finding">
+        <div class="say">
+          <h3>One product in seven was cheaper on Black Friday than in the month before</h3>
+          <p class="big">14.6% cheaper, 34.3% more expensive</p>
+          <p>Ignoring labels completely: of 1,903 products on sale both on Black Friday and between 21 October and 19 November, few beat their own lowest price of that month. A basket of all of them cost 3.0% more on Black Friday.</p>
+          <p>Lookfantastic was the one shop where most prices really fell. Cyber Monday added nothing.</p>
+        </div>
+        <figure class="chart">
+          <p class="title">Black Friday price against the lowest price of the month before</p>
+          <p class="base">Share of products, differences under 1% count as the same</p>
+          <ul class="key" aria-hidden="true">
+            <li><span class="sw sq" style="background: var(--real)"></span>Cheaper</li>
+            <li><span class="sw sq" style="background: var(--same)"></span>About the same</li>
+            <li><span class="sw sq" style="background: var(--claim)"></span>More expensive</li>
+          </ul>
+          <div class="stack" id="stack"></div>
+          <details>
+            <summary>Show the numbers</summary>
+            <div class="tablebox"><table id="stack-table"></table></div>
+          </details>
+        </figure>
+      </div>
+
+      <div class="finding">
+        <div class="say">
+          <h3>Labels that come back within a month are almost always empty</h3>
+          <p class="big">85% empty after a recent label, 7% otherwise</p>
+          <p>Shops run short promotions back to back. When a label comes off, the price goes up, and a few days later the label returns. By then the 30-day low already contains the last promotion's price, so the new label saves nothing against what the product cost a week earlier.</p>
+          <p>A one-line rule built on this, "empty if the previous label ended less than 30 days ago", finds 98% of the empty labels from price history alone.</p>
+        </div>
+        <figure class="chart">
+          <p class="title">Labels with no real saving, by days since the product's previous label</p>
+          <p class="base">1,011 labels with enough history, all shops</p>
+          <div class="cols" id="cols"></div>
+          <div class="collab" id="collab" aria-hidden="true"></div>
+          <div class="groups" aria-hidden="true"><span>Previous label ended within 30 days</span><span>None in 30 days</span></div>
+          <details>
+            <summary>Show the numbers</summary>
+            <div class="tablebox"><table id="cols-table"></table></div>
+          </details>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="how">
+    <div class="wrap">
+      <h2>How the project works</h2>
+      <p class="intro">Five stages, each one a separate part of the repository with its own tests. The data moves through them in this order.</p>
+      <ol class="steps">
+        <li>
+          <h3>Collect</h3>
+          <p>A Python collector reads each product page at 08:00 and 20:00 Rome time: price, crossed-out price, shown discount and the shop's own 30-day low.</p>
+          <p class="tools">Python, httpx, selectolax, extruct</p>
+          <p class="fig">247,604 prices</p>
+        </li>
+        <li>
+          <h3>Store</h3>
+          <p>Every run writes one Parquet file per shop and commits it to the repository. DuckDB queries the files where they are.</p>
+          <p class="tools">Parquet, DuckDB, git</p>
+          <p class="fig">681 of 714 runs</p>
+        </li>
+        <li>
+          <h3>Model</h3>
+          <p>A dbt project turns raw readings into tested tables: daily prices, discount episodes, the 30-day low and each label's real discount.</p>
+          <p class="tools">dbt, SQL, DuckDB</p>
+          <p class="fig">66 data tests</p>
+        </li>
+        <li>
+          <h3>Analyse</h3>
+          <p>Bootstrap intervals, sign tests, fixed-effects price models and survival curves, tested against hypotheses written before Black Friday.</p>
+          <p class="tools">pandas, statsmodels, scikit-learn, matplotlib</p>
+          <p class="fig">5 hypotheses fixed on 4 Nov</p>
+        </li>
+        <li>
+          <h3>Serve</h3>
+          <p>A classifier scores a label from what the page shows. It ships only after quality checks, as a FastAPI service in Docker.</p>
+          <p class="tools">scikit-learn, FastAPI, Docker</p>
+          <p class="fig">ROC AUC 0.89</p>
+        </li>
+      </ol>
+      <p class="runs">Collection ran on three machines, because some shops refuse requests from data-centre addresses: GitHub Actions on a schedule, a small Linux server and a Mac. GitHub Actions also runs 165 Python tests, the dbt build and the model's quality checks on every push.</p>
+    </div>
+  </section>
+
+  <section class="part" id="roles">
+    <div class="wrap">
+      <h2>Where to look, by role</h2>
+      <p class="intro">The same data, written up for five kinds of work. Each document stands on its own.</p>
+      <div class="roles">
+        <table>
+          <thead><tr><th>Role</th><th>Start with</th><th>What it shows</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Data analyst</td>
+              <td><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md">Report</a><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/data-analysis.md">Data analysis</a><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/bi-dashboard.md">Dashboard spec</a></td>
+              <td>SQL on the raw collection, data quality checks, a KPI scorecard per shop, confidence intervals, and a star schema with measures in DAX and Tableau.</td>
+            </tr>
+            <tr>
+              <td>Analytics engineer</td>
+              <td><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/analytics-engineering.md">Analytics engineering</a></td>
+              <td>dbt models from raw Parquet to marts, 66 data tests, 6 unit tests and a model contract. The SQL label check equals the Python one on all 882 labels.</td>
+            </tr>
+            <tr>
+              <td>Data scientist</td>
+              <td><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/data-science.md">Data science</a><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/survival-analysis.md">Survival analysis</a><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/hypotheses.md">Hypotheses</a></td>
+              <td>Price effects with product fixed effects, a classifier validated by product and by shop, Kaplan-Meier curves and a stratified Cox model.</td>
+            </tr>
+            <tr>
+              <td>ML engineer</td>
+              <td><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/ml-engineering.md">ML engineering</a></td>
+              <td>A shared feature contract, training that stops if quality drops, a versioned model, a FastAPI service in Docker and a drift report.</td>
+            </tr>
+            <tr>
+              <td>Business analyst</td>
+              <td><a href="https://github.com/Gr1gorii/price-tracker/blob/main/docs/business-analysis.md">Business analysis</a></td>
+              <td>Stakeholders, four KPIs per shop, requirements and costs for a monitoring service, risks and a roadmap.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="method">
+    <div class="wrap">
+      <h2>How I kept the numbers honest</h2>
+      <div class="two">
+        <ul class="plainlist">
+          <li><strong>Hypotheses before data</strong>Five hypotheses and their pass or fail thresholds were written down on 4 November, before any Black Friday price existed.</li>
+          <li><strong>Polite collection</strong>robots.txt is checked before every request, there are at least 5 seconds between requests to one shop, and the collector stops when a shop blocks it. No logins, no CAPTCHA solving, no proxies. Only prices and product identifiers are stored.</li>
+          <li><strong>Two independent implementations</strong>The label check exists in Python and in SQL, and a test compares them on every label and field. Making them agree exposed a daylight-saving bug and a rounding difference.</li>
+          <li><strong>Published numbers under test</strong>The headline figures of the report are checked in CI against the models that produce them.</li>
+          <li><strong>Conservative by design</strong>Two readings a day can miss a lower price between them, so the measured 30-day low is an upper bound and the flags undercount.</li>
+        </ul>
+        <div class="limits">
+          <h3>What it cannot tell</h3>
+          <ul class="plainlist">
+            <li>Website prices only, six shops, one season. Labels with enough history came from four shops, mostly beauty and toys.</li>
+            <li>These are measurements of public prices, not legal findings. The rule has exceptions, for example a discount raised step by step within one campaign.</li>
+            <li>The data shows how empty labels arise, not what a shop intended.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><p class="fine">Prices collected from public product pages between 2 October and 1 December 2026. Code under GPL-3.0 at <a href="https://github.com/Gr1gorii/price-tracker">github.com/Gr1gorii/price-tracker</a>.</p></div>
+</footer>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function h(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function fmt(v, d) { return v.toFixed(d == null ? 1 : d); }
+
+  /* tooltip */
+  var tip = document.getElementById("tip");
+  function showTip(text, x, y) {
+    tip.textContent = text;
+    tip.classList.add("on");
+    var w = tip.offsetWidth, hgt = tip.offsetHeight;
+    var left = Math.min(Math.max(8, x - w / 2), window.innerWidth - w - 8);
+    var top = y - hgt - 12;
+    if (top < 8) top = y + 16;
+    tip.style.left = left + "px";
+    tip.style.top = top + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  document.addEventListener("pointerover", function (e) {
+    var t = e.target.closest && e.target.closest("[data-tip]");
+    if (t) showTip(t.getAttribute("data-tip"), e.clientX, e.clientY);
+  });
+  document.addEventListener("pointermove", function (e) {
+    var t = e.target.closest && e.target.closest("[data-tip]");
+    if (t) showTip(t.getAttribute("data-tip"), e.clientX, e.clientY);
+  });
+  document.addEventListener("pointerout", function (e) {
+    var t = e.target.closest && e.target.closest("[data-tip]");
+    if (t && !(e.relatedTarget && t.contains(e.relatedTarget))) hideTip();
+  });
+  document.addEventListener("focusin", function (e) {
+    var t = e.target.closest && e.target.closest("[data-tip]");
+    if (t) { var r = t.getBoundingClientRect(); showTip(t.getAttribute("data-tip"), r.left + r.width / 2, r.top); }
+  });
+  document.addEventListener("focusout", hideTip);
+  window.addEventListener("scroll", hideTip, { passive: true });
+
+  /* opening chart: one real product, daily price from 2 Oct */
+  var P = [null,null,null,null,null,null,null,null,null,null,null,null,14.5,14.5,14.5,14.5,14.5,14.5,13.4,13.4,13.4,13.4,13.4,13.4,13.4,13.4,13.4,13.4,13.4,13.4,13.4,18.9,20.5,16.06,16.06,16.06,16.06,16.06,17.42,17.42,17.42,17.42,17.42,null,17.42,16.4,15.12,15.12,15.12,15.12,16.4,16.4,16.4,15.12,15.12,15.12,15.12,15.12,15.12,15.12,15.12];
+  var C = [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,18.9,18.9,18.9,18.9,18.9,20.5,20.5,20.5,20.5,20.5,null,20.5,20.5,18.9,18.9,18.9,18.9,20.5,20.5,20.5,18.9,18.9,18.9,18.9,18.9,18.9,18.9,18.9];
+  var START = Date.UTC(2026, 9, 2), DAY = 86400000, N = P.length;
+  var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function dayLabel(i) { var d = new Date(START + i * DAY); return d.getUTCDate() + " " + MON[d.getUTCMonth()]; }
+  var BF = 56, WIN0 = 23, WIN1 = 53, LOW = 13.4;
+  var story = document.getElementById("story");
+  var played = false;
+
+  function stepPath(arr, x, y) {
+    var d = "", open = false;
+    for (var i = 0; i < arr.length; i++) {
+      var v = arr[i];
+      if (v == null) { open = false; continue; }
+      if (!open) { d += "M" + x(i).toFixed(1) + " " + y(v).toFixed(1); open = true; }
+      else if (arr[i - 1] !== v) { d += "V" + y(v).toFixed(1); }
+      d += "H" + x(i + 1).toFixed(1);
+    }
+    return d;
+  }
+
+  function drawStory() {
+    var W = Math.max(280, story.clientWidth);
+    var narrow = W < 480;
+    var H = narrow ? 290 : 340;
+    var m = { l: 34, r: 8, t: 14, b: 30 };
+    var pw = W - m.l - m.r, ph = H - m.t - m.b;
+    var y0 = 12, y1 = 24;
+    function x(i) { return m.l + (i / N) * pw; }
+    function y(v) { return m.t + ((y1 - v) / (y1 - y0)) * ph; }
+    story.textContent = "";
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, "aria-hidden": "true" }, story);
+    if (!played && !reduce) svg.setAttribute("class", "play");
+
+    var ax = el("g", { "class": "axis" }, svg);
+    [14, 16, 18, 20, 22].forEach(function (v) {
+      el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), "stroke-width": 1 }, ax);
+      var t = el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end" }, ax); t.textContent = "€" + v;
+    });
+    var ticks = narrow ? [[13, "15 Oct"], [30, "1 Nov"], [BF, "27 Nov"]] : [[0, "2 Oct"], [13, "15 Oct"], [30, "1 Nov"], [44, "15 Nov"], [BF, "Black Friday"]];
+    ticks.forEach(function (tk) {
+      var cx = x(tk[0] + 0.5);
+      var anchor = tk[0] === 0 ? "start" : (tk[0] === BF && !narrow ? "end" : "middle");
+      if (tk[0] === 0) cx = x(0);
+      if (tk[0] === BF && !narrow) cx = x(BF + 1);
+      el("line", { x1: x(tk[0] + 0.5), x2: x(tk[0] + 0.5), y1: H - m.b, y2: H - m.b + 4, "stroke-width": 1 }, ax);
+      var t = el("text", { x: cx, y: H - m.b + 18, "text-anchor": anchor, "class": tk[0] === BF ? "bf" : "" }, ax);
+      t.textContent = tk[1];
+    });
+    el("line", { x1: x(BF + 0.5), x2: x(BF + 0.5), y1: m.t, y2: H - m.b, stroke: "var(--muted)", "stroke-width": 1, "stroke-dasharray": "2 4" }, svg);
+
+    // 30-day window and its low
+    el("rect", { "class": "band", x: x(WIN0), y: m.t, width: x(WIN1) - x(WIN0), height: ph, fill: "var(--real-tint)" }, svg);
+    var lowg = el("g", { "class": "lowg" }, svg);
+    el("line", { x1: x(WIN0), x2: x(WIN1), y1: y(LOW), y2: y(LOW), stroke: "var(--real)", "stroke-width": 2 }, lowg);
+    var bl = el("text", { x: x(WIN0) + 6, y: narrow ? m.t + 58 : m.t + 16, fill: "var(--ink)", "font-size": narrow ? 11 : 12, "font-weight": 600 }, lowg);
+    bl.textContent = narrow ? "30 days before" : "30 days before the label";
+    var ll = el("text", { x: x(WIN0) + 6, y: y(LOW) + 16, fill: "var(--real)", "font-size": 12, "font-weight": 700 }, lowg);
+    ll.textContent = "Low €13.40";
+
+    // prices
+    el("path", { "class": "wasline", d: stepPath(C, x, y), fill: "none", stroke: "var(--claim)", "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
+    el("path", { "class": "price", d: stepPath(P, x, y), fill: "none", stroke: "var(--ink)", "stroke-width": 2, "stroke-linejoin": "round", pathLength: 1 }, svg);
+
+    // gap between the Black Friday price and the low
+    var gx = x(BF + 0.5);
+    var gapg = el("g", { "class": "gapg" }, svg);
+    el("line", { x1: x(WIN1), x2: x(N), y1: y(LOW), y2: y(LOW), stroke: "var(--real)", "stroke-width": 1.5, "stroke-dasharray": "2 3" }, gapg);
+    var bx = x(BF + 2.2);
+    el("path", { d: "M" + (bx - 4) + " " + y(15.12) + "H" + bx + "V" + y(LOW) + "H" + (bx - 4), fill: "none", stroke: "var(--ink)", "stroke-width": 1.5 }, gapg);
+    var gt = el("text", { x: gx - 8, y: (y(15.12) + y(LOW)) / 2 + 4, "text-anchor": "end", fill: "var(--ink)", "font-size": narrow ? 12 : 13, "font-weight": 700 }, gapg);
+    gt.textContent = "+12.8%";
+    el("circle", { cx: gx, cy: y(15.12), r: 4.5, fill: "var(--ink)", stroke: "var(--surface)", "stroke-width": 2 }, gapg);
+
+    // the label itself
+    var tw = narrow ? 92 : 108, th = narrow ? 40 : 46;
+    var tx = Math.min(gx - tw / 2, W - m.r - tw), ty = m.t + 2;
+    var outer = el("g", {}, svg);
+    var tag = el("g", { "class": "tag" }, outer);
+    el("line", { x1: gx, x2: gx, y1: ty + th, y2: y(18.9) - 4, stroke: "var(--claim)", "stroke-width": 1.5 }, tag);
+    el("circle", { cx: gx, cy: y(18.9), r: 3.5, fill: "var(--claim)" }, tag);
+    el("rect", { x: tx, y: ty, width: tw, height: th, rx: 3, fill: "var(--claim)" }, tag);
+    el("circle", { cx: tx + 10, cy: ty + th / 2, r: 3, fill: "var(--surface)" }, tag);
+    var t1 = el("text", { x: tx + 20, y: ty + (narrow ? 19 : 21), fill: "var(--on-claim)", "font-size": narrow ? 17 : 20, "font-weight": 700 }, tag);
+    t1.textContent = "-20%";
+    var t2 = el("text", { x: tx + 20, y: ty + th - 8, fill: "var(--on-claim)", "font-size": narrow ? 10.5 : 11.5 }, tag);
+    t2.textContent = "from €18.90";
+
+    // hover: crosshair and reading
+    var cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--ink)", "stroke-width": 1, opacity: 0 }, svg);
+    var hit = el("rect", { x: m.l, y: m.t, width: pw, height: ph, fill: "transparent" }, svg);
+    hit.addEventListener("pointermove", function (e) {
+      var r = svg.getBoundingClientRect();
+      var px = (e.clientX - r.left) * (W / r.width);
+      var i = Math.max(0, Math.min(N - 1, Math.floor(((px - m.l) / pw) * N)));
+      cross.setAttribute("x1", x(i + 0.5)); cross.setAttribute("x2", x(i + 0.5)); cross.setAttribute("opacity", 0.35);
+      var s = dayLabel(i) + ": ";
+      if (P[i] == null) s += (i < 12 ? "not tracked yet" : "no reading");
+      else s += "€" + P[i].toFixed(2) + (C[i] != null ? ", crossed out €" + C[i].toFixed(2) : ", no label");
+      if (i >= WIN0 && i < WIN1) s += ". Inside the 30-day window";
+      showTip(s, e.clientX, e.clientY);
+    });
+    hit.addEventListener("pointerleave", function () { cross.setAttribute("opacity", 0); hideTip(); });
+    played = true;
+  }
+
+  /* finding 1: announced against real discount */
+  var D = [
+    { shop: "Lookfantastic", n: 206, claim: 30, real: 0, above: 80.6 },
+    { shop: "Toys Center", n: 175, claim: 25, real: 0, above: 98.9 },
+    { shop: "Notino", n: 341, claim: 20, real: 0, above: 96.2 },
+    { shop: "Tigotà", n: 155, claim: 30, real: 30, above: 7.7 },
+    { shop: "All shops", n: 882, claim: 25, real: 2.0, above: 77.1, total: true }
+  ];
+  var XMAX = 35;
+  function pc(v) { return (v / XMAX * 100) + "%"; }
+  var dumb = document.getElementById("dumb");
+  D.forEach(function (d) {
+    var row = h("div", "drow" + (d.total ? " total" : ""));
+    var nm = h("div", "dname", d.shop); nm.appendChild(h("span", null, d.n + " labels"));
+    var tr = h("div", "dtrack");
+    var lo = Math.min(d.claim, d.real), hi = Math.max(d.claim, d.real);
+    var ln = h("span", "ln"); ln.style.left = pc(lo); ln.style.width = "calc(" + pc(hi - lo) + ")"; tr.appendChild(ln);
+    var c = h("span", "pt claim"); c.style.left = pc(d.claim); c.tabIndex = 0;
+    c.setAttribute("data-tip", d.shop + ": median announced " + d.claim + "% off");
+    var r = h("span", "pt real"); r.style.left = pc(d.real); r.tabIndex = 0;
+    r.setAttribute("data-tip", d.shop + ": median real discount " + fmt(d.real) + "%, " + fmt(d.above) + "% of labels counted from a price above the 30-day low");
+    tr.appendChild(c); tr.appendChild(r);
+    if (d.claim !== d.real) {
+      var vc = h("span", "v", d.claim + "%"); vc.style.left = pc(d.claim); tr.appendChild(vc);
+      var vr = h("span", "v lo", fmt(d.real, d.real % 1 ? 1 : 0) + "%"); vr.style.left = pc(d.real); tr.appendChild(vr);
+    } else {
+      var vs = h("span", "v", d.claim + "%, both"); vs.style.left = pc(d.claim); tr.appendChild(vs);
+    }
+    row.appendChild(nm); row.appendChild(tr); dumb.appendChild(row);
+  });
+  var axr = h("div", "daxis"); axr.appendChild(h("div"));
+  var tk = h("div", "ticks");
+  [0, 10, 20, 30].forEach(function (v) { var s = h("span", null, v + "%"); s.style.left = pc(v); tk.appendChild(s); });
+  axr.appendChild(tk); dumb.appendChild(axr);
+  fillTable("dumb-table", ["Shop", "Labels", "Announced", "Real", "Above 30-day low"],
+    D.map(function (d) { return [d.shop, d.n, d.claim + "%", fmt(d.real) + "%", fmt(d.above) + "%"]; }));
+
+  /* finding 2: Black Friday against the month before */
+  var S = [
+    { shop: "Lookfantastic", n: 243, c: 60.5, s: 35.8, p: 3.7 },
+    { shop: "Notino", n: 271, c: 27.3, s: 33.6, p: 39.1 },
+    { shop: "Euronics", n: 609, c: 8.5, s: 69.0, p: 22.5 },
+    { shop: "Toys Center", n: 268, c: 1.5, s: 12.7, p: 85.8 },
+    { shop: "Tigotà", n: 306, c: 0.0, s: 55.6, p: 44.4 },
+    { shop: "Unieuro", n: 206, c: 0.0, s: 83.5, p: 16.5 },
+    { shop: "All shops", n: 1903, c: 14.6, s: 51.2, p: 34.3, total: true }
+  ];
+  var stack = document.getElementById("stack");
+  S.forEach(function (d) {
+    var row = h("div", "srow" + (d.total ? " total" : ""));
+    var nm = h("div", "dname", d.shop); nm.appendChild(h("span", null, d.n.toLocaleString("en-GB") + " products"));
+    var bar = h("div", "sbar");
+    [["c", d.c, "cheaper"], ["s", d.s, "about the same"], ["p", d.p, "more expensive"]].forEach(function (seg) {
+      if (seg[1] <= 0) return;
+      var i = h("i", seg[0], seg[1] >= 9 ? fmt(seg[1]) + "%" : "");
+      i.style.flex = seg[1] + " 1 0";
+      i.tabIndex = 0;
+      i.setAttribute("data-tip", d.shop + ": " + fmt(seg[1]) + "% " + seg[2] + " (of " + d.n.toLocaleString("en-GB") + ")");
+      bar.appendChild(i);
+    });
+    row.appendChild(nm); row.appendChild(bar); stack.appendChild(row);
+  });
+  fillTable("stack-table", ["Shop", "Products", "Cheaper", "Same", "More expensive"],
+    S.map(function (d) { return [d.shop, d.n.toLocaleString("en-GB"), fmt(d.c) + "%", fmt(d.s) + "%", fmt(d.p) + "%"]; }));
+
+  /* finding 3: cadence */
+  var K = [
+    { lab: "0 to 2 days", n: 382, v: 87.7, ci: "84.0 to 90.6", inside: true },
+    { lab: "2 to 7 days", n: 244, v: 91.0, ci: "86.7 to 94.0", inside: true },
+    { lab: "7 to 14 days", n: 63, v: 81.0, ci: "69.6 to 88.8", inside: true },
+    { lab: "14 to 30 days", n: 97, v: 59.8, ci: "49.8 to 69.0", inside: true },
+    { lab: "Over 30 days or none", n: 225, v: 7.1, ci: "4.4 to 11.2", inside: false }
+  ];
+  var cols = document.getElementById("cols"), collab = document.getElementById("collab");
+  cols.setAttribute("role", "img");
+  cols.setAttribute("aria-label", K.map(function (k) { return k.lab + ": " + fmt(k.v) + "% empty"; }).join("; "));
+  K.forEach(function (k) {
+    var c = h("div", "col " + (k.inside ? "in" : "out"));
+    c.appendChild(h("span", "v", fmt(k.v) + "%"));
+    var b = h("b"); b.style.height = "calc((100% - 1.6rem) * " + (k.v / 100) + ")";
+    b.tabIndex = 0;
+    b.setAttribute("data-tip", "Previous label " + k.lab.toLowerCase() + " before: " + fmt(k.v) + "% of " + k.n + " labels gave no real saving (95% CI " + k.ci + ")");
+    c.appendChild(b); cols.appendChild(c);
+    collab.appendChild(h("span", null, k.lab));
+  });
+  fillTable("cols-table", ["Previous label ended", "Labels", "No real saving", "95% CI"],
+    K.map(function (k) { return [k.lab + " before", k.n, fmt(k.v) + "%", k.ci]; }));
+
+  function fillTable(id, head, rows) {
+    var t = document.getElementById(id);
+    var th = document.createElement("thead"), tr = document.createElement("tr");
+    head.forEach(function (x, j) { var c = h("th", j ? "r" : null, x); tr.appendChild(c); });
+    th.appendChild(tr); t.appendChild(th);
+    var tb = document.createElement("tbody");
+    rows.forEach(function (r) {
+      var row = document.createElement("tr");
+      r.forEach(function (x, j) { row.appendChild(h("td", j ? "r" : null, String(x))); });
+      tb.appendChild(row);
+    });
+    t.appendChild(tb);
+  }
+
+  /* section bar: marks the section on screen */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".bar nav a"));
+  var mark = document.querySelector(".bar .mark");
+  function setActive(id) {
+    var a = null;
+    links.forEach(function (l) {
+      var on = l.getAttribute("href") === "#" + id;
+      l.setAttribute("aria-current", on ? "true" : "false");
+      if (on) a = l;
+    });
+    if (a) { mark.style.width = a.offsetWidth + "px"; mark.style.transform = "translateX(" + a.offsetLeft + "px)"; }
+    else { mark.style.width = "0px"; }
+  }
+  if ("IntersectionObserver" in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { seen[en.target.id] = en.isIntersecting; });
+      var ids = ["findings", "how", "roles", "method"], cur = null;
+      ids.forEach(function (id) { if (seen[id]) cur = cur || id; });
+      setActive(cur);
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    ["findings", "how", "roles", "method"].forEach(function (id) { io.observe(document.getElementById(id)); });
+  }
+
+  drawStory();
+  var lastW = story.clientWidth;
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(function () {
+      if (Math.abs(story.clientWidth - lastW) > 2) { lastW = story.clientWidth; drawStory(); }
+    }).observe(story);
+  }
+})();
+</script>
+</body>
+</html>
