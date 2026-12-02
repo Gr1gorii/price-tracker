@@ -53,3 +53,7 @@ target-version = "py312"
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]
 ignore = ["E731"]  # short lambdas are used on purpose in the analysis scripts
+
+[tool.ruff.lint.per-file-ignores]
+"src/bfp/cli.py" = ["B008"]   # typer declares arguments as call defaults
+"scripts/*" = ["E501"]        # long chart-styling lines in the analysis scripts
