@@ -125,27 +125,44 @@ execute code when loaded, so the service only loads artifacts produced by `train
 
 ### Live demo
 
-The same image runs as a [Hugging Face Space](https://huggingface.co/docs/hub/spaces-sdks-docker)
-(Docker SDK, free CPU hardware). [`ml/space/deploy.py`](../ml/space/deploy.py) assembles the Space
-(the Dockerfile at its root, the [Space card](../ml/space/README.md), the package, the lock file
-and the committed model) and uploads it; [`.github/workflows/space.yml`](../.github/workflows/space.yml)
-runs it after every green `ml` workflow on `main`, so the demo only ever serves a model that
-passed the tests, the quality gates and the container smoke test.
+The demo is a free, static [Hugging Face Space](https://huggingface.co/docs/hub/spaces-sdks-static):
+a page with a form, where the model scores the label in the visitor's browser. (Docker Spaces on
+free hardware now need a paid plan; the FastAPI image above still runs anywhere Docker does.)
 
-Setup, once: create a Space write token on Hugging Face, add it to the GitHub repository as the
-secret `HF_TOKEN`, and add the repository variable `HF_SPACE` with the Space name (for example
-`discount-label-scorer`; the Space is created under the token's account). Without them the
-workflow is skipped.
+* [`bfp.ml.export`](../src/bfp/ml/export.py) writes the trained pipeline to
+  [`ml/artifacts/model.json`](../ml/artifacts/model.json) (123 KB): the one-hot categories, the
+  baseline log-odds and the 300 trees as flat arrays. Training writes it next to `model.joblib`.
+* [`ml/space/scorer.js`](../ml/space/scorer.js) is the JavaScript twin of the feature contract and
+  walks the trees the way scikit-learn does; [`ml/space/index.html`](../ml/space/index.html) is the
+  page.
+* One detail needed care: some split thresholds on log(price) are exactly the logarithm of a
+  training price, and the browser's `Math.log` can differ from numpy's in the last bit, which sent
+  one of the 882 labels down the other branch (a 2-point difference in its probability). The
+  export therefore turns every log(price) threshold into the largest price whose numpy log is at
+  or below it, and the browser compares prices instead of logarithms.
+* The parity is tested twice: in Python (`predict` on the JSON equals `predict_proba`, and the
+  committed JSON equals a fresh export of the committed model) and in CI, where
+  [`ml/space/check.js`](../ml/space/check.js) runs the browser code in Node on every training label.
+  The largest difference is 1e-16 and no decision changes.
+
+[`ml/space/deploy.py`](../ml/space/deploy.py) uploads the page, the scorer, the
+[Space card](../ml/space/README.md) and the model; [`.github/workflows/space.yml`](../.github/workflows/space.yml)
+runs it after every green `ml` workflow on `main`, so the demo only ever serves a model that passed
+the tests, the quality gates and the parity check. Setup, once: a Hugging Face write token as the
+repository secret `HF_TOKEN` and the Space name as the repository variable `HF_SPACE` (for example
+`discount-label-scorer`; the Space is created under the token's account).
 
 ## 5. Tests
 
-`tests/test_ml.py` (18 tests, skipped when the `ml` group is not installed):
+`tests/test_ml.py` (21 tests, skipped when the `ml` group is not installed):
 
 * **Feature contract**: crossed-out price and percentage-only pages, a crossed-out price below
   the price is not a label, non-positive prices are rejected, training and serving give identical
   features for the same page.
 * **Training**: gates pass and files are written, training is deterministic (same metrics and
   threshold twice), a failed gate writes no model.
+* **Browser export**: the JSON gives the model's probabilities, log(price) thresholds become
+  equivalent price thresholds, the committed JSON matches the committed model.
 * **API**: the root opens the docs, health and model info, a valid probability and decision, unknown shop warning, three
   invalid inputs return 422, batch results equal single results.
 * **Drift**: PSI is near zero on the training distribution and raises an alert on a shifted
@@ -196,12 +213,13 @@ training data or the dependencies:
 
 1. install the locked `ml` dependency group;
 2. run `tests/test_ml.py`;
-3. retrain with quality gates (the job fails if a gate fails) and compare with the committed model;
-4. upload the new artifact;
-5. build the Docker image, start it, and call `/health` and `/score` as a smoke test.
+3. export the model to JSON and run the browser scorer in Node on every training label;
+4. retrain with quality gates (the job fails if a gate fails) and compare with the committed model;
+5. upload the new artifact;
+6. build the Docker image, start it, and call `/health` and `/score` as a smoke test.
 
 When that workflow succeeds on `main`, [`space.yml`](../.github/workflows/space.yml) deploys the
-same commit to the Hugging Face Space (if configured).
+same commit to the static Hugging Face Space.
 
 ## 8. Limits
 
