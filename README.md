@@ -48,7 +48,8 @@ Measurements of public prices, not legal findings.
 * **Stack**: Python 3.12, uv, httpx, selectolax, extruct, DuckDB, pandas, matplotlib, pytest,
   GitHub Actions (twice-daily cron, DST-safe).
 
-Status: collection finished on 1 Dec 2026 (247,604 prices, 681 of 714 scheduled runs).
+Status: the Black Friday collection finished on 1 Dec 2026 (247,604 prices, 681 of 714 scheduled runs).
+Collection resumed on 8 Dec 2026 and runs through the January 2027 sales, until 31 Jan.
 Hypotheses and their pass/fail thresholds were fixed on 4 Nov 2026, before any Black Friday
 data: [docs/hypotheses.md](docs/hypotheses.md); results in the report.
 Charts in `reports/demo/` are generated from **synthetic** data to show the method.
