@@ -1,0 +1,25 @@
+{
+  "run_id": "2026-12-08T20__local",
+  "slot": "2026-12-08T20",
+  "runner": "local",
+  "scheduled": true,
+  "started_at": "2026-12-08T19:01:06+00:00",
+  "finished_at": "2026-12-08T19:30:28+00:00",
+  "collector_version": "0.1.0",
+  "shops": {
+    "notino": {
+      "counts": {
+        "ok": 349
+      },
+      "total": 349,
+      "robots": "parsed",
+      "crawl_delay": null,
+      "interval_s": 5.0,
+      "requests": 353,
+      "seconds": 1761.2,
+      "stopped_reason": null,
+      "skipped_reason": null,
+      "file": "data/observations/date=2026-12-08/20__local__notino.parquet"
+    }
+  }
+}
