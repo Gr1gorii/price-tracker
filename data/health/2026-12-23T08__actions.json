@@ -1,0 +1,71 @@
+{
+  "run_id": "2026-12-23T08__actions",
+  "slot": "2026-12-23T08",
+  "runner": "actions",
+  "scheduled": true,
+  "started_at": "2026-12-23T08:17:36+00:00",
+  "finished_at": "2026-12-23T09:19:02+00:00",
+  "collector_version": "0.1.0",
+  "shops": {
+    "euronics": {
+      "counts": {
+        "not_found": 1,
+        "ok": 705
+      },
+      "total": 706,
+      "robots": "parsed",
+      "crawl_delay": null,
+      "interval_s": 5.0,
+      "requests": 737,
+      "seconds": 3685.8,
+      "stopped_reason": null,
+      "skipped_reason": null,
+      "file": "data/observations/date=2026-12-23/08__actions__euronics.parquet"
+    },
+    "lookfantastic": {
+      "counts": {
+        "ok": 268,
+        "not_found": 5
+      },
+      "total": 273,
+      "robots": "parsed",
+      "crawl_delay": null,
+      "interval_s": 5.0,
+      "requests": 288,
+      "seconds": 1435.8,
+      "stopped_reason": null,
+      "skipped_reason": null,
+      "file": "data/observations/date=2026-12-23/08__actions__lookfantastic.parquet"
+    },
+    "tigota": {
+      "counts": {
+        "ok": 308,
+        "not_found": 12
+      },
+      "total": 320,
+      "robots": "parsed",
+      "crawl_delay": null,
+      "interval_s": 5.0,
+      "requests": 321,
+      "seconds": 1612.9,
+      "stopped_reason": null,
+      "skipped_reason": null,
+      "file": "data/observations/date=2026-12-23/08__actions__tigota.parquet"
+    },
+    "unieuro": {
+      "counts": {
+        "ok": 205,
+        "not_found": 5
+      },
+      "total": 210,
+      "robots": "parsed",
+      "crawl_delay": null,
+      "interval_s": 5.0,
+      "requests": 220,
+      "seconds": 1194.5,
+      "stopped_reason": null,
+      "skipped_reason": null,
+      "file": "data/observations/date=2026-12-23/08__actions__unieuro.parquet"
+    }
+  }
+}
