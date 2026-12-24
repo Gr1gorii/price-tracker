@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-12-24T20__server",
+  "slot": "2026-12-24T20",
+  "runner": "server",
+  "scheduled": true,
+  "started_at": "2026-12-24T19:05:02+00:00",
+  "finished_at": "2026-12-24T20:16:57+00:00",
+  "collector_version": "0.1.0",
+  "shops": {
+    "toyscenter": {
+      "counts": {
+        "ok": 269,
+        "not_found": 78
+      },
+      "total": 347,
+      "robots": "parsed",
+      "crawl_delay": null,
+      "interval_s": 10.0,
+      "requests": 432,
+      "seconds": 4314.5,
+      "stopped_reason": null,
+      "skipped_reason": null,
+      "file": "data/observations/date=2026-12-24/20__server__toyscenter.parquet"
+    }
+  }
+}
